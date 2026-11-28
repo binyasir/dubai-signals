@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-28T07:55:23Z",
- "newThisRun": 0,
- "sourcesOk": 4,
+ "generatedAt": "2026-11-28T20:10:25Z",
+ "newThisRun": 4,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 17,
@@ -10,10 +10,10 @@
  },
  "sources": [
   {
-   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Allsopp & Allsopp",
+   "ok": true,
+   "items": 10,
+   "error": null
   },
   {
    "source": "YouTube Driven Properties",
@@ -22,16 +22,16 @@
    "error": null
   },
   {
-   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes",
+   "ok": true,
+   "items": 7,
+   "error": null
   },
   {
-   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
+   "ok": true,
+   "items": 13,
+   "error": null
   },
   {
    "source": "r/dubai",
@@ -58,25 +58,70 @@
    "error": "HTTP 429"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 9,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 10,
+   "items": 9,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 15,
+   "items": 9,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%a7%d9%84%d8%ba%d8%b1%d9%8a%d8%b1-%d8%aa%d8%aa%d9%88%d8%b3%d8%b9-%d8%a8%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a8%d9%803-5-%d9%85%d9%84%d9%8a%d8%a7/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«الغرير» تتوسع بمشاريع عقارية بـ3.5 مليار دولار ومحفظتها التأجيرية تتجاوز 10 آلاف وحدة سكنية",
+   "text": "تستعد شركة الغرير للتطوير العقاري Al Ghurair Development لإطلاق مشاريع عقارية بقيمة 3.54 مليار دولار (13 مليار درهم) خلال الفترة&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%a7%d9%84%d8%ba%d8%b1%d9%8a%d8%b1-%d8%aa%d8%aa%d9%88%d8%b3%d8%b9-%d8%a8%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a8%d9%803-5-%d9%85%d9%84%d9%8a%d8%a7/",
+   "date": "2026-11-28",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-11-28T20:10:25Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUI5VnBWWHV5RWh3dlFLcUFiYzltZ3ozbFJ0dzZNU1Y3WlcxemJKeC1WSHV3T29WSTc5QnFNSXRwa19EXzc5SFhoNkpFcnJtc0ZWdkhGQmZVMDZVcmRUZlJFSzYtRXpfbWk2VGJKLWRzWHpKMDE1bnRmUXVXeGJ2R2FWdHBRQ09WTHpCZVpvYUc2NmZSUnFDRm9kaEczcGp3YUJQdnpsdktWU0J0YzMxdFZpemhhbDFiSHNrR1NZODZJSkxCOUxyVE5yZ2IyZw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai real estate sector recorded $3.6bn of transactions last week, including $21m apartment - Arabian Business",
+   "text": " Dubai real estate sector recorded $3.6bn of transactions last week, including $21m apartment &nbsp;&nbsp; Arabian Business ",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUI5VnBWWHV5RWh3dlFLcUFiYzltZ3ozbFJ0dzZNU1Y3WlcxemJKeC1WSHV3T29WSTc5QnFNSXRwa19EXzc5SFhoNkpFcnJtc0ZWdkhGQmZVMDZVcmRUZlJFSzYtRXpfbWk2VGJKLWRzWHpKMDE1bnRmUXVXeGJ2R2FWdHBRQ09WTHpCZVpvYUc2NmZSUnFDRm9kaEczcGp3YUJQdnpsdktWU0J0YzMxdFZpemhhbDFiSHNrR1NZODZJSkxCOUxyVE5yZ2IyZw?oc=5",
+   "date": "2026-11-28",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-11-28T20:10:25Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGJ0OS1RSkIwX2lxYlZYTlcwXzNWX2lOcnpQMF8tNXhoQnA5ZlZ1YnVSVjNSVTNOREZwZGRxTWozWXdPQ0NrNW83aGUwRHNEY3VPcFJNdFl6X3dPckJkOHpLWG1ubklxTUJLLXlHejFsWDZYWUc0VkZudzhWNE5HZTFCNnlHRmJ5X2c1N1ktTmF0ODBXc2NkNmVVUTk3SmNxTWtEQklURTBFWUhMWEY0Z3lZUUx5UzBoQ0IxdWhQTDUwRWlOamtoN2JvVDM0NUF5V3BOckZ2ZlI?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "ACICO Industries sells Dubai property for AED 170 million, expects AED 45.1 million profit - PropNewsTime",
+   "text": " ACICO Industries sells Dubai property for AED 170 million, expects AED 45.1 million profit &nbsp;&nbsp; PropNewsTime ",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGJ0OS1RSkIwX2lxYlZYTlcwXzNWX2lOcnpQMF8tNXhoQnA5ZlZ1YnVSVjNSVTNOREZwZGRxTWozWXdPQ0NrNW83aGUwRHNEY3VPcFJNdFl6X3dPckJkOHpLWG1ubklxTUJLLXlHejFsWDZYWUc0VkZudzhWNE5HZTFCNnlHRmJ5X2c1N1ktTmF0ODBXc2NkNmVVUTk3SmNxTWtEQklURTBFWUhMWEY0Z3lZUUx5UzBoQ0IxdWhQTDUwRWlOamtoN2JvVDM0NUF5V3BOckZ2ZlI?oc=5",
+   "date": "2026-11-28",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-11-28T20:10:25Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMitgFBVV95cUxPejJkT0N1WmpVQXlsQlprejVIaklQdlBiN0FVb3Fwa3I1VlRwVEJjVTY3SEI2RHVXMUhuVG10QVZ2YTYtRDdmbm85U3luekU5ZVZEWG9jVzVvbHlCUVZDbnVjbkxVMlBtQlNqQXlMQ21udWJPaEFBQ0JMYUtFTDRnWHJPN1NfMm9NMzcwU1N3SERUaWI5dm5nVTd1aVlkX21BV2lmX2k3ZWFpNmUxcGozTkdtXzkwZw?oc=5",
    "platform": "RSS",
@@ -3776,51 +3821,6 @@
    "title": "5.9 % نمو إيجارات العقارات الصناعية في دبي خلال عام - البيان",
    "text": " 5.9 % نمو إيجارات العقارات الصناعية في دبي خلال عام &nbsp;&nbsp; البيان ",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83ajhreHFyNldRS29mZzdubldIZU56U3Bjd3JCT1lIbUxFa3RJdm4yemtOWElqYnBqRjl0SVJ4QUYzNExqOUxiS3JMZzhqYmI3d3lpSUg3RE4xdkdMVThmX2xqRlNvd0QtMkFv?oc=5",
-   "date": "2026-11-11",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-11T19:39:14Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMikgFBVV95cUxQaWgybXRwRmw5TENfallDUEw1Unlyd2xQUE02VmQyQ0pjblhtUVhzOGcwVTFPcUFLYTh3QTRDQ0cwcWRxZ1d5elUwbzJvYTVwakRTQnhGWW9RV2t3SjNGcnBZWURNY3UyZ0MxTDU3TGtqRkNKMVJRTVpUdjF1djloclYwR2NDVHRyS1k3YmYyTm1iZw?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "الرهون العقارية في دبي تبلغ 150.15 مليار درهم في 2026 مع تراجع مبيعات المشاريع قيد الإنشاء - الأخبار والإحصاءات - IndexBox",
-   "text": " الرهون العقارية في دبي تبلغ 150.15 مليار درهم في 2026 مع تراجع مبيعات المشاريع قيد الإنشاء - الأخبار والإحصاءات &nbsp;&nbsp; IndexBox ",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaWgybXRwRmw5TENfallDUEw1Unlyd2xQUE02VmQyQ0pjblhtUVhzOGcwVTFPcUFLYTh3QTRDQ0cwcWRxZ1d5elUwbzJvYTVwakRTQnhGWW9RV2t3SjNGcnBZWURNY3UyZ0MxTDU3TGtqRkNKMVJRTVpUdjF1djloclYwR2NDVHRyS1k3YmYyTm1iZw?oc=5",
-   "date": "2026-11-11",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-11T19:39:14Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi8ARBVV95cUxQamVDSkdWNDVLdnA1RFBXa3RnR2RMb3BPODFaUkoxb1RCSllHQUtrWGgzS01LM0h3QmNEbjB6bUl3RUlwMnZPclB5NndodWtWUU9KWGg2aHFUS0k0Rmh3MHpCc0ZxTEhVbjVvNFB6RURzOThkbFBkZDktMF80WDM4Y1ZXUml1aXBvVkhmMUEyRHpDb0ZTR2M2OGYzdjBkaTFwUmZnQk12cWxHTzZfMEFiMFVSYkxyckpRR2dRa3Jpd3h5OHlsNE9HQWRiRlVsRVRtZzQtVFlXWXZlR3VGNFhjRkdlOUJmakdsRkhiV2Y4SHhwUDNZNFFEaUI1Sk1uWGlxeThlcWEzRlo4QUItQ3d3S3RnWlRzaHVwZDFwU1p2bEJYakdXelQzSkg2VXhad3JOa19LSFhQcXdRLXdILWlDQS1LM2Nnb2ZHRHQ2N1l1Z3JyWGNXVlJCMDBaOTlIUS1hMWJpZU9WZWhfb21uWDdtelZWVUdhbmhSNVgtdHJLX3pOWlpNY01xQ0o1NGZkTFRmb1lHTHk2X3hXc3Y2dFpkRmtuU0p1T0pxS01Gc0JObmtVeGtpYWp2VEx6cWk3Mk1SVHlxWmRybFVBVzlWakEwQ2pob0tLOVJqVkJhM2Z1ZlpKano5WnNicU5GR0NTc0NORlBvaWg2NXBjSWs5cDVpakRzTHNlN2J6TV9NMmRyZ0M5amlsVUFjV2xMZTlUYkJhZlBsOF9kUTFfUUNmZjZLcVp3dEVqUlZEVS02dmdDaDE2clRLZnRoOThCQ19lZjgyNXhHYUJTcVVwMnNrdXVyeGl5MEZmVHJJRmEzTjB5d3A?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "%6 نمو إيجارات عقارات دبي الصناعية.. 2% في أبوظبي بالربع الثالث - صحيفة الخليج",
-   "text": " %6 نمو إيجارات عقارات دبي الصناعية.. 2% في أبوظبي بالربع الثالث &nbsp;&nbsp; صحيفة الخليج ",
-   "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxQamVDSkdWNDVLdnA1RFBXa3RnR2RMb3BPODFaUkoxb1RCSllHQUtrWGgzS01LM0h3QmNEbjB6bUl3RUlwMnZPclB5NndodWtWUU9KWGg2aHFUS0k0Rmh3MHpCc0ZxTEhVbjVvNFB6RURzOThkbFBkZDktMF80WDM4Y1ZXUml1aXBvVkhmMUEyRHpDb0ZTR2M2OGYzdjBkaTFwUmZnQk12cWxHTzZfMEFiMFVSYkxyckpRR2dRa3Jpd3h5OHlsNE9HQWRiRlVsRVRtZzQtVFlXWXZlR3VGNFhjRkdlOUJmakdsRkhiV2Y4SHhwUDNZNFFEaUI1Sk1uWGlxeThlcWEzRlo4QUItQ3d3S3RnWlRzaHVwZDFwU1p2bEJYakdXelQzSkg2VXhad3JOa19LSFhQcXdRLXdILWlDQS1LM2Nnb2ZHRHQ2N1l1Z3JyWGNXVlJCMDBaOTlIUS1hMWJpZU9WZWhfb21uWDdtelZWVUdhbmhSNVgtdHJLX3pOWlpNY01xQ0o1NGZkTFRmb1lHTHk2X3hXc3Y2dFpkRmtuU0p1T0pxS01Gc0JObmtVeGtpYWp2VEx6cWk3Mk1SVHlxWmRybFVBVzlWakEwQ2pob0tLOVJqVkJhM2Z1ZlpKano5WnNicU5GR0NTc0NORlBvaWg2NXBjSWs5cDVpakRzTHNlN2J6TV9NMmRyZ0M5amlsVUFjV2xMZTlUYkJhZlBsOF9kUTFfUUNmZjZLcVp3dEVqUlZEVS02dmdDaDE2clRLZnRoOThCQ19lZjgyNXhHYUJTcVVwMnNrdXVyeGl5MEZmVHJJRmEzTjB5d3A?oc=5",
-   "date": "2026-11-11",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-11T19:39:14Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZRnM2aUV6bDlRVVczdDZybE9Jd19jdTcwTGI2TmVLblQ4T0lRYVFIaHp1YTlkS0ZnNjV6ZG9IemluV0VoeWo4clhIalY3NkJEbDJ5QlVCaUtaSUZPR2p2SURWSWZYdEpsQk5v?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "«آيريس 2026» يستقطب 4 آلاف مستثمر ومطور عقاري في أبوظبي - البيان",
-   "text": " «آيريس 2026» يستقطب 4 آلاف مستثمر ومطور عقاري في أبوظبي &nbsp;&nbsp; البيان ",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZRnM2aUV6bDlRVVczdDZybE9Jd19jdTcwTGI2TmVLblQ4T0lRYVFIaHp1YTlkS0ZnNjV6ZG9IemluV0VoeWo4clhIalY3NkJEbDJ5QlVCaUtaSUZPR2p2SURWSWZYdEpsQk5v?oc=5",
    "date": "2026-11-11",
    "dateApprox": false,
    "language": "ar",
