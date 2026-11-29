@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-29T07:34:59Z",
- "newThisRun": 3,
- "sourcesOk": 5,
+ "generatedAt": "2026-11-29T20:36:15Z",
+ "newThisRun": 2,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 17,
@@ -49,7 +49,7 @@
    "source": "r/UAE",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "r/expats",
@@ -58,22 +58,22 @@
    "error": "HTTP 429"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 9,
+   "items": 0,
+   "error": "unchanged"
+  },
+  {
+   "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "ok": true,
+   "items": 27,
    "error": null
   },
   {
-   "source": "https://news.google.com/rss/search?q=%22Dubai+real+estate%22+OR+%22Dubai+property%22&hl=en-AE&gl=AE&ceid=AE:en",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
-  },
-  {
-   "source": "https://news.google.com/rss/search?q=%D8%B3%D9%88%D9%82+%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA+%D9%81%D9%8A+%D8%AF%D8%A8%D9%8A&hl=ar&gl=AE&ceid=AE:ar",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "\"سوق العقارات في دبي\" - أخبار Google",
+   "ok": true,
+   "items": 13,
+   "error": null
   }
  ],
  "items": [
