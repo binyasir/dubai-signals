@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-28T20:10:25Z",
- "newThisRun": 4,
- "sourcesOk": 7,
+ "generatedAt": "2026-11-29T07:34:59Z",
+ "newThisRun": 3,
+ "sourcesOk": 5,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 17,
@@ -12,7 +12,7 @@
   {
    "source": "YouTube Allsopp & Allsopp",
    "ok": true,
-   "items": 10,
+   "items": 9,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/UAE",
@@ -64,19 +64,49 @@
    "error": null
   },
   {
-   "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "ok": true,
-   "items": 9,
-   "error": null
+   "source": "https://news.google.com/rss/search?q=%22Dubai+real+estate%22+OR+%22Dubai+property%22&hl=en-AE&gl=AE&ceid=AE:en",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "\"سوق العقارات في دبي\" - أخبار Google",
-   "ok": true,
-   "items": 9,
-   "error": null
+   "source": "https://news.google.com/rss/search?q=%D8%B3%D9%88%D9%82+%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA+%D9%81%D9%8A+%D8%AF%D8%A8%D9%8A&hl=ar&gl=AE&ceid=AE:ar",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/new-projects/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%b7%d8%b1%d8%ad-1800-%d9%81%d9%8a%d9%84%d8%a7-%d9%88%d9%85%d9%86%d8%b2%d9%84-%d8%aa%d8%a7%d9%88%d9%86-%d9%87%d8%a7/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«الدار» تستعد لطرح 1,800 فيلا ومنزل تاون هاوس في «ذا غراوندز» قرب واحة دبي للسيليكون",
+   "text": "تستعد شركة «الدار العقارية» لإطلاق مجتمعها السكني الرابع في دبي بالشراكة مع «دبي القابضة»، حيث تشير معلومات أولية متداولة بين&#8230;",
+   "url": "https://masdarak.com/new-projects/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%b7%d8%b1%d8%ad-1800-%d9%81%d9%8a%d9%84%d8%a7-%d9%88%d9%85%d9%86%d8%b2%d9%84-%d8%aa%d8%a7%d9%88%d9%86-%d9%87%d8%a7/",
+   "date": "2026-11-29",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-11-29T07:33:55Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/projects-updates/%d8%a8%d9%86%d8%aa%d9%87%d8%a7%d9%88%d8%b3-%d8%a8%d9%8026-1-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%b9-%d9%8a%d8%ae%d8%aa-%d8%ae%d8%a7%d8%b5-%d9%81%d9%8a-%d9%85%d8%b4/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "بنتهاوس بـ26.1 مليون دولار مع يخت خاص في مشروع «أويسترا» بجزيرة المرجان في رأس الخيمة",
+   "text": "طرحت شركة ريتشميند للتطوير العقاري Richmind Development أول وحدة بنتهاوس في مشروعها السكني «أويسترا» Oystra بجزيرة المرجان في رأس الخيمة،&#8230;",
+   "url": "https://masdarak.com/projects-updates/%d8%a8%d9%86%d8%aa%d9%87%d8%a7%d9%88%d8%b3-%d8%a8%d9%8026-1-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%b9-%d9%8a%d8%ae%d8%aa-%d8%ae%d8%a7%d8%b5-%d9%81%d9%8a-%d9%85%d8%b4/",
+   "date": "2026-11-29",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-11-29T07:33:55Z"
+  },
   {
    "id": "rs:https://masdarak.com/business-news/%d8%a7%d9%84%d8%ba%d8%b1%d9%8a%d8%b1-%d8%aa%d8%aa%d9%88%d8%b3%d8%b9-%d8%a8%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9-%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%a8%d9%803-5-%d9%85%d9%84%d9%8a%d8%a7/",
    "platform": "RSS",
@@ -3794,36 +3824,6 @@
    "date": "2026-11-11",
    "dateApprox": false,
    "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-11T19:39:14Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi8wRBVV95cUxPYmREX2NzQUlpYUZRcmczeEtTdFZVUnZYT1ZDdXN2Zm5KN3V2UmZjOWt2XzVyb0FmMUdwYWpwSUdaWGowY0R4ZWh1YmU1eDJYZjRaRzl2d29EeW9vdGNEUWZTcjNCWm14R1JZd3F1TnBjXzRrcWN5YU9zVXNMZ2Yzam9SYjdNOTBlWXlNUmt2WWx0OXpPdFhycXd4aTN3UXlJREpOc1NPUDg5aW54VTNfcVl1RXRPYW1sZWlHV01lVlBzNU1pZ2FrdzlfR19PWmg3aURlRVFFNGpwRXZRbnNMM2tYMnpFOHN1OEtxRzlzVUh4TUtmZEZvaTRXQWJ1SjcwWG8zeWFoM2w3Z0s1Y1hMSWlHUjd0UzYwTURLRlItTTFJMTRFMy1mXzBjVGZXSDgzcHV4bFBGdzNnMEtWWnF2SUlKM0lCQWg4YzdVek5KbElULVhHN3FvQm5nU1IybXZMZnRYbzVxenZfZXRjdmgzeUtEUHR6WkM4UEplcFN5aExMc2c1ejE2SXBNVzZ3RmdFbWZsTTZucXg1Mm9jSzd3cG5kamdnWEI5VnFpTFRYYldYbV90T0pQWmpVam02cm1UYkNSS2Y1d2ZqNV9NRGRtVGc1ZU52U19BWFFIZ3hZTFZlYzJlMkdua3pGTzN0R1ctd0I2X0JmR3BraURDaVpldC1aNnF0Vzc2eXA1Y1ZuNFQ1TVlFV0hwRWhpbVBhaFFRVWJsWWtTQ1l1Wl91RWNYQ0h2Rzg0aHFqN0JjODE3VHRrUGxoX2o3d0VadXhZVUU4UGRyaFhFMUtrZjFiQUZsbjJ2dE9WTExDbzU2QTc2T0swUkU?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "«فاليوسترات»: عقارات دبي تدخل مرحلة جديدة من النمو المستدام - صحيفة الخليج",
-   "text": " «فاليوسترات»: عقارات دبي تدخل مرحلة جديدة من النمو المستدام &nbsp;&nbsp; صحيفة الخليج ",
-   "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxPYmREX2NzQUlpYUZRcmczeEtTdFZVUnZYT1ZDdXN2Zm5KN3V2UmZjOWt2XzVyb0FmMUdwYWpwSUdaWGowY0R4ZWh1YmU1eDJYZjRaRzl2d29EeW9vdGNEUWZTcjNCWm14R1JZd3F1TnBjXzRrcWN5YU9zVXNMZ2Yzam9SYjdNOTBlWXlNUmt2WWx0OXpPdFhycXd4aTN3UXlJREpOc1NPUDg5aW54VTNfcVl1RXRPYW1sZWlHV01lVlBzNU1pZ2FrdzlfR19PWmg3aURlRVFFNGpwRXZRbnNMM2tYMnpFOHN1OEtxRzlzVUh4TUtmZEZvaTRXQWJ1SjcwWG8zeWFoM2w3Z0s1Y1hMSWlHUjd0UzYwTURLRlItTTFJMTRFMy1mXzBjVGZXSDgzcHV4bFBGdzNnMEtWWnF2SUlKM0lCQWg4YzdVek5KbElULVhHN3FvQm5nU1IybXZMZnRYbzVxenZfZXRjdmgzeUtEUHR6WkM4UEplcFN5aExMc2c1ejE2SXBNVzZ3RmdFbWZsTTZucXg1Mm9jSzd3cG5kamdnWEI5VnFpTFRYYldYbV90T0pQWmpVam02cm1UYkNSS2Y1d2ZqNV9NRGRtVGc1ZU52U19BWFFIZ3hZTFZlYzJlMkdua3pGTzN0R1ctd0I2X0JmR3BraURDaVpldC1aNnF0Vzc2eXA1Y1ZuNFQ1TVlFV0hwRWhpbVBhaFFRVWJsWWtTQ1l1Wl91RWNYQ0h2Rzg0aHFqN0JjODE3VHRrUGxoX2o3d0VadXhZVUU4UGRyaFhFMUtrZjFiQUZsbjJ2dE9WTExDbzU2QTc2T0swUkU?oc=5",
-   "date": "2026-11-11",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-11T19:39:14Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMia0FVX3lxTE83ajhreHFyNldRS29mZzdubldIZU56U3Bjd3JCT1lIbUxFa3RJdm4yemtOWElqYnBqRjl0SVJ4QUYzNExqOUxiS3JMZzhqYmI3d3lpSUg3RE4xdkdMVThmX2xqRlNvd0QtMkFv?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "5.9 % نمو إيجارات العقارات الصناعية في دبي خلال عام - البيان",
-   "text": " 5.9 % نمو إيجارات العقارات الصناعية في دبي خلال عام &nbsp;&nbsp; البيان ",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83ajhreHFyNldRS29mZzdubldIZU56U3Bjd3JCT1lIbUxFa3RJdm4yemtOWElqYnBqRjl0SVJ4QUYzNExqOUxiS3JMZzhqYmI3d3lpSUg3RE4xdkdMVThmX2xqRlNvd0QtMkFv?oc=5",
-   "date": "2026-11-11",
-   "dateApprox": false,
-   "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-11-11T19:39:14Z"
   }
