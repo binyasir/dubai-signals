@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T20:36:15Z",
- "newThisRun": 2,
+ "generatedAt": "2026-11-30T08:31:04Z",
+ "newThisRun": 3,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -49,34 +49,64 @@
    "source": "r/UAE",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 9,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 27,
+   "items": 8,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 13,
+   "items": 12,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/new-projects/%d8%a7%d9%85%d8%aa%d9%8a%d8%a7%d8%b2-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b0%d8%a7-%d9%81%d9%88%d9%84%d8%aa-%d9%84%d9%84%d9%85%d9%83%d8%a7%d8%aa%d8%a8-%d9%81/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«امتياز» تطلق مشروع \"ذا فولت\" للمكاتب في منطقة مجان بدبي",
+   "text": "أطلقت شركة امتياز للتطوير العقاري Imtiaz Developments مشروعها العقاري التجاري الجديد «ذا فولت» The Vault by Imtiaz في منطقة مجان&#8230;",
+   "url": "https://masdarak.com/new-projects/%d8%a7%d9%85%d8%aa%d9%8a%d8%a7%d8%b2-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b0%d8%a7-%d9%81%d9%88%d9%84%d8%aa-%d9%84%d9%84%d9%85%d9%83%d8%a7%d8%aa%d8%a8-%d9%81/",
+   "date": "2026-11-30",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-11-30T08:31:03Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmxZTDB6VGNMOVg2M2NES0tlRUhCd3VTZ2RYNDhNaTZGdzdpOVZTMXZucExmMEViRzhJMU5LS0toblNmcG9TdXZuZnhRVWwtVmNWeENlV3MySzNsYUJYbHpaSVRvT3hoMUxyWDlKYTY3eUYwY0tlSURkaFRJTG82My1fYUNhR25fRGFpSTUwYTRJV3dMUktUZHlJWDJQaFhwa1N5VURodGRQV2xIT3hNYVk3MnJzazJGWGgtVHJ3NHRnSmM2emdB?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "‘The big investors are afraid’: US-Iran war prompts Pakistanis to rethink Dubai property bets - CNA",
+   "text": " ‘The big investors are afraid’: US-Iran war prompts Pakistanis to rethink Dubai property bets &nbsp;&nbsp; CNA ",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmxZTDB6VGNMOVg2M2NES0tlRUhCd3VTZ2RYNDhNaTZGdzdpOVZTMXZucExmMEViRzhJMU5LS0toblNmcG9TdXZuZnhRVWwtVmNWeENlV3MySzNsYUJYbHpaSVRvT3hoMUxyWDlKYTY3eUYwY0tlSURkaFRJTG82My1fYUNhR25fRGFpSTUwYTRJV3dMUktUZHlJWDJQaFhwa1N5VURodGRQV2xIT3hNYVk3MnJzazJGWGgtVHJ3NHRnSmM2emdB?oc=5",
+   "date": "2026-11-29",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-11-30T08:31:03Z"
+  },
   {
    "id": "rs:https://masdarak.com/new-projects/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%b7%d8%b1%d8%ad-1800-%d9%81%d9%8a%d9%84%d8%a7-%d9%88%d9%85%d9%86%d8%b2%d9%84-%d8%aa%d8%a7%d9%88%d9%86-%d9%87%d8%a7/",
    "platform": "RSS",
@@ -3791,36 +3821,6 @@
    "title": "Dubai real estate rentals maintain record pace - News of Bahrain",
    "text": " Dubai real estate rentals maintain record pace &nbsp;&nbsp; News of Bahrain ",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeEN4TW5pejFkSDRja09jYzlDS0MxUDJuenIwS1JGaTh2bFZXUlFoSjBGbkZQbjNhb0xTenVwS2I2VWRSTXdIRDhyR2pkVElsVkhaQTdPU2JESUJrSTRQUXlYLTdtWk90d1JCbGhULWp4M2pOMWNmV2ZpcDRWTHJmb2JWOEZJalAwX2RvS01pRGY?oc=5",
-   "date": "2026-11-11",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-11T19:39:14Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMigAFBVV95cUxNQW41N0g2ZXdpalBuQjh6MXNELVNhWTZ4T0tPLXZtaUlLN3BFUkkxblI0QU1KdWxKZC14ZE53bXdSeVpOdWZDb3pib0gwSmNiVVJCSWNGS3hiRVNIQjZJdjZJRlhpeGhlTHFWelJzdnBnWGloODg0OVFwdXRUcHRwcw?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property market sees $41bn in mortgages as off-plan sales slump - Arabian Business",
-   "text": " Dubai property market sees $41bn in mortgages as off-plan sales slump &nbsp;&nbsp; Arabian Business ",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQW41N0g2ZXdpalBuQjh6MXNELVNhWTZ4T0tPLXZtaUlLN3BFUkkxblI0QU1KdWxKZC14ZE53bXdSeVpOdWZDb3pib0gwSmNiVVJCSWNGS3hiRVNIQjZJdjZJRlhpeGhlTHFWelJzdnBnWGloODg0OVFwdXRUcHRwcw?oc=5",
-   "date": "2026-11-11",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-11T19:39:14Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdzU5UEVGUFN2Q3JJQlpMM0Q3MXdQenJRcmFveGg4cHFNRXlIeDhfNnllQUNSVW5aV1JfS3NJS2k3WjA0UXU3eGxkdU9pYTI4VDBDdDl2RldmMGlTNWZXdjlQZ1lGYUJqZ3pzNXltTmZ5cll3dkhfeEMtQkNmTFdKNjVJbzdhSTRTWkpzMm5HWHJGSFFEU2NUVlhVRzNrQmpsem1NNmpwdmVuTlhNdFVXSFZaYmRNQzdfczk4aUU5aU41QlV6QXNFeHhBeXJHXzY5aWZDNi0yTlIxLW5GZUltOHI1dFRWeXVBWkhsNUUtN0YxWVJXWUNFeXZQX3pSLWE2Z1RkRTF2Y21JN1JhSkZoQkY3bWdjX3ZqaDJOMG1ZdFJPb2RnUmdVQ29ReVFzeWIzWWRIZ19FR01wanlNcmlJQkVNNA?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Why Indian Investors Are Exploring Dubai’s Property Market: Sushil Chouhan’s Perspective on Palm Jebel Ali, Emaar South, Dubai South and Emerging Investment Opportunities - First India",
-   "text": " Why Indian Investors Are Exploring Dubai’s Property Market: Sushil Chouhan’s Perspective on Palm Jebel Ali, Emaar South, Dubai South and Emerging Investment Opportunities &nbsp;&nbsp; First India ",
-   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdzU5UEVGUFN2Q3JJQlpMM0Q3MXdQenJRcmFveGg4cHFNRXlIeDhfNnllQUNSVW5aV1JfS3NJS2k3WjA0UXU3eGxkdU9pYTI4VDBDdDl2RldmMGlTNWZXdjlQZ1lGYUJqZ3pzNXltTmZ5cll3dkhfeEMtQkNmTFdKNjVJbzdhSTRTWkpzMm5HWHJGSFFEU2NUVlhVRzNrQmpsem1NNmpwdmVuTlhNdFVXSFZaYmRNQzdfczk4aUU5aU41QlV6QXNFeHhBeXJHXzY5aWZDNi0yTlIxLW5GZUltOHI1dFRWeXVBWkhsNUUtN0YxWVJXWUNFeXZQX3pSLWE2Z1RkRTF2Y21JN1JhSkZoQkY3bWdjX3ZqaDJOMG1ZdFJPb2RnUmdVQ29ReVFzeWIzWWRIZ19FR01wanlNcmlJQkVNNA?oc=5",
    "date": "2026-11-11",
    "dateApprox": false,
    "language": "en",
