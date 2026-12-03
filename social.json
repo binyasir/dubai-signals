@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-02T02:44:13Z",
- "newThisRun": 10,
+ "generatedAt": "2026-12-03T07:32:40Z",
+ "newThisRun": 12,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 17,
-  "reddit": 94,
-  "rss": 139
+  "reddit": 93,
+  "rss": 140
  },
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "source": "r/UAE",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/expats",
@@ -60,23 +60,98 @@
   {
    "source": "المصدر العقاري",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 11,
+   "items": 26,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 7,
+   "items": 23,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/real-estate-indicators/778-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%ac%d8%b2%d8%b1-%d8%af%d8%a8/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "778 مليون دولار مبيعات العقارات في جزر دبي خلال نوفمبر .. الأعلى شهرياً في 2026",
+   "text": "سجلت مبيعات العقارات في جزر دبي خلال نوفمبر 2026 نحو 778.1 مليون دولار (2.86 مليار درهم)، عبر 406 صفقات بيع،&#8230;",
+   "url": "https://masdarak.com/real-estate-indicators/778-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%ac%d8%b2%d8%b1-%d8%af%d8%a8/",
+   "date": "2026-12-03",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-03T07:32:39Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT01EcnRHSG9wa1Q0ZmlzV1BlcmtuR3hFVVZZOWh2emNJWTBnLVlxZXg4a29RZnRFOU15eGp3NVE2cU5veXN2NUZqN2pPS1RhVlJRRUZGaGZrOUpPZ0lhNU02VlR2NVlCbDRkZGx0Wmt5ZkRNTGtZZ3hyMDY4WUEzaWlKZVVtZmY1cmNDQTBJUDJrd3JIdDlGT2lfWnlaVUxoRE1vVV84MnpLUlFETUdYXzcyUVBua1VTM2dsT2FyNkJrN3NLNWdQMUNmbU5YTDlRMkM3VHlFMkVsNWkxUjVGMGJHZDlISENQRjV2R0pmTTlKMGFMSkFxeTBXRWxLTGpUeXFiZG9MQ0dCTjJ4eEd3Rkw1WnNUSjhzM1p3cUdvWGtiVFNEOU5hMHJtX2QyYjVrczlIM1A2bURFTmdVbEtWNQ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "عقارات دبي في 2027.. أين تكمن الفرص؟ - أريبيان بزنس",
+   "text": " عقارات دبي في 2027.. أين تكمن الفرص؟ &nbsp;&nbsp; أريبيان بزنس ",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT01EcnRHSG9wa1Q0ZmlzV1BlcmtuR3hFVVZZOWh2emNJWTBnLVlxZXg4a29RZnRFOU15eGp3NVE2cU5veXN2NUZqN2pPS1RhVlJRRUZGaGZrOUpPZ0lhNU02VlR2NVlCbDRkZGx0Wmt5ZkRNTGtZZ3hyMDY4WUEzaWlKZVVtZmY1cmNDQTBJUDJrd3JIdDlGT2lfWnlaVUxoRE1vVV84MnpLUlFETUdYXzcyUVBua1VTM2dsT2FyNkJrN3NLNWdQMUNmbU5YTDlRMkM3VHlFMkVsNWkxUjVGMGJHZDlISENQRjV2R0pmTTlKMGFMSkFxeTBXRWxLTGpUeXFiZG9MQ0dCTjJ4eEd3Rkw1WnNUSjhzM1p3cUdvWGtiVFNEOU5hMHJtX2QyYjVrczlIM1A2bURFTmdVbEtWNQ?oc=5",
+   "date": "2026-12-02",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-03T07:32:40Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1NGRXpxLUxTZXlwd2NyZ2dRc2hWTDZRdWRsUFg5TjBZTk90c2tJQk9Ga3hWclJsWnJfSXlZTloyWkZ3a2lmSVZDSGxVWWdHLWNYSDJDdkVSd29EX1F2Rk1GWllUdHg5MEJyNXI1aS1LT0V3TkhnYUJtSDlkMzYxSDhUNXJVY3gtRXVxZ0tYWHV5SllRRmdYX2tmdi0tQnc3d2xNVDhFc3JDUy160gGsAUFVX3lxTE9fU0ZFenEtTFNleXB3Y3JnZ1FzaFZMNlF1ZGxQWDlOMFlOT3Rza0lCT0ZreFZyUmxacl9JeVlOWjJaRndraWZJVkNIbFVZZ0ctY1hIMkN2RVJ3b0RfUXZGTUZaWVR0eDkwQnI1cjVpLUtPRXdOSGdhQm1IOWQzNjFIOFQ1clVjeC1FdXFnS1hYdXlKWVFGZ1hfa2Z2LS1Cdzd3bE1UOEVzckNTLXo?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai property market shifts focus from sales to long-term value - Khaleej Times",
+   "text": " Dubai property market shifts focus from sales to long-term value &nbsp;&nbsp; Khaleej Times ",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1NGRXpxLUxTZXlwd2NyZ2dRc2hWTDZRdWRsUFg5TjBZTk90c2tJQk9Ga3hWclJsWnJfSXlZTloyWkZ3a2lmSVZDSGxVWWdHLWNYSDJDdkVSd29EX1F2Rk1GWllUdHg5MEJyNXI1aS1LT0V3TkhnYUJtSDlkMzYxSDhUNXJVY3gtRXVxZ0tYWHV5SllRRmdYX2tmdi0tQnc3d2xNVDhFc3JDUy160gGsAUFVX3lxTE9fU0ZFenEtTFNleXB3Y3JnZ1FzaFZMNlF1ZGxQWDlOMFlOT3Rza0lCT0ZreFZyUmxacl9JeVlOWjJaRndraWZJVkNIbFVZZ0ctY1hIMkN2RVJ3b0RfUXZGTUZaWVR0eDkwQnI1cjVpLUtPRXdOSGdhQm1IOWQzNjFIOFQ1clVjeC1FdXFnS1hYdXlKWVFGZ1hfa2Z2LS1Cdzd3bE1UOEVzckNTLXo?oc=5",
+   "date": "2026-12-02",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-03T07:32:39Z"
+  },
+  {
+   "id": "yt:lzPD7k_C8Rc",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "betterhomes Abu Dhabi | Real Estate Agency",
+   "title": "Happy 55th Eid Al Etihad | betterhomes",
+   "text": "Every story we tell begins with a country that opened its doors.\n\nIn 1971, the UAE’s Founding Fathers laid the foundations for a united nation, built on a shared vision for the future. Since then, people from across the world have come here to build a life of their own.\n\nIn 1986, Linda Mahoney opened the doors to betterhomes.\n\nWe come from different countries, different cultures and different walks of life, yet we all call the UAE home.\n\nFor 40 years, we’ve watched strangers become neighbours, neighbours become friends, and houses become homes.\n\nToday, as the UAE celebrates 55 years of unity, ",
+   "url": "https://www.youtube.com/watch?v=lzPD7k_C8Rc",
+   "date": "2026-12-02",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "3 views",
+   "firstSeenAt": "2026-12-03T07:32:06Z"
+  },
+  {
+   "id": "yt:MRiKMJz1F3Y",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "Allsopp & Allsopp",
+   "title": "How to Become a Millionaire Real Estate Agent in Dubai (2027)",
+   "text": "Want to build a career in Dubai real estate? Join our recruitment webinar on Wednesday 9 December at 4:30pm UAE / 12:30pm UK: \n\nhttps://www.allsoppandallsopp.com/dubai/uk-agent-webinar?utm_source=facebook&utm_medium=paid_social&utm_campaign=dec_09_webinar&utm_content=digital\n\nCarl Allsopp sits down with Naomi Slakmon, our Head of Talent Acquisition, to talk about what it really takes to make it as a real estate agent in Dubai, and why some of the most successful agents never worked in sales before.\nIn this episode:\n\nHow 30 to 50 genuine multimillionaires have come through Allsopp & Allsopp\nThe",
+   "url": "https://www.youtube.com/watch?v=MRiKMJz1F3Y",
+   "date": "2026-12-02",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "659 views",
+   "firstSeenAt": "2026-12-03T07:32:05Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1VJSTZpeUJHRW42S3cxU2xzblBnUm5aa0tyUFFOU0FvNWpOLXpUd09HYXYtSVh0RWxzb1J4dlFwYlZTUmFKY0tGYms4SHA0WURjejNlRjZmbDZIcFNPdmgzWU5XQXJQWGIzRkNxNzJLQ1hRSmRYZ1dPNGJnc25hS0dyeHA2c0NxYUs0dG1PSTdNaDI1QUdXcU55NnducGlJd3BN0gG2AUFVX3lxTE1BXzFZUmpLQnVJZ0N0Y1BnVUFYOF9sOHBVZnF4WmJqRkk2YXpuWTZvUVBWdUNmNGRUVTktb1hTX1pobXhiN3RYcFZVQjVPOEdqam5DVElLSS1yMUhWcTV6RGhxS0Joci1jVHNmWmhReHpGN3VBalhjM3I4N0hhaW8zR0lHblpXd3hIcHJZdC1RMHFZelQwaUxkOEh3aEVPeG9SZTc1bFJKV3BpRHNYR1FlUVlGUHdB?oc=5",
    "platform": "RSS",
@@ -1623,6 +1698,21 @@
    "firstSeenAt": "2026-11-19T07:31:02Z"
   },
   {
+   "id": "rs:https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTVFOaS1VczU4QU9QN1hiQlhtN2FhRkpqVkZDVGUwSDJKT3gtaUtkVjhJWFNGVnZnZVN4czVzVFpEQ0Z5Mlo2RG8xMHhDMHl2eDN4cFZYS182eVNfeHkwcWgtNWZrdFB3XzI3S2diOXRQOWRCZHJjcXd6V29aXzBvYkFHYmpiT1RUQ0c2SWZpUWxpWkVPYU5DY096OXlWeS01RndnM3RGZnFVWjhranl0TzRMR2hIZC1wQkEzMkJWOTVmQzJpdGdxTHlwbEk1TjdfTHN0VWRjQWpZLW9HWE5RajVSSG5jN2tDVVJwcUpGZzdqMjRMcDZLc0dSWjJNcS1nUGNaSS00VHBJRENSbllkeG9BRUZlRnpsaGREV05NSXJDM3hWb0pzUjcxbHJKOU9pYU1xbnlsWDd4VXZ6Nnl0R1V3OXN3UDF5X3Z5YkxnaHhIQXBPTFdvRTVyQWJaVlA1b2NkYWFMdi1XQkR3TkkxTTNuX0p0MFUwa3R3d3VzSVVlRDdxbzIwOFNZSQ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "مباشر | متوسط أسعار العقارات في دبي يرتفع خلال أكتوبر - Mubasher",
+   "text": " مباشر | متوسط أسعار العقارات في دبي يرتفع خلال أكتوبر &nbsp;&nbsp; Mubasher ",
+   "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTVFOaS1VczU4QU9QN1hiQlhtN2FhRkpqVkZDVGUwSDJKT3gtaUtkVjhJWFNGVnZnZVN4czVzVFpEQ0Z5Mlo2RG8xMHhDMHl2eDN4cFZYS182eVNfeHkwcWgtNWZrdFB3XzI3S2diOXRQOWRCZHJjcXd6V29aXzBvYkFHYmpiT1RUQ0c2SWZpUWxpWkVPYU5DY096OXlWeS01RndnM3RGZnFVWjhranl0TzRMR2hIZC1wQkEzMkJWOTVmQzJpdGdxTHlwbEk1TjdfTHN0VWRjQWpZLW9HWE5RajVSSG5jN2tDVVJwcUpGZzdqMjRMcDZLc0dSWjJNcS1nUGNaSS00VHBJRENSbllkeG9BRUZlRnpsaGREV05NSXJDM3hWb0pzUjcxbHJKOU9pYU1xbnlsWDd4VXZ6Nnl0R1V3OXN3UDF5X3Z5YkxnaHhIQXBPTFdvRTVyQWJaVlA1b2NkYWFMdi1XQkR3TkkxTTNuX0p0MFUwa3R3d3VzSVVlRDdxbzIwOFNZSQ?oc=5",
+   "date": "2026-11-18",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-03T07:32:40Z"
+  },
+  {
    "id": "rs:https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2tlUklsOWRaU0Q5N01KMzVNdHFGRzYyNkxkMGhlbjlWTVQyMzUzY3hWQ3VvbXNkX09tNlRYVHZWNklqaU5aX09MRHZta2JINmpCeTFidGI4OGZ0SjgtV1owd2lyRGdRUmxjUlFNb0NTWVVvMVJFR1RINUJoeGVweHJtdVZhZW45TjAxb2s2RUt2YXh4TEdBck5RSzcxcnVHWEs3YVZNU1BzOUh1Z2dhaER2cVFLZVNkQ2RqcjFjYw?oc=5",
    "platform": "RSS",
    "channel": "News",
@@ -1831,6 +1921,36 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-18T07:35:03Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMickFVX3lxTE4xRm1FWmNDeDRwY2lBdmNfaGRRUTc3ZE9zLThxUDBTQWwySXNWTWRLSlZDa0JQaWczLTBTYnJraXpDY2FjNGhDVlF5elptcTRfQ3B3blRWdDQxWmtNejUwTDV6b1lMdjdPOHZlam84ZUVRZw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "85.3 مليار درهم مبيعات العقارات الفاخرة في دبي خلال 10 شهور - الإمارات اليوم",
+   "text": " 85.3 مليار درهم مبيعات العقارات الفاخرة في دبي خلال 10 شهور &nbsp;&nbsp; الإمارات اليوم ",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xRm1FWmNDeDRwY2lBdmNfaGRRUTc3ZE9zLThxUDBTQWwySXNWTWRLSlZDa0JQaWczLTBTYnJraXpDY2FjNGhDVlF5elptcTRfQ3B3blRWdDQxWmtNejUwTDV6b1lMdjdPOHZlam84ZUVRZw?oc=5",
+   "date": "2026-11-17",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-03T07:32:40Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMikwRBVV95cUxQaS05c3VCYl8zZ0lqM2p6WUl3dEVaeVhhenNUZHUzT1NjclV3cm9wX3VYTU1GaFg5OEtsN3NaRlVSbE4wZDNrYko3RkZNUWFpbVZobVYxclowZzlkU3F5WWVab2hFVDR6dUhIdGpTNWV4YnB1MHVVWVRvZE1iVXk4U25UMjVmZWUyMG1IZ2k0MTN2ZUxyTWNVcV9oTHhfWEtjOUZNWURZR0hmcGhNZlRmeWRKWDVhMlU3aTg5VU9QNXFaNkQxS1FHMkJfS3U4WGZfT1VzckxfSGsxd2FwTFZwTkR4Y1p2ckJMakRBdks2cFEzdGVXX24wZ2I0M00yTFJIUi1hS0xieEx6V1FaWlhaV1hCVnZJaDZhYlRoWk1tZVdXcnE0NHFPLUlYa1EzZDZwQ0tEUF9QNHc2SzZERVU3VEdGc3lLM25qRjZKSjBqNUVKTTdRYXBQMXpfaE51c0Y4NkFWZTd0Nk5HX2FtVTY2Y3p4UlNVaWpobTVNUXlrX2hzX3lGVmQzZHI5TjNVcnlhRGxYSjFqVGRad2xGbk5FOHVLSmdEdE84U2xXaWU2RDVmTkstN3JFdDBhYUV0RWlUWDhQTElkWGZDTzJtWGRZdEVDalZ6UnBHenZBb0xpV0NfdWRQTjVNR1JUdm1Xc3lxc1BYUXJ0dWJ6bWZpdFBpYXpNWmRQeUlWRVQ5aVU1Mkk2N0U?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "بأرباح تطوير 47%.. عقارات الإمارات تتفوق عالمياً - صحيفة الخليج",
+   "text": " بأرباح تطوير 47%.. عقارات الإمارات تتفوق عالمياً &nbsp;&nbsp; صحيفة الخليج ",
+   "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxQaS05c3VCYl8zZ0lqM2p6WUl3dEVaeVhhenNUZHUzT1NjclV3cm9wX3VYTU1GaFg5OEtsN3NaRlVSbE4wZDNrYko3RkZNUWFpbVZobVYxclowZzlkU3F5WWVab2hFVDR6dUhIdGpTNWV4YnB1MHVVWVRvZE1iVXk4U25UMjVmZWUyMG1IZ2k0MTN2ZUxyTWNVcV9oTHhfWEtjOUZNWURZR0hmcGhNZlRmeWRKWDVhMlU3aTg5VU9QNXFaNkQxS1FHMkJfS3U4WGZfT1VzckxfSGsxd2FwTFZwTkR4Y1p2ckJMakRBdks2cFEzdGVXX24wZ2I0M00yTFJIUi1hS0xieEx6V1FaWlhaV1hCVnZJaDZhYlRoWk1tZVdXcnE0NHFPLUlYa1EzZDZwQ0tEUF9QNHc2SzZERVU3VEdGc3lLM25qRjZKSjBqNUVKTTdRYXBQMXpfaE51c0Y4NkFWZTd0Nk5HX2FtVTY2Y3p4UlNVaWpobTVNUXlrX2hzX3lGVmQzZHI5TjNVcnlhRGxYSjFqVGRad2xGbk5FOHVLSmdEdE84U2xXaWU2RDVmTkstN3JFdDBhYUV0RWlUWDhQTElkWGZDTzJtWGRZdEVDalZ6UnBHenZBb0xpV0NfdWRQTjVNR1JUdm1Xc3lxc1BYUXJ0dWJ6bWZpdFBpYXpNWmRQeUlWRVQ5aVU1Mkk2N0U?oc=5",
+   "date": "2026-11-17",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-03T07:32:40Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMHZ0NFZVaTU0aVhpcGZ6Q0VMYjFrR1Z3c09yN0YzWWZKTmpmaHlhWFRack1xbzdsNFZPS3htc2xNQWtQQVJqN3FpLU9JeUdFLVdmeVVYdU8wVVAzb2Y4b2RabFluYmJDVE9RbWNGYXU5UlBRMHA4TlktT2hoblpaQXFGbzlPVFdpY2hHcVlxZVJsLUs4S3NSWGxrcjB3d2lPUGpLbXNFOUZEYzgyT21HSzRhY08wQ0hYWVg4VGRMaUFqcXY5LUZBV0tVQUFFSVJDQWFnS01yVjY?oc=5",
@@ -3706,126 +3826,6 @@
    "language": "en",
    "engagement": "313 views",
    "firstSeenAt": "2026-11-13T19:46:10Z"
-  },
-  {
-   "id": "yt:w7oHjAqJ4YQ",
-   "platform": "YouTube",
-   "channel": "YouTube",
-   "stream": "social",
-   "account": "betterhomes",
-   "title": "What’s next for Dubai, as residents see it | Future Living Report",
-   "text": "Most people who call Dubai home plan to stay, and many plan to stay longer than before.\n\n- 70% of residents say their confidence in Dubai held or grew this year\n- 69% plan to stay at least another ten years, up from 59% last year\n- 32% now own their home\n\nMore than half of tenants expect to buy within three years\nThese figures come from our third Future Living Report. Nearly 2,000 residents from 63 nationalities told us how they live, rent, buy and invest, and where they see themselves next.\n\n\nRichard Waind is joined by Harry Martin, Head of Off-Plan & Capital Markets, and Larry Scrivens, Seni",
-   "url": "https://www.youtube.com/watch?v=w7oHjAqJ4YQ",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "105 views",
-   "firstSeenAt": "2026-11-13T19:46:10Z"
-  },
-  {
-   "id": "yt:GRCZMnsPxk0",
-   "platform": "YouTube",
-   "channel": "YouTube",
-   "stream": "social",
-   "account": "betterhomes Abu Dhabi | Real Estate Agency",
-   "title": "Living in Abu Dhabi with family: Why location matters | Abu Dhabi Real Estate",
-   "text": "Moving to Abu Dhabi with your family? For most people, the school comes first, and the home follows.\n\nWanting to live 10 minutes from school makes sense, but it isn't always possible. If your children are at school near Reem Island, there aren't really villas close by until Reem Hills is complete. And traffic changes: a viewing on a Tuesday afternoon can feel very different from the same drive on a Friday.\n\nThe full conversation on renting or buying when you move to Abu Dhabi is in Brokers After Hours Ep 2: https://www.youtube.com/watch?v=57-YgZi1TyA&list=PLfXekGlpOooc&t=195s\n\n#MovingToAbuDhab",
-   "url": "https://www.youtube.com/shorts/GRCZMnsPxk0",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "12 views",
-   "firstSeenAt": "2026-11-13T19:46:10Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/real-estate-indicators/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%81%d9%84%d9%84-%d9%82%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d9%86%d8%b4%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%88%d8%b6%d8%a9-%d9%84%d9%84%d8%a8%d9%8a/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "أسعار الفلل قيد الإنشاء المعروضة للبيع في \"عقارات جميرا للجولف\" بدبي ترتفع 11.2%",
-   "text": "ارتفع متوسط سعر القدم المربعة للفلل الجديدة قيد الإنشاء والمعروضة للبيع في منطقة عقارات جميرا للجولف Jumeirah Golf Estates بدبي&#8230;",
-   "url": "https://masdarak.com/real-estate-indicators/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%81%d9%84%d9%84-%d9%82%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d9%86%d8%b4%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d9%88%d8%b6%d8%a9-%d9%84%d9%84%d8%a8%d9%8a/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-13T06:50:53Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/real-estate-indicators/52-%d9%85%d9%86-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d8%b9%d9%86-%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b1%d8%ac%d8%a7%d9%86-%d8%a8%d8%b1/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "52 % من البحث عن عقارات في جزيرة المرجان برأس الخيمة يأتي من خارج الإمارات",
-   "text": "استحوذت عمليات البحث القادمة من خارج دولة الإمارات على 46.8% من إجمالي عمليات البحث عن العقارات في جزيرة المرجان برأس&#8230;",
-   "url": "https://masdarak.com/real-estate-indicators/52-%d9%85%d9%86-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab-%d8%b9%d9%86-%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b1%d8%ac%d8%a7%d9%86-%d8%a8%d8%b1/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-13T06:50:53Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d8%a3%d8%b1%d8%a7%d8%af%d9%8e-%d9%88%d8%b9%d9%84%d9%8a%d8%a7-%d8%aa%d8%af%d8%b1%d8%b3%d8%a7%d9%86-%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d9%85%d8%b4%d8%b1%d9%88%d8%b9%d9%8a%d9%86/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«أرادَ» و«عليا» تدرسان تطوير مشروعين سكنيين بـ 1.63 مليار دولار في دبي وأبوظبي",
-   "text": "وقّعت شركة أرادَ كابيتال Arada Capital، الذراع المتخصصة في إدارة الاستثمارات والصناديق التابعة لمجموعة أرادَ العقارية، مذكرة تفاهم مع شركة&#8230;",
-   "url": "https://masdarak.com/business-news/%d8%a3%d8%b1%d8%a7%d8%af%d9%8e-%d9%88%d8%b9%d9%84%d9%8a%d8%a7-%d8%aa%d8%af%d8%b1%d8%b3%d8%a7%d9%86-%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d9%85%d8%b4%d8%b1%d9%88%d8%b9%d9%8a%d9%86/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-13T06:50:53Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d8%a7%d9%84%d8%b9%d8%a8%d8%a7%d8%b1-%d9%85%d8%b4%d8%aa%d8%b1%d9%88-%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b9%d9%85%d8%a7%d8%b1-%d9%8a%d9%88%d8%a7%d8%b5%d9%84%d9%88%d9%86-%d8%b3%d8%af/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "العبار: مشترو عقارات \"إعمار\" يواصلون سداد الأقساط دون تأخير رغم الظروف الإقليمية",
-   "text": "أكد محمد العبار، المؤسس والعضو المنتدب لشركة إعمار العقارية، أن مشتري الوحدات العقارية التابعة للشركة يواصلون سداد أقساطهم وفق المواعيد&#8230;",
-   "url": "https://masdarak.com/business-news/%d8%a7%d9%84%d8%b9%d8%a8%d8%a7%d8%b1-%d9%85%d8%b4%d8%aa%d8%b1%d9%88-%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b9%d9%85%d8%a7%d8%b1-%d9%8a%d9%88%d8%a7%d8%b5%d9%84%d9%88%d9%86-%d8%b3%d8%af/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-13T06:50:53Z"
-  },
-  {
-   "id": "rd:t3_1xulmm1",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/dubai",
-   "title": "golden visa for family abroad",
-   "text": "   hello!   i recently got my golden visa as distinguished student and want to sponsor my parents who visit me sometimes here. and i have a couple of questions if anyone can help       my parents can only come for around 2 consecutive weeks, so which steps should be completed beforehand so they can finalize everything while they are here in less than 2 weeks ?     father already has his visa on someone, should he cancel it from now? or is there a way to change it while he is here     has anyone faced rejections regarding sponsoring their parents before? if so why and what did you change ?     ",
-   "url": "https://www.reddit.com/r/dubai/comments/1xulmm1/golden_visa_for_family_abroad/",
-   "date": "2026-11-12",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-13T06:50:19Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzFYdXBMSjQ3LVp4bHFWRUZvQkMwamNNUTFZSzgyOHNnTld4aVA2TVpfUEdra1F1X0ZuaDZlM2FxbWVXS1FPUUZZamhaMzZNRl9sVlMzWVozaU9pYnZ6ZE1HZFpESzRIMmFUcThGUlptdVd0VWhFQjBFdU1ZQi1oSU9WQVZaUWlKSzdDd2JnbW1XRFppTzNzX2c1RTJnMW9jdjA5dGNvaDVyakQ3eGc?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Watch Damac Group on Dubai, Real Estate, Global Growth in 2026 - Bloomberg.com",
-   "text": " Watch Damac Group on Dubai, Real Estate, Global Growth in 2026 &nbsp;&nbsp; Bloomberg.com ",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzFYdXBMSjQ3LVp4bHFWRUZvQkMwamNNUTFZSzgyOHNnTld4aVA2TVpfUEdra1F1X0ZuaDZlM2FxbWVXS1FPUUZZamhaMzZNRl9sVlMzWVozaU9pYnZ6ZE1HZFpESzRIMmFUcThGUlptdVd0VWhFQjBFdU1ZQi1oSU9WQVZaUWlKSzdDd2JnbW1XRFppTzNzX2c1RTJnMW9jdjA5dGNvaDVyakQ3eGc?oc=5",
-   "date": "2026-11-12",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-12T19:58:50Z"
   }
  ]
 }
