@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-04T07:59:03Z",
- "newThisRun": 3,
+ "generatedAt": "2026-12-04T20:54:55Z",
+ "newThisRun": 8,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 16,
-  "reddit": 92,
-  "rss": 142
+  "youtube": 19,
+  "reddit": 88,
+  "rss": 143
  },
  "sources": [
   {
@@ -55,7 +55,7 @@
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "https://masdarak.com/feed/",
@@ -66,17 +66,77 @@
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 34,
+   "items": 22,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 8,
+   "items": 21,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiekFVX3lxTFBaWWJrV3U2VklGQVdfbDdsT2JBdUdSSUF3VU5UanJ0NXJEYU52bndSQzNFTWRLUGV4VDNoZHRHbGpScmE0ZHptSWNiYXNZZG1GSzh3TFhoa2lBUWFXMDIxS2xZSlhuLWhfMlZHOG55akg0TWp0SUpVNTVB?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai real estate records $14.8bn in November transactions as mortgage values surge 19% - Arabian Business",
+   "text": " Dubai real estate records $14.8bn in November transactions as mortgage values surge 19% &nbsp;&nbsp; Arabian Business ",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaWWJrV3U2VklGQVdfbDdsT2JBdUdSSUF3VU5UanJ0NXJEYU52bndSQzNFTWRLUGV4VDNoZHRHbGpScmE0ZHptSWNiYXNZZG1GSzh3TFhoa2lBUWFXMDIxS2xZSlhuLWhfMlZHOG55akg0TWp0SUpVNTVB?oc=5",
+   "date": "2026-12-04",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-04T20:54:55Z"
+  },
+  {
+   "id": "yt:tZqM53ASWmo",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "Allsopp & Allsopp",
+   "title": "Are Dubai Property Prices Falling?",
+   "text": "The data says median prices are down 3.2% to AED 1,589 per sq ft. Matty Kaye thinks sellers need to be closer to 10% below last year to sell.\nTaking Care of Business, the Allsopp & Allsopp podcast.\nWatch the full episode: https://www.youtube.com/watch?v=58GqGmUF4y0\n#Shorts #DubaiPropertyPrices #DubaiRealEstate #JBR",
+   "url": "https://www.youtube.com/shorts/tZqM53ASWmo",
+   "date": "2026-12-04",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "283 views",
+   "firstSeenAt": "2026-12-04T20:54:21Z"
+  },
+  {
+   "id": "yt:66_9WkBTRfI",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "betterhomes Abu Dhabi | Real Estate Agency",
+   "title": "F1 Abu Dhabi 2026: who wins on Sunday? | Abu Dhabi Real Estate",
+   "text": "F1 Abu Dhabi 2026: our brokers' predictions for Sunday, and what race weekend really does to Yas Island rents.\n\nFrom episode 4 of Brokers After Hours. Watch the full conversation here:\nhttps://youtu.be/hlkM-JuTz0k?t=1629\n\n#F1AbuDhabi #YasIsland #AbuDhabiRealEstate #BrokersAfterHours",
+   "url": "https://www.youtube.com/shorts/66_9WkBTRfI",
+   "date": "2026-12-04",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "8 views",
+   "firstSeenAt": "2026-12-04T20:54:21Z"
+  },
+  {
+   "id": "yt:hlkM-JuTz0k",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "betterhomes Abu Dhabi | Real Estate Agency",
+   "title": "F1 Abu Dhabi 2026: what race week does to Yas Island prices | Brokers After Hours Ep 4",
+   "text": "F1 Abu Dhabi 2026 is here, and Yas Island changes overnight. In episode 4 of Brokers After Hours, our Abu Dhabi team looks at what the Abu Dhabi Grand Prix really does to Yas Island real estate: holiday home prices, short-term rentals, and whether F1 weekend is a one-week spike or a lasting impact.\n\nIf you own, rent or are thinking of buying on Yas Island, we cover the questions investors and landlords ask us most: is Airbnb in Abu Dhabi worth it, short-term or long-term rental, which Yas Island apartments and communities allow holiday homes, what the Disney Yas Island project could mean for p",
+   "url": "https://www.youtube.com/watch?v=hlkM-JuTz0k",
+   "date": "2026-12-04",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "9 views",
+   "firstSeenAt": "2026-12-04T20:54:21Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiuwNBVV95cUxNRjVuZVdFcEk2bGZoOXdLNm9JdkkyeGlKQnR4QVdoU2JxdXRZZndBZGVwMkhpZm1BVUZIYUR4amNaREZrUjVKbEhQY0txYkd6TUQ3NHo5akxEc2hJdGhaa3lyU2FJbWR0QzZOVUtvSmhxRzhmTGsyNzFFYW1IaUlYa2dSbzc2T1ZwYnlkeEZxUE03Rm1RUjVGb2FsMjhSWEhoMjRJVXEybDJDNjA1LUE2TEZHM2dRQ1UtNVRWUnotLUptM29SS1d6akxQYjhNMlhoYXl6ZnA3OUFTYnJ2VVpfVzVVMFc4MmtqNE9OWXFhN0J0WVpyMlMwMGxvdkstOTkxcXRMQklhZERFNHkxU3JiQmw0NlpNRmVIYWxndlNhVmJEVU1nUEdQNEt5UW03T29YVHh4ZWU2dG5PZV9vbzZJdzB1XzRtUFB3ZGFZQll5dmRwNXJTVTVHSUYxMXhjYmg4RGVFY0pRYkwtRmt6MDNaTV9qZUxNOWNGS1ZGUklCUHBGRThhLVlxd3FTaVJZOFBhc1plVGo4b0tpaml4X3ZHTDlZUzM0Vlc2VE5TTU5KNlp1UUFETmpwREJjUQ?oc=5",
    "platform": "RSS",
@@ -106,6 +166,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-03T07:32:39Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMipAFBVV95cUxOaER2NUc5Ti1vY2JlSEJrSmJGSlQzMTNodlFibG9rTkhWNWpUUEQtSzM2dlpRbzk5aTZDR0NWQjJpX3VYRWpwMUJoU0xCamF5eTl6bFJ6Y1c2RnpCVk1vZnpmcTRvNkx0NU5PRGVwT0p3dHBCTDJvUk1MR0gxRE1hNzVqSWMxSVhHNjBrUDFENnFyWTBoc0t2RW1mZDc2cl9OWjdNS9IBrAFBVV95cUxPX1NGRXpxLUxTZXlwd2NyZ2dRc2hWTDZRdWRsUFg5TjBZTk90c2tJQk9Ga3hWclJsWnJfSXlZTloyWkZ3a2lmSVZDSGxVWWdHLWNYSDJDdkVSd29EX1F2Rk1GWllUdHg5MEJyNXI1aS1LT0V3TkhnYUJtSDlkMzYxSDhUNXJVY3gtRXVxZ0tYWHV5SllRRmdYX2tmdi0tQnc3d2xNVDhFc3JDUy16?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai property market shifts focus from sales to long-term value - Khaleej Times",
+   "text": " Dubai property market shifts focus from sales to long-term value &nbsp;&nbsp; Khaleej Times ",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaER2NUc5Ti1vY2JlSEJrSmJGSlQzMTNodlFibG9rTkhWNWpUUEQtSzM2dlpRbzk5aTZDR0NWQjJpX3VYRWpwMUJoU0xCamF5eTl6bFJ6Y1c2RnpCVk1vZnpmcTRvNkx0NU5PRGVwT0p3dHBCTDJvUk1MR0gxRE1hNzVqSWMxSVhHNjBrUDFENnFyWTBoc0t2RW1mZDc2cl9OWjdNS9IBrAFBVV95cUxPX1NGRXpxLUxTZXlwd2NyZ2dRc2hWTDZRdWRsUFg5TjBZTk90c2tJQk9Ga3hWclJsWnJfSXlZTloyWkZ3a2lmSVZDSGxVWWdHLWNYSDJDdkVSd29EX1F2Rk1GWllUdHg5MEJyNXI1aS1LT0V3TkhnYUJtSDlkMzYxSDhUNXJVY3gtRXVxZ0tYWHV5SllRRmdYX2tmdi0tQnc3d2xNVDhFc3JDUy16?oc=5",
+   "date": "2026-12-02",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-04T20:54:55Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEdBNndXaVMxbEhEQ3FBeUJIc21WVGEweVBtWkltU0hqR05vT25jVjlHMTZad3JwdTZxN01hUmtPUVZZNjVTRnB0YzZqVU44RzlaY0ZjYzMwQzd6YVRVQjVIT2JIUmFidkxZNDZYU1U5YzJZQS1Dekx3Q1d3ZnRlZGpkZjRpbGZuWWh2QWhOQ0hrdFdHcTRoWjhB?oc=5",
@@ -1726,6 +1801,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-11-19T07:31:02Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi8ARBVV95cUxNMmZhZ2NJVU03T1diOWpUXzZLc05ISTdzSEtHUk5LWXpCX3pMTGhjN2pxdHBpNjRfM3B5U1V6Sm5QYzB0UmxqNW1IRDdVaHdpY0tzLUlrcWFkdlRjYzZTVC1zZW1qaGt5NHR4WkQ0OWJqSlV2ZVRXbzljRkY3c2g1OXh3Vmp6aVNtaDBzVlotQ1lMeDBfSEpaYS1sMUVwamhHdklCR1o2dXBhSURQTzBoT1hMd0Fja0VSVWhwejZ6RFlEcmpjNUd5NlJhd0FuamY4UXFia0daZEhrQmJ3Y3ltMzdLVC1OOG9tc2ZJZWdaOWRxNGo0TEZkaWg3ZDVLbHJvZ0FjZHZsUmJpZ0FDVTZTLWtiRzRaQjBfU2lDazV4TnJESW9YNDR3NG1mWUtCbE1kdlppOHVjLW1OTm5CMm1tTUsycURlZnhZY3hPN2xEVmpaQkZjbEFLWW04ck5jS3hwXzhYLUdpUVRxRmNVaFVWeE5uYklhTWdYR1pFQTVmUklpYzE0VjhiampySzhRd0RCbnAxQ09BOWxLZXpBYzRzTE15QWtVOGZWaHhETkdPVFhYR2hyMXdQLWlWRFdFREc3YzJJbHBNNFE4XzZkMmNfbnh6QVprbEN6T3JoTEl3Z2ljakRObEJ1SEVKcFdLcE5tbTEzTmtEOFJoUVljMUxyUE1sV2pOX05SWUs3WmlYSVFlVlZjc3YyeTR3VkxtNk9yb0hLX2dxMnJNM0JBX0F4Yy0xWkVpcjBXMmlBcDRZcURjYnNlQkhyRU14aTk3a2tmQW1rWkxLNTQwVTVMQWpsWWdtOXZkcExCT1dWdWstZEc?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "«بروبرتي فايندر»: 69% من الباحثين عن عقار في دبي يعتزمون الشراء - صحيفة الخليج",
+   "text": " «بروبرتي فايندر»: 69% من الباحثين عن عقار في دبي يعتزمون الشراء &nbsp;&nbsp; صحيفة الخليج ",
+   "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxNMmZhZ2NJVU03T1diOWpUXzZLc05ISTdzSEtHUk5LWXpCX3pMTGhjN2pxdHBpNjRfM3B5U1V6Sm5QYzB0UmxqNW1IRDdVaHdpY0tzLUlrcWFkdlRjYzZTVC1zZW1qaGt5NHR4WkQ0OWJqSlV2ZVRXbzljRkY3c2g1OXh3Vmp6aVNtaDBzVlotQ1lMeDBfSEpaYS1sMUVwamhHdklCR1o2dXBhSURQTzBoT1hMd0Fja0VSVWhwejZ6RFlEcmpjNUd5NlJhd0FuamY4UXFia0daZEhrQmJ3Y3ltMzdLVC1OOG9tc2ZJZWdaOWRxNGo0TEZkaWg3ZDVLbHJvZ0FjZHZsUmJpZ0FDVTZTLWtiRzRaQjBfU2lDazV4TnJESW9YNDR3NG1mWUtCbE1kdlppOHVjLW1OTm5CMm1tTUsycURlZnhZY3hPN2xEVmpaQkZjbEFLWW04ck5jS3hwXzhYLUdpUVRxRmNVaFVWeE5uYklhTWdYR1pFQTVmUklpYzE0VjhiampySzhRd0RCbnAxQ09BOWxLZXpBYzRzTE15QWtVOGZWaHhETkdPVFhYR2hyMXdQLWlWRFdFREc3YzJJbHBNNFE4XzZkMmNfbnh6QVprbEN6T3JoTEl3Z2ljakRObEJ1SEVKcFdLcE5tbTEzTmtEOFJoUVljMUxyUE1sV2pOX05SWUs3WmlYSVFlVlZjc3YyeTR3VkxtNk9yb0hLX2dxMnJNM0JBX0F4Yy0xWkVpcjBXMmlBcDRZcURjYnNlQkhyRU14aTk3a2tmQW1rWkxLNTQwVTVMQWpsWWdtOXZkcExCT1dWdWstZEc?oc=5",
+   "date": "2026-11-18",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-04T20:54:55Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTVFOaS1VczU4QU9QN1hiQlhtN2FhRkpqVkZDVGUwSDJKT3gtaUtkVjhJWFNGVnZnZVN4czVzVFpEQ0Z5Mlo2RG8xMHhDMHl2eDN4cFZYS182eVNfeHkwcWgtNWZrdFB3XzI3S2diOXRQOWRCZHJjcXd6V29aXzBvYkFHYmpiT1RUQ0c2SWZpUWxpWkVPYU5DY096OXlWeS01RndnM3RGZnFVWjhranl0TzRMR2hIZC1wQkEzMkJWOTVmQzJpdGdxTHlwbEk1TjdfTHN0VWRjQWpZLW9HWE5RajVSSG5jN2tDVVJwcUpGZzdqMjRMcDZLc0dSWjJNcS1nUGNaSS00VHBJRENSbllkeG9BRUZlRnpsaGREV05NSXJDM3hWb0pzUjcxbHJKOU9pYU1xbnlsWDd4VXZ6Nnl0R1V3OXN3UDF5X3Z5YkxnaHhIQXBPTFdvRTVyQWJaVlA1b2NkYWFMdi1XQkR3TkkxTTNuX0p0MFUwa3R3d3VzSVVlRDdxbzIwOFNZSQ?oc=5",
@@ -3736,96 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xvmdzh",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/dubai",
-   "title": "Dubai Building Management wants me to pay AED 3,000 for a leakage inspection. Has anyone experienced this?",
-   "text": "   I’m dealing with a really frustrating situation with my building management in Dubai and would like to know if anyone has experienced something similar.  Building Management contacted me claiming that water seepage from my apartment is affecting the common corridor and a neighbouring apartment. When they first called me, they specifically asked me to remove my refrigerator and check behind it for leaks. I explained that I wasn’t aware of any leakage, but they insisted, so I arranged and paid for an inspection myself.   The inspection was carried out, and no active leakage was found behind t",
-   "url": "https://www.reddit.com/r/dubai/comments/1xvmdzh/dubai_building_management_wants_me_to_pay_aed/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:29:59Z"
-  },
-  {
-   "id": "rd:t3_1xvjc08",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/dubai",
-   "title": "Dubai 8 seater car rental",
-   "text": "   Hi All. Would be visiting Dubai next week for 6 days.Any recommendations for a 8 seater car rental? I couldn&#39;t find 8 seater in any of the global agencies. Any good local rental options? Also , is renting a self drive less expensive that hiring a car with driver?      &#32; submitted by &#32;   /u/hurtedsoul1989       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubai/comments/1xvjc08/dubai_8_seater_car_rental/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:29:59Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGVtRFZiU3VsdDZmSVpXN3hxR2NRcmQyZGJFclVoOUx6UjQyQUtnS1RvUFJZVk4xUmJoZFhMOVI0ZmR0c3ZBYTBpd3ktaXVGcVluczdvaTIxMDJoa2ZXNy1mbDBGWEFZUDdIM3QxcDdSLTE2REl5RTNGcTZkVXpEQWJzWE91eVBqb0JQMFFOVURCWDRBbnkxQlJFZmdZeWprc3c?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Loft & Keys takes Dubai property investment opportunities to Kano - Business News Nigeria",
-   "text": " Loft & Keys takes Dubai property investment opportunities to Kano &nbsp;&nbsp; Business News Nigeria ",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGVtRFZiU3VsdDZmSVpXN3hxR2NRcmQyZGJFclVoOUx6UjQyQUtnS1RvUFJZVk4xUmJoZFhMOVI0ZmR0c3ZBYTBpd3ktaXVGcVluczdvaTIxMDJoa2ZXNy1mbDBGWEFZUDdIM3QxcDdSLTE2REl5RTNGcTZkVXpEQWJzWE91eVBqb0JQMFFOVURCWDRBbnkxQlJFZmdZeWprc3c?oc=5",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-13T19:46:45Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0x1SHFSWGxsUEVjX1JEMEttejVQR0VkTkw0a3NqZjFndzJucXpndktfTnRvM1U0Y1lnMWMwemZOcFdiUmpHS0kxaldjZ0QzbGlPWmNYSHNONjdyRzcwOENUOXFRRXpxWGE2ejUyM2ljNEVFZTZmUFY0M21NTUVqV1FWMkd6RGY1NWlVRWlTalF0YXZ2cm9JOGVXVHUxTzBmVXB1TmNXTHRETXdMTXFjcQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Binghatti, Loft & Keys target Northern Nigerian investors with Dubai property exhibition - The Guardian Nigeria News",
-   "text": " Binghatti, Loft & Keys target Northern Nigerian investors with Dubai property exhibition &nbsp;&nbsp; The Guardian Nigeria News ",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0x1SHFSWGxsUEVjX1JEMEttejVQR0VkTkw0a3NqZjFndzJucXpndktfTnRvM1U0Y1lnMWMwemZOcFdiUmpHS0kxaldjZ0QzbGlPWmNYSHNONjdyRzcwOENUOXFRRXpxWGE2ejUyM2ljNEVFZTZmUFY0M21NTUVqV1FWMkd6RGY1NWlVRWlTalF0YXZ2cm9JOGVXVHUxTzBmVXB1TmNXTHRETXdMTXFjcQ?oc=5",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-13T19:46:45Z"
-  },
-  {
-   "id": "rd:t3_1xv7f0g",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/dubai",
-   "title": "Relocating to Dubai",
-   "text": "   Hi everyone! I&#39;ll be relocating for work. My work is in internet city area. Agents I have found are recommending apartment in barsha heights.   I dont drive and most likely also need easy taxi access   Is barsha heights a good area to live in if your office is in internet city?     &#32; submitted by &#32;   /u/snowsnegu       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubai/comments/1xv7f0g/relocating_to_dubai/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-13T19:46:11Z"
-  },
-  {
-   "id": "rd:t3_1xv4sld",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/dubai",
-   "title": "The First Group Investment",
-   "text": "   Anyone else invested in The First Group? How has your experience been?   We invested in Avalon Tower, now Holiday Inn JVC, and it’s turned out to be a bad investment. What we can’t understand is why they’re asking us to pay development costs out of nowhere, when the building was completed in 2020 and we bought the property in 2025. We also bought it on the secondary market.   We’re not only at a loss and struggling to sell the property for even half the price, as there seems to be no interest, but they’re also asking us to pay 40K.   Is this normal for a hotel investment or just with The Fi",
-   "url": "https://www.reddit.com/r/dubai/comments/1xv4sld/the_first_group_investment/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-13T19:46:11Z"
   }
  ]
 }
