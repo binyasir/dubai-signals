@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-05T07:54:50Z",
- "newThisRun": 5,
+ "generatedAt": "2026-12-05T20:34:40Z",
+ "newThisRun": 2,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 19,
-  "reddit": 85,
-  "rss": 146
+  "reddit": 83,
+  "rss": 148
  },
  "sources": [
   {
    "source": "YouTube Allsopp & Allsopp",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "error": null
   },
   {
@@ -66,17 +66,47 @@
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 22,
+   "items": 24,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 21,
+   "items": 14,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMimAFBVV95cUxNQllLbkZaQnNVN0dhWUNMU1U1c3JxT3B3dm5kQXBOTnpFc1dYOXZ5cjZTZk9KdHpkOEszQlNMSHEybFhnY1h5SWNmMVljak5VMkF4ZnkxVHRCUElLMjFDV1FFMWRHYjZyaDBBTHl3cjR3akVpYkwxUkg5RmZ5NUhyVEhKSjhCaGRMcTNMX2JxenZNdFE4Y0ZmSA?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "سوق العقارات في دبي 2026: دليل المشتري وقدرة التحمل براتب 15,000 درهم - الأخبار والإحصاءات - IndexBox",
+   "text": " سوق العقارات في دبي 2026: دليل المشتري وقدرة التحمل براتب 15,000 درهم - الأخبار والإحصاءات &nbsp;&nbsp; IndexBox ",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQllLbkZaQnNVN0dhWUNMU1U1c3JxT3B3dm5kQXBOTnpFc1dYOXZ5cjZTZk9KdHpkOEszQlNMSHEybFhnY1h5SWNmMVljak5VMkF4ZnkxVHRCUElLMjFDV1FFMWRHYjZyaDBBTHl3cjR3akVpYkwxUkg5RmZ5NUhyVEhKSjhCaGRMcTNMX2JxenZNdFE4Y0ZmSA?oc=5",
+   "date": "2026-12-05",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-05T20:34:40Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMirgFBVV95cUxOQk5TOEgxQmhpUUR0QWloc1NFaWFXcmQtN191bVh0X2Q2czFvd09fck9GeHhsVjNXci1VODhRdzl6NXl3a0xxNmdsblBxUHhsUlFNTmFhQ09UbGM1XzZCU0FuR3RZUG11ako4ZlJnTTh3a2RpSTZxOXpHYVpKZk9DN2M1UjlGQURzUFY2S1V2ZzFncl9pNS1WNHVMSkVQcDA3R2lxWkQweE1sb0pLX0E?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai Real Estate November: AED 31.66B Sales, 10,470 Deals - News and Statistics - IndexBox",
+   "text": " Dubai Real Estate November: AED 31.66B Sales, 10,470 Deals - News and Statistics &nbsp;&nbsp; IndexBox ",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQk5TOEgxQmhpUUR0QWloc1NFaWFXcmQtN191bVh0X2Q2czFvd09fck9GeHhsVjNXci1VODhRdzl6NXl3a0xxNmdsblBxUHhsUlFNTmFhQ09UbGM1XzZCU0FuR3RZUG11ako4ZlJnTTh3a2RpSTZxOXpHYVpKZk9DN2M1UjlGQURzUFY2S1V2ZzFncl9pNS1WNHVMSkVQcDA3R2lxWkQweE1sb0pLX0E?oc=5",
+   "date": "2026-12-05",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-05T20:34:39Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTXhlU0NtV1VpRzJTS29EUXJjUzVvWkpfdDhSbGtaanJLRzJGVzJBdEhITXZjYmVUQm1aMUs2REpYN3dGdXlpdWZlWmFKUmdQNGwxc0xaajJkYmZNeTFHVEh0NnI2WjRWOFY2b2lQXzZCLWN2ZlJzdTM3XzIxakpJQ3ltME0xcHVZN1VCZlJUb1JtcktpcFJXRlpRN21Nd0FPMHgwaVBhYk5aMGJnNjJUdzFCQkNlV3ItRml4NGtjN3J5ZnNMT2V6bWlzTmpUSU10MWtTMVBhWWlEUnliYlHSAeQBQVVfeXFMTTZsYkZOMlh0b3RUNmRnWDVSYXAxNVVVaEdlaGhxNFRnT3FBN1pYaEVfVS1WNlBIYlcxQkhXTFBoMGVJR2c4OVJwMERoQXJHTDB2RzNaaTRsUmdSX1BuVmNmQTBjM3F5TmZlcHJvVEdMVmJpOEN1Q2dLTkk1T3dfMVZ1Zm1rXy1aUTNwNnFHQTdjcThtaW1vd0hWUlVWMTBHY0tFTXZYcnhGS3lSOWFEeUtrMDdMUXo2U2xaUmtQVEcyVkY4SzF1ZU1hZzdvc0NoR0RsVWh5bXhSc2tadGVlS1p5TjRP?oc=5",
    "platform": "RSS",
@@ -3791,36 +3821,6 @@
    "title": "3BR Townhouse | Nad Al Sheba Gardens | AED 5,200,000",
    "text": "   Posting as: Agent   Property type: Townhouse   Area/community: Nad Al Sheba Gardens   Building/project: Nad Al Sheba Gardens Phase 7   Price: AED 5,200,000   Bedrooms: 3   Size (sq ft): 3,252   Status: Off-plan (handover Aug 2028)   Additional details:   - G+2 + maid&#39;s room; Middle unit, single row; Selling at OP + DLD (zero premium)   Steve | Dubai × China Investor Network  Contact: DM me for details     &#32; submitted by &#32;   /u/Crazy_Gap2729       [link]   &#32;   [comments]  ",
    "url": "https://www.reddit.com/r/dubairealestate/comments/1xv12q5/3br_townhouse_nad_al_sheba_gardens_aed_5200000/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xv11p9",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "Listing says “13.5% below OP”. I get 10%. Am I missing something?",
-   "text": "   Listing says “13.5% below OP”. I get 10%. Am I missing something?   Saw a 6-bed villa in a big waterfront community. The post says 13.5% below OP + DLD. OP + DLD is 16.75M, asking is 14.5M.   But DLD is the 4% fee the seller paid when he bought. It’s not value sitting in the villa. Take it out and OP is about 16.1M, so the discount is around 10%. Still a discount, just not the one in the headline.   Is this how everyone counts it here, or is it just marketing? And how do you check if the real number is actually good?     &#32; submitted by &#32;   /u/Temporary_Blood_9354       [link]   &#32",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xv11p9/listing_says_135_below_op_i_get_10_am_i_missing/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xv0m3b",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "Dubai off-plan buyers: Did you buy a property you actually want to own, or just a payment plan you hope to sell?",
-   "text": "   A question for people who have already bought off-plan in Dubai:    If you couldn’t resell before handover, would you still be happy with your purchase?    Would you be comfortable paying the remaining balance, taking the keys and renting it out for a few years?   Or was the whole investment based on selling it to the next buyer at a higher price?   Curious where actual owners stand:  Was your plan to flip from day one, or hold for rental income?   Have you checked what comparable ready properties actually rent for?   If your resale plans didn’t work out, would you have the funds or financi",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xv0m3b/dubai_offplan_buyers_did_you_buy_a_property_you/",
    "date": "2026-11-13",
    "dateApprox": false,
    "language": "en",
