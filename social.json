@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-04T20:54:55Z",
- "newThisRun": 8,
+ "generatedAt": "2026-12-05T07:54:50Z",
+ "newThisRun": 5,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 19,
-  "reddit": 88,
-  "rss": 143
+  "reddit": 85,
+  "rss": 146
  },
  "sources": [
   {
@@ -77,6 +77,51 @@
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTXhlU0NtV1VpRzJTS29EUXJjUzVvWkpfdDhSbGtaanJLRzJGVzJBdEhITXZjYmVUQm1aMUs2REpYN3dGdXlpdWZlWmFKUmdQNGwxc0xaajJkYmZNeTFHVEh0NnI2WjRWOFY2b2lQXzZCLWN2ZlJzdTM3XzIxakpJQ3ltME0xcHVZN1VCZlJUb1JtcktpcFJXRlpRN21Nd0FPMHgwaVBhYk5aMGJnNjJUdzFCQkNlV3ItRml4NGtjN3J5ZnNMT2V6bWlzTmpUSU10MWtTMVBhWWlEUnliYlHSAeQBQVVfeXFMTTZsYkZOMlh0b3RUNmRnWDVSYXAxNVVVaEdlaGhxNFRnT3FBN1pYaEVfVS1WNlBIYlcxQkhXTFBoMGVJR2c4OVJwMERoQXJHTDB2RzNaaTRsUmdSX1BuVmNmQTBjM3F5TmZlcHJvVEdMVmJpOEN1Q2dLTkk1T3dfMVZ1Zm1rXy1aUTNwNnFHQTdjcThtaW1vd0hWUlVWMTBHY0tFTXZYcnhGS3lSOWFEeUtrMDdMUXo2U2xaUmtQVEcyVkY4SzF1ZU1hZzdvc0NoR0RsVWh5bXhSc2tadGVlS1p5TjRP?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai property market stabilises, continues to attract Indian buyers - The Hindu",
+   "text": " Dubai property market stabilises, continues to attract Indian buyers &nbsp;&nbsp; The Hindu ",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTXhlU0NtV1VpRzJTS29EUXJjUzVvWkpfdDhSbGtaanJLRzJGVzJBdEhITXZjYmVUQm1aMUs2REpYN3dGdXlpdWZlWmFKUmdQNGwxc0xaajJkYmZNeTFHVEh0NnI2WjRWOFY2b2lQXzZCLWN2ZlJzdTM3XzIxakpJQ3ltME0xcHVZN1VCZlJUb1JtcktpcFJXRlpRN21Nd0FPMHgwaVBhYk5aMGJnNjJUdzFCQkNlV3ItRml4NGtjN3J5ZnNMT2V6bWlzTmpUSU10MWtTMVBhWWlEUnliYlHSAeQBQVVfeXFMTTZsYkZOMlh0b3RUNmRnWDVSYXAxNVVVaEdlaGhxNFRnT3FBN1pYaEVfVS1WNlBIYlcxQkhXTFBoMGVJR2c4OVJwMERoQXJHTDB2RzNaaTRsUmdSX1BuVmNmQTBjM3F5TmZlcHJvVEdMVmJpOEN1Q2dLTkk1T3dfMVZ1Zm1rXy1aUTNwNnFHQTdjcThtaW1vd0hWUlVWMTBHY0tFTXZYcnhGS3lSOWFEeUtrMDdMUXo2U2xaUmtQVEcyVkY4SzF1ZU1hZzdvc0NoR0RsVWh5bXhSc2tadGVlS1p5TjRP?oc=5",
+   "date": "2026-12-05",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-05T07:54:49Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMilAFBVV95cUxNWng4dThMaVFXYkNHNUZ1cG12cU9BMUJfQWs1SnF1TXdVSkJWcTk5NXBRX2RuNC14aUp2MGpqalpZLWlUX205elkyTm9HdlNZTENiY0hUVUZTSTAxOFFFMksyZzk1WFVhM0VsYlZzeWhFYk8ybVU5SWxEbGd1SkFHaVBNTmQyYmJyQ3JyRkNENnUtR2FN?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai Property Market 2026: Buyer Guide and Dh15,000 Salary Affordability - News and Statistics - IndexBox",
+   "text": " Dubai Property Market 2026: Buyer Guide and Dh15,000 Salary Affordability - News and Statistics &nbsp;&nbsp; IndexBox ",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWng4dThMaVFXYkNHNUZ1cG12cU9BMUJfQWs1SnF1TXdVSkJWcTk5NXBRX2RuNC14aUp2MGpqalpZLWlUX205elkyTm9HdlNZTENiY0hUVUZTSTAxOFFFMksyZzk1WFVhM0VsYlZzeWhFYk8ybVU5SWxEbGd1SkFHaVBNTmQyYmJyQ3JyRkNENnUtR2FN?oc=5",
+   "date": "2026-12-05",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-05T07:54:49Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVVc1YUpQMzdWOW5DTHJQaVhLSWNwUnlrSlI2Xy1Wa21JWnJtNS1oQjR2UzlFVWtsWTdLaThjeFREOHp3UzFYZ0pXY211ZHdUVG1BNFdkS1F1Ym82UEp1T2dXQm9PRmpRcG5JdzhlRGZuWTV3dFNjODlBc3VoWktHMVlnTFhGRzZxajRNTVFNOTh4NDRSMGRfbk9nXzlPLVN2ZDdZUnhlNTBJLWhsNGpFZEJQU3JCczdnREQxTEYwdHBxbVNpWXZRN044NDNSMV9DZjdITWZn?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "UAE Property: 'Should I buy a Dubai home now or wait for regional tensions to ease?' - The National",
+   "text": " UAE Property: 'Should I buy a Dubai home now or wait for regional tensions to ease?' &nbsp;&nbsp; The National ",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVVc1YUpQMzdWOW5DTHJQaVhLSWNwUnlrSlI2Xy1Wa21JWnJtNS1oQjR2UzlFVWtsWTdLaThjeFREOHp3UzFYZ0pXY211ZHdUVG1BNFdkS1F1Ym82UEp1T2dXQm9PRmpRcG5JdzhlRGZuWTV3dFNjODlBc3VoWktHMVlnTFhGRzZxajRNTVFNOTh4NDRSMGRfbk9nXzlPLVN2ZDdZUnhlNTBJLWhsNGpFZEJQU3JCczdnREQxTEYwdHBxbVNpWXZRN044NDNSMV9DZjdITWZn?oc=5",
+   "date": "2026-12-05",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-05T07:54:49Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiekFVX3lxTFBaWWJrV3U2VklGQVdfbDdsT2JBdUdSSUF3VU5UanJ0NXJEYU52bndSQzNFTWRLUGV4VDNoZHRHbGpScmE0ZHptSWNiYXNZZG1GSzh3TFhoa2lBUWFXMDIxS2xZSlhuLWhfMlZHOG55akg0TWp0SUpVNTVB?oc=5",
    "platform": "RSS",
@@ -3776,51 +3821,6 @@
    "title": "Dubai off-plan buyers: Did you buy a property you actually want to own, or just a payment plan you hope to sell?",
    "text": "   A question for people who have already bought off-plan in Dubai:    If you couldn’t resell before handover, would you still be happy with your purchase?    Would you be comfortable paying the remaining balance, taking the keys and renting it out for a few years?   Or was the whole investment based on selling it to the next buyer at a higher price?   Curious where actual owners stand:  Was your plan to flip from day one, or hold for rental income?   Have you checked what comparable ready properties actually rent for?   If your resale plans didn’t work out, would you have the funds or financi",
    "url": "https://www.reddit.com/r/dubairealestate/comments/1xv0m3b/dubai_offplan_buyers_did_you_buy_a_property_you/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xv0isl",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "🔥 PRICE REDUCED | 2-BEDROOM APARTMENT | PALACE TOWER 2",
-   "text": "   🔥 PRICE REDUCED | 2-BEDROOM APARTMENT | PALACE TOWER 2   📍EMAAR BEACHFRONT   🏙️ Unobstructed Marina Views   📐 1,176 sq. ft.   💰 NEW NET SELLING PRICE: AED 4,650,000   Why This Property Stands Out:   * Attractive Marina views   * Desirable 2-bedroom layout   * Reduced asking price   * Available under a payment plan   * Ideal for end-users and investors   An excellent opportunity to secure a Dubai Marina property at a revised price with structured payment terms.  DM! ! !     &#32; submitted by &#32;   /u/Fast_Wall_2284       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xv0isl/price_reduced_2bedroom_apartment_palace_tower_2/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xuzxcl",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "Rental market decline - no surprises + S&p expects dubai's economy to pick up in 2027",
-   "text": "   Just providing news on the rental market decline. No surprises here. We have a supply issue + reduced tourism which led to a released of holiday homes into the long term rental pool.   Also expats left during the conflict and some returned in August, but based on rental + sales transactions, it looks like the net impact is either at equilibrium or net negative.   However, not all bad news.  https://www.khaleejtimes.com/business/dubai-set-for-v-shaped-recovery-next-year-says-sp?amp=1    Dubai&#39;s economy only contracted by 2% in the first half despite the regional tension, and s&amp;p expe",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xuzxcl/rental_market_decline_no_surprises_sp_expects/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xuzt6t",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "There are two types of salty people in this market",
-   "text": "     You bought something really bad by buying from someone who dances on TikTok and promises them a kickback.    People suffered from too much analysis paralysis and missed out on the greatest bull run of real estate from 2020 till 2026.        &#32; submitted by &#32;   /u/Broad_Committee6773       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xuzt6t/there_are_two_types_of_salty_people_in_this_market/",
    "date": "2026-11-13",
    "dateApprox": false,
    "language": "en",
