@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-06T07:40:42Z",
- "newThisRun": 0,
+ "generatedAt": "2026-12-06T20:36:44Z",
+ "newThisRun": 4,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 19,
-  "reddit": 83,
-  "rss": 148
+  "reddit": 79,
+  "rss": 152
  },
  "sources": [
   {
@@ -58,25 +58,70 @@
    "error": "HTTP 429"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 7,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 35,
+   "items": 36,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 15,
+   "items": 16,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHN0LU5Pc0JXbGdPSER3Y21fNGVtQ0FZUE9kQlByVG5CYTRFVzV5em9hVW5iaGloOVpmV1hyUXA5V2plOURXeUpXdUNrMlNBUGVGR2RKSFRVUVNMVDVRM21NaVdLQTlvYUg2cEl1VGxtbkVKeHdDazNYanRDc0FOem50SmxKVFE3LUtDODVpTV9oeXdQTVhTWHltVnQ2SEoxSmhtY0lIWUU5SGhfTkpOamFXeWYyWnMtNDhj?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Why property investors should follow the infrastructure budget - Construction Week Online",
+   "text": " Why property investors should follow the infrastructure budget &nbsp;&nbsp; Construction Week Online ",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHN0LU5Pc0JXbGdPSER3Y21fNGVtQ0FZUE9kQlByVG5CYTRFVzV5em9hVW5iaGloOVpmV1hyUXA5V2plOURXeUpXdUNrMlNBUGVGR2RKSFRVUVNMVDVRM21NaVdLQTlvYUg2cEl1VGxtbkVKeHdDazNYanRDc0FOem50SmxKVFE3LUtDODVpTV9oeXdQTVhTWHltVnQ2SEoxSmhtY0lIWUU5SGhfTkpOamFXeWYyWnMtNDhj?oc=5",
+   "date": "2026-12-06",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-06T20:36:44Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/business-news/%d9%86%d8%a7%d8%af%d9%8d-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d9%84%d8%aa%d8%a8%d8%a7%d8%af%d9%84-%d8%a7%d9%84%d8%a5%d9%82%d8%a7%d9%85%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d9%82/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "نادٍ جديد في دبي لتبادل الإقامة في العقارات المليونية حول العالم",
+   "text": "أعلن نادي «فيفث أدرس» Fifth Address، الذي يتخذ من دبي مقراً له، فتح باب العضوية أمام ملاك العقارات السكنية الفاخرة&#8230;",
+   "url": "https://masdarak.com/business-news/%d9%86%d8%a7%d8%af%d9%8d-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d9%84%d8%aa%d8%a8%d8%a7%d8%af%d9%84-%d8%a7%d9%84%d8%a5%d9%82%d8%a7%d9%85%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d9%82/",
+   "date": "2026-12-06",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-06T20:36:43Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/real-estate-indicators/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d9%85%d8%aa%d9%88%d8%b3%d8%b7-%d9%82%d9%8a%d9%85%d8%a9-%d8%a8%d9%8a%d8%b9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ae/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "ارتفاع متوسط قيمة بيع العقارات على الخريطة في دبي 13.7% خلال نوفمبر 2026",
+   "text": "ارتفع متوسط قيمة صفقات بيع العقارات السكنية على الخريطة في دبي خلال نوفمبر 2026 بنسبة 13.7% مقارنة بأكتوبر الماضي، ليصل&#8230;",
+   "url": "https://masdarak.com/real-estate-indicators/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d9%85%d8%aa%d9%88%d8%b3%d8%b7-%d9%82%d9%8a%d9%85%d8%a9-%d8%a8%d9%8a%d8%b9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%ae/",
+   "date": "2026-12-06",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-06T20:36:43Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMimAFBVV95cUxNQllLbkZaQnNVN0dhWUNMU1U1c3JxT3B3dm5kQXBOTnpFc1dYOXZ5cjZTZk9KdHpkOEszQlNMSHEybFhnY1h5SWNmMVljak5VMkF4ZnkxVHRCUElLMjFDV1FFMWRHYjZyaDBBTHl3cjR3akVpYkwxUkg5RmZ5NUhyVEhKSjhCaGRMcTNMX2JxenZNdFE4Y0ZmSA?oc=5",
    "platform": "RSS",
@@ -1081,6 +1126,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-11-26T08:26:42Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMixwJBVV95cUxQeTFFMjg1VWdaRklIRUQwRHdjekZzcWRYa255cUw5MVpwLUVJVkE1Zk83OUcxQ0tfSTlDbzRyRUtsdmpEbjU4ZUhfOWhHMnYyZDF0MFVrNmx2bHRwRGZYWGNUMENDYTYzbDVfcjlaaWxsOHpJMmdDVnNrNEFkamg3Uk81UWM1dHVmQkJ3ZjlLYUV0T1kya09GYTU2WjM0TE56eTRtaWNUNkd2MXBnVmV5anExYWx3bWF4SnRTWkUyTTR3TUVHclc2alFJbDgxMjZoQzBFNjRaVDR4OFR0bVhBYUpDMTFDQWhER0xMQXZFNjhMOHIybklaSFpwbFNjWTdVNTBKQTNmYnlSeWpRVmVfNFFzSDJFUmJuUUhIZk1sWjRaRExITE9EWUx1dFBBWTAwdzc4Vm9NTllseHJLRkhPWnMwR0FZVE0?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai property boom: Prices hit 4-year high, but 38,116 new homes could test demand - The Economic Times",
+   "text": " Dubai property boom: Prices hit 4-year high, but 38,116 new homes could test demand &nbsp;&nbsp; The Economic Times ",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQeTFFMjg1VWdaRklIRUQwRHdjekZzcWRYa255cUw5MVpwLUVJVkE1Zk83OUcxQ0tfSTlDbzRyRUtsdmpEbjU4ZUhfOWhHMnYyZDF0MFVrNmx2bHRwRGZYWGNUMENDYTYzbDVfcjlaaWxsOHpJMmdDVnNrNEFkamg3Uk81UWM1dHVmQkJ3ZjlLYUV0T1kya09GYTU2WjM0TE56eTRtaWNUNkd2MXBnVmV5anExYWx3bWF4SnRTWkUyTTR3TUVHclc2alFJbDgxMjZoQzBFNjRaVDR4OFR0bVhBYUpDMTFDQWhER0xMQXZFNjhMOHIybklaSFpwbFNjWTdVNTBKQTNmYnlSeWpRVmVfNFFzSDJFUmJuUUhIZk1sWjRaRExITE9EWUx1dFBBWTAwdzc4Vm9NTllseHJLRkhPWnMwR0FZVE0?oc=5",
+   "date": "2026-11-25",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-06T20:36:44Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRV95bFNRUk80cmtpZTJOdktsVzVXTGdtQ1F2X3o5R241OTJTdjRESG1zQ1BlekRQcGFmeUJ6eDByYTBfY0V1bjVnMmdydXRZelNBdXBqeFZmOGVmNUdOZkhuOUw4X1Y5eS1wT0w0V3oteGwwRmRBYU1tWl9QN0NxTnFUVzg5eFcyX3lCUUs5alc5cWRQWkFzbDVocDdIN010U2lzbl9uMk1jQzQ5NlFONXhLRTNlTEZWOEgyRTVDSDN2VHhJVkE4T3E0MmhVeUd4QThwSkZWWHZiYWpHbnlOdWNuRFJYRWhTLXl2WWJqaV9JUQ?oc=5",
@@ -3761,66 +3821,6 @@
    "title": "Dubai pet people, we need you.Where do you take your four-legged (and not so four egged ) friends for check-ups?",
    "text": "   Share the vets you’d recommend to a friend. And if you had a bad experience somewhere, tell us what happened so others know what to look out for.     &#32; submitted by &#32;   /u/Dubai_property_owner       [link]   &#32;   [comments]  ",
    "url": "https://www.reddit.com/r/dubairealestate/comments/1xv2375/dubai_pet_people_we_need_youwhere_do_you_take/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xv1zpw",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "end buyer looking for reem hills 4bhk villa (read asking)",
-   "text": "   Hi,  am only looking for 4bhk villa standalone villas in any reem hills phase , no twin villas,   My budget is 7.5-6M but I can extend of course if the offer is reasonable and owner is ready to sell quickly  Dm me if you have available inventory     &#32; submitted by &#32;   /u/Actual-Town-100       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xv1zpw/end_buyer_looking_for_reem_hills_4bhk_villa_read/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xv1ooa",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "A practical checklist for women buying property in Dubai for the first time (from someone who works in the industry)",
-   "text": "   I work at a real estate brokerage in Dubai, and a lot of the women we speak with (professionals, mothers, people planning for retirement) tell us the same thing: they’ve thought about owning property for years but never knew where to start. So here’s a plain, no-sales checklist. Happy to answer questions in the comments.    1. You can own property in your own name.   In Dubai’s freehold areas, any nationality can buy and hold the title deed in their own name, single or married. You don’t need a husband, father or sponsor to sign.    2. Know the real costs, not just the price.   The main ext",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xv1ooa/a_practical_checklist_for_women_buying_property/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xv12wa",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "Dubai South Villas/ your thoughts?",
-   "text": "   100% guaranteed unit allocation through our developer partnership, with the opportunity to choose your preferred unit, subject to availability   Upcoming Launch in 10 Days! | Dubai South – Only 96 Standalone Villas 🏡  A new launch by a government developer is coming to the Golf District of Dubai South, close to the world’s largest airport.  Featuring exclusive 4, 5 &amp; 6-bedroom independent standalone villas, with prices starting from AED 6M.  What makes this launch special?  Private elevator  Closed kitchen  All bedrooms with ensuite bathrooms  Study room  Store room  Maid’s room  Just 5",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xv12wa/dubai_south_villas_your_thoughts/",
-   "date": "2026-11-13",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-14T06:30:02Z"
-  },
-  {
-   "id": "rd:t3_1xv12q5",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "3BR Townhouse | Nad Al Sheba Gardens | AED 5,200,000",
-   "text": "   Posting as: Agent   Property type: Townhouse   Area/community: Nad Al Sheba Gardens   Building/project: Nad Al Sheba Gardens Phase 7   Price: AED 5,200,000   Bedrooms: 3   Size (sq ft): 3,252   Status: Off-plan (handover Aug 2028)   Additional details:   - G+2 + maid&#39;s room; Middle unit, single row; Selling at OP + DLD (zero premium)   Steve | Dubai × China Investor Network  Contact: DM me for details     &#32; submitted by &#32;   /u/Crazy_Gap2729       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xv12q5/3br_townhouse_nad_al_sheba_gardens_aed_5200000/",
    "date": "2026-11-13",
    "dateApprox": false,
    "language": "en",
