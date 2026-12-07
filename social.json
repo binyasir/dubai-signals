@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T20:36:44Z",
- "newThisRun": 4,
+ "generatedAt": "2026-12-07T08:21:45Z",
+ "newThisRun": 0,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -60,19 +60,19 @@
   {
    "source": "المصدر العقاري",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 36,
+   "items": 23,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 16,
+   "items": 14,
    "error": null
   }
  ],
