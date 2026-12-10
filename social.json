@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-10T03:11:27Z",
- "newThisRun": 10,
+ "generatedAt": "2026-12-10T22:54:05Z",
+ "newThisRun": 9,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 28,
-  "reddit": 41,
-  "rss": 181
+  "youtube": 30,
+  "reddit": 32,
+  "rss": 188
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
   {
    "source": "YouTube Driven Properties",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/UAE",
@@ -55,7 +55,7 @@
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "المصدر العقاري",
@@ -66,17 +66,137 @@
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 23,
+   "items": 32,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 16,
+   "items": 21,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%a5%d9%84%d9%8a%d8%b3%d9%8a%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b3%d8%b9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86-%d9%88%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%af/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«إليسيان» تتوسع إلى اليونان وتستعد لدخول سوق رأس الخيمة",
+   "text": "علنت شركة  إليسيان للتطوير العقاري Elysian Developments،المتخصصة في تطوير المشاريع السكنية الفاخرة ,ومقرها الإمارات، عن بدء توسعها الدولي بدخول السوق&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%a5%d9%84%d9%8a%d8%b3%d9%8a%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b3%d8%b9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86-%d9%88%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%af/",
+   "date": "2026-12-10",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-10T22:54:04Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%af%d8%a8%d9%8a-%d9%88%d8%af%d8%a8%d9%8a-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%aa%d8%aa%d8%b9%d8%a7%d9%88%d9%86%d8%a7%d9%86-%d9%84/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«أراضي دبي» و«دبي الرقمية» تتعاونان لتطوير البيانات العقارية بالذكاء الاصطناعي",
+   "text": "وقّعت دائرة الأراضي والأملاك في دبي و«دبي الرقمية» مذكرة تعاون لتطوير منظومة متكاملة للبيانات والإحصاءات العقارية في الإمارة، تشمل تطوير&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%af%d8%a8%d9%8a-%d9%88%d8%af%d8%a8%d9%8a-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%aa%d8%aa%d8%b9%d8%a7%d9%88%d9%86%d8%a7%d9%86-%d9%84/",
+   "date": "2026-12-10",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-10T22:54:04Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/projects-updates/%d8%a5%d9%85%d9%83%d8%a7%d9%86-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%8a%d9%83%d8%b1%d8%b2-%d8%af%d9%8a%d8%b3%d8%aa%d8%b1%d9%83%d8%aa-%d9%81%d9%8a-%d8%ac%d8%b2%d9%8a%d8%b1/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«إمكان» توسّع «ميكرز ديستركت» في جزيرة الريم بأبوظبي ببرج جديد يضم 232 شقة",
+   "text": "أعلنت شركة إمكان العقارية  عن توسعة مشروعها «ميكرز ديستركت» Makers District في جزيرة الريم بأبوظبي، مع إطلاق مشروع «مرسى فيو&#8230;",
+   "url": "https://masdarak.com/projects-updates/%d8%a5%d9%85%d9%83%d8%a7%d9%86-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%8a%d9%83%d8%b1%d8%b2-%d8%af%d9%8a%d8%b3%d8%aa%d8%b1%d9%83%d8%aa-%d9%81%d9%8a-%d8%ac%d8%b2%d9%8a%d8%b1/",
+   "date": "2026-12-10",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-10T22:54:04Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/projects-updates/%d9%85%d9%90%d8%b1%d8%a7%d8%b3-%d8%aa%d8%b1%d8%b3%d9%8a-%d8%b9%d9%82%d8%af%d8%a7%d9%8b-%d8%a8%d9%80-140-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d8%a8%d9%86%d8%a7%d8%a1/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "\"مِراس\" ترسي عقداً بـ 140 مليون دولار لبناء مشروع \"نوريل\" ضمن \"مدينة جميرا لفينيج\" بدبي",
+   "text": "أعلنت شركة «مِراس» ، التابعة لدبي القابضة للعقارات، ترسية عقد رئيسي لتنفيذ الأعمال الإنشائية لمشروع «نوريل» Nourelle السكني في مجمع&#8230;",
+   "url": "https://masdarak.com/projects-updates/%d9%85%d9%90%d8%b1%d8%a7%d8%b3-%d8%aa%d8%b1%d8%b3%d9%8a-%d8%b9%d9%82%d8%af%d8%a7%d9%8b-%d8%a8%d9%80-140-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d8%a8%d9%86%d8%a7%d8%a1/",
+   "date": "2026-12-10",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-10T22:54:04Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMisgFBVV95cUxPWjlxZldoQ3RIakx3U1RtQ3lSek5QVk15YnBGaGN6Q0FoYm0tSTFtTEVjQVdjUjRYbWh2RVJhNGhCdHBmS0Z3ZTVmSjdSU1A5STNvcnNOdlFoOVktRkctWG1UUFNHRktfY1E2S014ZGhiaHIyamR2MFBxV2ZkM0dpUkw5UmZ4LXI4YUFzbGJOWS1BU2hpMTE5ZFdxeVhkV2pDSEZCX2EyaXQ2Ukp0aFQtTWNn?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "$44 million in Dubai property: what was found on wanted ex-officials' families - Spilno",
+   "text": " $44 million in Dubai property: what was found on wanted ex-officials' families &nbsp;&nbsp; Spilno ",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWjlxZldoQ3RIakx3U1RtQ3lSek5QVk15YnBGaGN6Q0FoYm0tSTFtTEVjQVdjUjRYbWh2RVJhNGhCdHBmS0Z3ZTVmSjdSU1A5STNvcnNOdlFoOVktRkctWG1UUFNHRktfY1E2S014ZGhiaHIyamR2MFBxV2ZkM0dpUkw5UmZ4LXI4YUFzbGJOWS1BU2hpMTE5ZFdxeVhkV2pDSEZCX2EyaXQ2Ukp0aFQtTWNn?oc=5",
+   "date": "2026-12-10",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-10T22:54:04Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMitwFBVV95cUxPV2FvcEhtQ1ZsY3kwZHk4Q3NkQ1FEVDMzdWM4ZWRVLWhjcGx0VWRoaWJFTUcwYTRXc2tuX1Q4QXpSdHhkbUVYQ050T3NhVzhEWW1QTEZpMDE0emFJejZ3YUoxX0k0YkdidW1aVFh2WFhIMlZUdlRFWEF0dlNoZjFiOTVjUFhLUDl0VnhhMFhoRnBHOHRuRWlza092WlhqZ1gzYjFJZzQtUEJmd2MxLTRrWHFaV1lRYWM?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai real estate: Meraas awards $139mn construction contract to Al Ashram - Construction Week Online",
+   "text": " Dubai real estate: Meraas awards $139mn construction contract to Al Ashram &nbsp;&nbsp; Construction Week Online ",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV2FvcEhtQ1ZsY3kwZHk4Q3NkQ1FEVDMzdWM4ZWRVLWhjcGx0VWRoaWJFTUcwYTRXc2tuX1Q4QXpSdHhkbUVYQ050T3NhVzhEWW1QTEZpMDE0emFJejZ3YUoxX0k0YkdidW1aVFh2WFhIMlZUdlRFWEF0dlNoZjFiOTVjUFhLUDl0VnhhMFhoRnBHOHRuRWlza092WlhqZ1gzYjFJZzQtUEJmd2MxLTRrWHFaV1lRYWM?oc=5",
+   "date": "2026-12-10",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-10T22:54:04Z"
+  },
+  {
+   "id": "yt:lr26f-vbm38",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "Allsopp & Allsopp",
+   "title": "I Secured an Off-Plan Unit in Dubai: A Day in the Life (2026)",
+   "text": "\"This video could have been very different if we didn't get the unit.\"\n\nKane Nelhams from the Allsopp & Allsopp Developer Sales team takes you inside a Dubai off-plan launch day. Nervous, excited, all of the above. His client knew what he wanted, they set expectations on price before the launch, and from token 14 they went straight in and secured the unit.\nBefore the launch: an early workout at The Den in Motor City, office calls, a podcast session with CEO Carl Allsopp, and why Kane was confident they would get a unit. After it: why off-plan is a rollercoaster (\"you have to enjoy the highs as",
+   "url": "https://www.youtube.com/watch?v=lr26f-vbm38",
+   "date": "2026-12-10",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "324 views",
+   "firstSeenAt": "2026-12-10T22:53:35Z"
+  },
+  {
+   "id": "yt:iuOa7WMMP2A",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "Driven Properties",
+   "title": "Discover an exceptional private estate in Al Barari",
+   "text": "This remarkable six-bedroom residence offers approximately 23,598 sq. ft. of refined living space, complemented by a separate guest villa and dedicated wellness and entertainment facilities.\n\nDesigned for privacy and elevated family living, the property features an eight-metre-high living hall, floor-to-ceiling windows overlooking the swimming pool and landscaped greenery, Italian Snaidero kitchens with Miele appliances, marble finishes, oak bedroom flooring and Poliform wardrobes.\n\nThe independent guest villa, complete with its own kitchen and bathroom, offers additional privacy and flexibili",
+   "url": "https://www.youtube.com/watch?v=iuOa7WMMP2A",
+   "date": "2026-12-10",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "8 views",
+   "firstSeenAt": "2026-12-10T22:53:35Z"
+  },
   {
    "id": "rs:https://masdarak.com/home-finance/%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a-%d9%8a%d9%82%d8%af%d9%85-%d8%aa%d9%85%d9%88%d9%8a%d9%84%d8%a7%d9%8b-%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a7/",
    "platform": "RSS",
@@ -871,6 +991,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-03T07:32:39Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi9wdBVV95cUxQWEJIbWVFM1Y4cHdENHhRbDF0RHpMTERvVnRjQk8weXN5NUppY0FkQW92RV9yWkY0eTZnMi1YOXE5ampMS3NJWnFJbEs5NWE1MnF5cDFTQ3hFODZMVU0zcjlnMElGSFZYY0N5ajl0OW90QVFwTy13WUl4SWFfNHdqRk9oUEVIVjJ1enpENy1GbnZqajExMlU4Zks3SXFvRnd0WkEyQWJmd19OVHpHc0VpaFpEZDh4MEh6RE1LQnBZNU04WnFlX3dUckh1MUFIa2FOVHVZYkd3RDE5LWt1ODRLMXVPeGpUd2xWQm1wQWZTV2VWRUZjZVE0MVBWV0hudkZ2VE5XSkxNdVVidU9rTXNlMEJ0UEpPS2lRdVhrZHlQWmxwUG8zSUx5cU42YVkzWnl5WHo3VDB6VlNpMGlsQmE4M0pySDNvZy1NVVF5OERGaFZmdEQ3UjhuZHYyQ1JXdjF3alF6aVNGUW5NVTBpUW1EQ2JXM1lSNXlrWHEzeUljTXhFajM2TFRvT1NHdklzVmV3SDFPRHN4Yzdtc0I1bzlsNmx0ZG5rbWNwS2RxeUhMaUF4Y05FY2VqczdVaWRtd05ON0M4cHdNQlk2LWYyb3kwUzQ3cEhJbl92bzdONkt2NW5VVjNNRFJDc2ZEVmthRFMwRk9NZUxWelVrbU9QS1Bhc3pMaTlCVG5NZWVyN3lkdVlUV0YyNWNOSHRQLWo0Tm5ScnFWS2l2dmNIODI0UnhjUHpWUUxZRTQyWGF4SVNRbVl6Q1VSVnJXdzluQmQ0bzk2QzVQdi05aG1fdEoyMjVFY1NQVGtHWkdfVHBLSV9xU3VQS1o5TkVnVjlfSmRlRjdkdFVNREUtVDFkS3JSU25BQ3B0WEstWF8zMEp6eW44Z0tVYURGTWtBcFZPSGJXT21hcDJLX3JIX3dXRk1ITkJKbEJtXzNodmthdk9URVpfN0ZDdUhkUUNZalBNLVZQeWtYdEx6a3lxZktIbkI5SjVxbnJVWHE2ZF9xTjVFNEVmUlZabXM4bUg0OU96NFNYbldSbjFqcTVrZTNidEdUaGdTR1RZcEZMUXY2TUN6LTJpd2VuMlZzaWVWd0V0UXhFNEJhckZIRDhKVWRrTWZLaVd3SXdjV0s2dGJLb1J1aFE5MV9kb3p1NEVNX2E1OTM5Y0N4MThVQk8xa20xZ2hfM1kzVS1VN0JFbGxCZEZEN2t3dVdudkVqV1FiTzgtZUE5M3dVSHpMMjAzdmtVU2Vrc0Y3UzAzdVRMRXBNVURVQW5kcUo3WkdXZlktSWgzbEdCVjdEeUMtNGt3NHo3Q1ZJcGM0bUpWYlNfZXlWMzI2NnRsUzF3WkdiVnRN?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "بيك تراست جلوبال للعقارات ترسم خطة توسع طموحة مع سعي دبي لاستقطاب استثمارات خاصة بقيمة 1 تريليون درهم إماراتي - Zawya",
+   "text": " بيك تراست جلوبال للعقارات ترسم خطة توسع طموحة مع سعي دبي لاستقطاب استثمارات خاصة بقيمة 1 تريليون درهم إماراتي &nbsp;&nbsp; Zawya ",
+   "url": "https://news.google.com/rss/articles/CBMi9wdBVV95cUxQWEJIbWVFM1Y4cHdENHhRbDF0RHpMTERvVnRjQk8weXN5NUppY0FkQW92RV9yWkY0eTZnMi1YOXE5ampMS3NJWnFJbEs5NWE1MnF5cDFTQ3hFODZMVU0zcjlnMElGSFZYY0N5ajl0OW90QVFwTy13WUl4SWFfNHdqRk9oUEVIVjJ1enpENy1GbnZqajExMlU4Zks3SXFvRnd0WkEyQWJmd19OVHpHc0VpaFpEZDh4MEh6RE1LQnBZNU04WnFlX3dUckh1MUFIa2FOVHVZYkd3RDE5LWt1ODRLMXVPeGpUd2xWQm1wQWZTV2VWRUZjZVE0MVBWV0hudkZ2VE5XSkxNdVVidU9rTXNlMEJ0UEpPS2lRdVhrZHlQWmxwUG8zSUx5cU42YVkzWnl5WHo3VDB6VlNpMGlsQmE4M0pySDNvZy1NVVF5OERGaFZmdEQ3UjhuZHYyQ1JXdjF3alF6aVNGUW5NVTBpUW1EQ2JXM1lSNXlrWHEzeUljTXhFajM2TFRvT1NHdklzVmV3SDFPRHN4Yzdtc0I1bzlsNmx0ZG5rbWNwS2RxeUhMaUF4Y05FY2VqczdVaWRtd05ON0M4cHdNQlk2LWYyb3kwUzQ3cEhJbl92bzdONkt2NW5VVjNNRFJDc2ZEVmthRFMwRk9NZUxWelVrbU9QS1Bhc3pMaTlCVG5NZWVyN3lkdVlUV0YyNWNOSHRQLWo0Tm5ScnFWS2l2dmNIODI0UnhjUHpWUUxZRTQyWGF4SVNRbVl6Q1VSVnJXdzluQmQ0bzk2QzVQdi05aG1fdEoyMjVFY1NQVGtHWkdfVHBLSV9xU3VQS1o5TkVnVjlfSmRlRjdkdFVNREUtVDFkS3JSU25BQ3B0WEstWF8zMEp6eW44Z0tVYURGTWtBcFZPSGJXT21hcDJLX3JIX3dXRk1ITkJKbEJtXzNodmthdk9URVpfN0ZDdUhkUUNZalBNLVZQeWtYdEx6a3lxZktIbkI5SjVxbnJVWHE2ZF9xTjVFNEVmUlZabXM4bUg0OU96NFNYbldSbjFqcTVrZTNidEdUaGdTR1RZcEZMUXY2TUN6LTJpd2VuMlZzaWVWd0V0UXhFNEJhckZIRDhKVWRrTWZLaVd3SXdjV0s2dGJLb1J1aFE5MV9kb3p1NEVNX2E1OTM5Y0N4MThVQk8xa20xZ2hfM1kzVS1VN0JFbGxCZEZEN2t3dVdudkVqV1FiTzgtZUE5M3dVSHpMMjAzdmtVU2Vrc0Y3UzAzdVRMRXBNVURVQW5kcUo3WkdXZlktSWgzbEdCVjdEeUMtNGt3NHo3Q1ZJcGM0bUpWYlNfZXlWMzI2NnRsUzF3WkdiVnRN?oc=5",
+   "date": "2026-12-02",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-10T22:54:05Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOFp6OC00ZVFDNk5yY1FNcTdvMXJ2U2hKcVFndFZzd1dIQm5oeFJ0akhRRWFITUFjb1BSRnJSY1JfVTF3TmpONTFDWEdqMmZYMXhBY3BuREhfTHFtZkxwVXJmTlNzajlRLU8wSTdBSWV4RVJ4dUo4dUVlaGhveXJQeHBBMk05c2ZhckFPRmM1OUZyaGQ2WEVHSVdpTC1NZ2o0NEEtR2RUTFVUVE9pczlDRlQ3RTFuVjM3M2ZmWk5XeE5KS0pnYTl6Ri1mU0ItUlNrT3U2Rg?oc=5",
@@ -3691,141 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-15T18:53:56Z"
-  },
-  {
-   "id": "rd:t3_1xww4au",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/dubai",
-   "title": "Landlord closed the communal laundry, wants us to put a wash machine in a tiny little bathroom which was never meant to have one",
-   "text": "   Hi,   I live in a studio appartment and there is no space wirh the kitchen and the bathroom was never meant to have a washing machine. A few years ago the owner changed and they aggressively started cutting on EVERYTHING even the communal laundry room the previous owners had built to accommodate the washing. Now they expect us to put a washing machine in a tiny washroom. Out of luck or can I do something about it.      &#32; submitted by &#32;   /u/FriendlyBergTroll       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubai/comments/1xww4au/landlord_closed_the_communal_laundry_wants_us_to/",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:53:56Z"
-  },
-  {
-   "id": "rd:t3_1xwvz0e",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/dubai",
-   "title": "Quality furniture vendors and deals",
-   "text": "   I&#39;m looking for quality tasteful designer furniture at discounted rates to decorate a new apartment. Not looking for expensive European designer brands but for tasteful furniture that sits a step above the likes of IKEA and similar outlets. Any suggestions on where to get great deals, buy in bulk, or get package deals?      &#32; submitted by &#32;   /u/Lower_Violinist4344       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubai/comments/1xwvz0e/quality_furniture_vendors_and_deals/",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:53:56Z"
-  },
-  {
-   "id": "rd:t3_1xws371",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/dubai",
-   "title": "Moved to Dubai, need suggestions",
-   "text": "   Hello, I recently moved to Dubai and I’m currently staying in a hotel, but I will be moving into my apartment in the next 30 days.  I need some suggestions as a newcomer. Do you have any money-saving tips or hacks for me?  I need to furnish my entire apartment. Should I wait until the first week of December for the National Day sales, or should I start buying things now? I visited Home Centre and liked their stuff. Also, which days have the best sales for electronics? I will need to buy a TV and a robot vacuum.  I do not have a local credit card yet, so I&#39;m missing out on earning points",
-   "url": "https://www.reddit.com/r/dubai/comments/1xws371/moved_to_dubai_need_suggestions/",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:53:56Z"
-  },
-  {
-   "id": "rd:t3_1xwrhc5",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/dubai",
-   "title": "Help me budget an income of 40k per month",
-   "text": "   We live in a city where its very easy to lose track of how much you’re spending and I happen to be very bad at money.    If someone here has been able to build a significant saving please tell me how I should manage my finances.    The breakdown is as follows.    Husband and Wife - net income is 40k aed.  Rent and bills - 10k  Savings Target - 20k (idk if its too optimistic)  Living expense - 10k    We don’t have a car and live within reasonable commute to our workplaces so the taxi is actually cheaper than car financing for us.    My main question here is, how would you break down the 10k ",
-   "url": "https://www.reddit.com/r/dubai/comments/1xwrhc5/help_me_budget_an_income_of_40k_per_month/",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:53:56Z"
-  },
-  {
-   "id": "rd:t3_1xwgmb3",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "SUPER DISTRESSED BUILDING FOR SALE - AL JADDAF WATERFRONT",
-   "text": "   🚨🔥 SUPER DISTRESS SALE – AL JADDAF WATERFRONT, DUBAI! 🔥🚨   🏢 UNFINISHED RESIDENTIAL BUILDING FOR SALE   💥 AED 10 MILLION PRICE DROP!   ❌ Earlier Price: AED 125 MILLION  ✅ NEW PRICE: AED 115 MILLION  🔥 FURTHER NEGOTIABLE FOR SERIOUS BUYERS!   🏗 PROPERTY HIGHLIGHTS:   * ✅ Construction 70% Completed  * ✅ 4B + G + 12 + SP + Gym  * ✅ Plot: 15,923 Sq.Ft  * ✅ GFA: 94,620 Sq.Ft  * ✅ Sellable: 98,405.78 Sq.Ft  * ✅ 94 Apartments – Studios, 1BR &amp; 2BR  * ✅ Prime Waterfront Location Near Dubai Creek   💎 RARE INVESTMENT OPPORTUNITY!   🔥 MOTIVATED SELLER – BRING YOUR BEST OFFER!   ⚠️ SERIOUS INVESTORS",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xwgmb3/super_distressed_building_for_sale_al_jaddaf/",
-   "date": "2026-11-14",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
-  },
-  {
-   "id": "rd:t3_1xwgfu6",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "5BR PENTHOUSE | DUBAI MARINA l AED 25,500,000.",
-   "text": "   🚨 SUPER DISTRESSED SALE | DUBAI MARINA LUXURY PROPERTY NEWS! 🚨   🔥 MASSIVE 15% DISCOUNT | AED 15.45 MILLION PRICE DROP!   🏙️ DUBAI MARINA, UAE – An exceptional SUPER DISTRESSED LUXURY SALE has emerged in Dubai Marina, featuring 3 ultra-luxury, brand-new, ready-to-move-in residences at significantly reduced prices!   💎 SUPER DISTRESSED – EXCLUSIVE LUXURY COLLECTION   🏙️ 26TH FLOOR | SKY PENTHOUSE   * Area: 6,053 Sq. Ft.  * Spectacular 360° Panoramic Views  * ❌ Earlier Price: AED 30 Million  * 🔥 SUPER DISTRESSED PRICE: AED 25.5 MILLION  * 💰 SAVE AED 4.5 MILLION!   🏙️ 25TH FLOOR | LUXURY PENTH",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xwgfu6/5br_penthouse_dubai_marina_l_aed_25500000/",
-   "date": "2026-11-14",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
-  },
-  {
-   "id": "rd:t3_1xwetem",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "Non-resident buying in Dubai: what actually happens, start to finish",
-   "text": "   Did this with a lot of overseas buyers, so here&#39;s the short version (I&#39;m an agent here, so keep that in mind).   You don&#39;t need residency. Non-residents can buy freehold in the designated areas, and the whole thing can be done from abroad with a power of attorney if you can&#39;t fly in.   Ready (resale) apartment:      Agree the price, sign the MOU (Form F), pay a 10% deposit cheque held by the agency.     Seller gets a no-objection certificate from the developer (shows no unpaid service charges).     Transfer day at a DLD trustee office: you pay the seller by manager&#39;s che",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xwetem/nonresident_buying_in_dubai_what_actually_happens/",
-   "date": "2026-11-14",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
-  },
-  {
-   "id": "rd:t3_1xwdotz",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "Recommendations for Regulated UAE Property Payment / Escrow Platforms for offplan Resale?",
-   "text": "   Hi everyone  We are non-resident buyers based in Europe purchasing an off-plan property on the secondary resale market in (final payment to seller in December), next future payments to developer.   Since we don&#39;t have a local UAE bank account, we need a safe, regulated way to wire our balance payment (~AED 520k) from Europe and have official UAE Manager&#39;s Cheques issued in the seller&#39;s and developer&#39;s names at transfer-without wiring funds to a brokerage account.   Our broker is pushing us to transfer the funds to his company and name himself as executor in the POA to issue ",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xwdotz/recommendations_for_regulated_uae_property/",
-   "date": "2026-11-14",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
-  },
-  {
-   "id": "rd:t3_1xwd1ms",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "MASAAR 3 by ARADA – Should I Hold Until Completion or Consider a Distress Sale?",
-   "text": "   I&#39;m looking for some opinions from people familiar with Arada and the MASAAR development, particularly those who have invested in MASAAR 2 or MASAAR 3.   I purchased a  4-bedroom townhouse in MASAAR 3 , in the middle row, but on what I consider a very premium plot with no direct neighbouring house behind it, offering better privacy and an open view.   The original purchase price was approximately  AED 2.96M . The expected handover is at the end of 2028, although honestly, I&#39;m not very confident Arada will meet that deadline. Given the delays already experienced with MASAAR 2, I woul",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xwd1ms/masaar_3_by_arada_should_i_hold_until_completion/",
-   "date": "2026-11-14",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
   }
  ]
 }
