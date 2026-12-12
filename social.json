@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-11T15:14:29Z",
- "newThisRun": 15,
+ "generatedAt": "2026-12-12T09:40:06Z",
+ "newThisRun": 2,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 32,
-  "reddit": 17,
-  "rss": 201
+  "youtube": 33,
+  "reddit": 15,
+  "rss": 202
  },
  "sources": [
   {
    "source": "YouTube Allsopp & Allsopp",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/UAE",
@@ -55,28 +55,43 @@
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 8,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 33,
+   "items": 26,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 21,
+   "items": 15,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "yt:2-u1kYUtwMw",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "Allsopp & Allsopp",
+   "title": "Is JBR Still Worth Buying?",
+   "text": "Where else can you get a waterfront apartment under AED 3,000-4,000 per sq ft? Matty Kaye and Lewis Allsopp on why JBR will always be a staple location.\nTaking Care of Business, the Allsopp & Allsopp podcast.\nWatch the full episode: https://www.youtube.com/watch?v=58GqGmUF4y0\n#Shorts #JBR #DubaiRealEstate #DubaiProperty",
+   "url": "https://www.youtube.com/shorts/2-u1kYUtwMw",
+   "date": "2026-12-12",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "2 views",
+   "firstSeenAt": "2026-12-12T09:39:31Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMivwFBVV95cUxQMld5dzIyZll6c1U1dXZnRjZxNTJpQ08xNzJxeGwydW1KcHBucThKWC02aWtmekVFc09TdThzQ0JJc1ZDeHlMOXBBdDh6STdsNmlOeklYNEZWeFFXaW5kRnhmQ0tOd0xGY3RnS2FJbF9BZWxMVkJ0elRtazlnOUFMczVBcDZWTmZHYkN4eS1ocTFpOG9XYjFpYkdmdDBuNUhjWkk4RlFGeGtySWU3WVB4b2QtRVdHOC1pV2NpaXlOMA?oc=5",
    "platform": "RSS",
@@ -286,6 +301,21 @@
    "language": "en",
    "engagement": "0 views",
    "firstSeenAt": "2026-12-11T15:13:54Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WT2x1S2dCTXVESElQbXNjMlNDWWhvZmJkcXRXaWxtRzRZUG9QbndPenZmU3ZWeXh1ZXpJcXpfMVJTaHd4RXFz?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "بلووم القابضة وبنك أبوظبي التجاري يوقّعان مذكرة تفاهم لتوفير حلول تمويل العقارات قيد الإنشاء لعملاء بلووم ليفينج - alwatan.ae",
+   "text": " بلووم القابضة وبنك أبوظبي التجاري يوقّعان مذكرة تفاهم لتوفير حلول تمويل العقارات قيد الإنشاء لعملاء بلووم ليفينج &nbsp;&nbsp; alwatan.ae ",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WT2x1S2dCTXVESElQbXNjMlNDWWhvZmJkcXRXaWxtRzRZUG9QbndPenZmU3ZWeXh1ZXpJcXpfMVJTaHd4RXFz?oc=5",
+   "date": "2026-12-10",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-12T09:40:06Z"
   },
   {
    "id": "rs:https://masdarak.com/business-news/%d8%a5%d9%84%d9%8a%d8%b3%d9%8a%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b3%d8%b9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86-%d9%88%d8%aa%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%af/",
@@ -3791,36 +3821,6 @@
    "title": "Looking for villa/townhouse with partial post-handover payment plan (direct from sellers ideally)",
    "text": "   What&#39;s the best place to find this? feel free to DM me if you have something - please share the area and payment plan     &#32; submitted by &#32;   /u/Helpful_Oli_9608       [link]   &#32;   [comments]  ",
    "url": "https://www.reddit.com/r/dubairealestate/comments/1xx28k0/looking_for_villatownhouse_with_partial/",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
-  },
-  {
-   "id": "rd:t3_1xx1hm0",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "I bought The wilds by Aldar",
-   "text": "   Hey everyone,   I bought 1 BR at the wilds by Aldar on 8th floor, 802 sq ft @ 1.57 MILLION AED    I got good deal like 30-70 payment plan and dld waiver.    I’m looking to plan out my financing plan and exit plan, I plan to flip Aldar closer to handover like by end of 2029.    I may choose to retain too conditioned to my financing plan at that moment. I was wondering based on the current and future market - do you think I may have flipping opportunity?   P.S - I’m also happy to co-invest with someone who is looking to take ownership with me in future projects too.    Would like to value opi",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xx1hm0/i_bought_the_wilds_by_aldar/",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
-  },
-  {
-   "id": "rd:t3_1xww3z5",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "Sonja Bosch · Property Consultant · Huspy",
-   "text": "   Dear Realtors - here is a live Echo of Sonja, available always to talk to investors.   If you need yours, let us know. Limited access , invitation only.     &#32; submitted by &#32;   /u/proprobin       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xww3z5/sonja_bosch_property_consultant_huspy/",
    "date": "2026-11-15",
    "dateApprox": false,
    "language": "en",
