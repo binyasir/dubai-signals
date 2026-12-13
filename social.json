@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-12T09:40:06Z",
- "newThisRun": 2,
- "sourcesOk": 7,
+ "generatedAt": "2026-12-13T04:34:17Z",
+ "newThisRun": 5,
+ "sourcesOk": 6,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 33,
-  "reddit": 15,
-  "rss": 202
+  "youtube": 34,
+  "reddit": 12,
+  "rss": 204
  },
  "sources": [
   {
@@ -18,7 +18,7 @@
   {
    "source": "YouTube Driven Properties",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "error": null
   },
   {
@@ -55,18 +55,18 @@
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "https://masdarak.com/feed/",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "error": "unchanged"
+   "error": "URLError"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 26,
+   "items": 25,
    "error": null
   },
   {
@@ -77,6 +77,51 @@
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMigwVBVV95cUxNOG00cmV5dWNqVkU3aWt4Z2paN0VZcEt1UEItSVVLX19yUVJSMWU0VXAzaEtVUzVTVHNKSUx1LXNSMEdTUk9QRS13NWFMVGcweTZxcGlMMV9RdlhIWEFOMnRaMVZsbFBaZEkxSEQ3ZmVXVWMzOXhhdFRJR01LSUVOLTVQMXhsTzh4NTNLTXg0SHBlWlpyR3VDRlJFMnBZQXhGVU94UkYyNlhrSVIzcHBaclBmQWducDFDaFRlYmdmeU1jemJKMmtxUEFNWmZWNmN5MURtWGtKWFBaeERyaUp6N0pzV3U5bXJlN0ViT18tUUVCUDZkRTlFRGdveE1WSnpvYVpCOTVjdl8zYk92alFkMThQcTJqaDRGNWV1NHRfVXlnMG5UQlplS1dNYlNTOHZKcElUelhsR2lkekQxU2prM1ZXeDFxWmdZZTlJcWFHT3kyaU5MdTh3SjZCT3NwamdlNlBhdFhTT0pVZlRkT2ZnOS12Z3RaMklOQ1Y1ZUxnZktrVEt0eG41akk5RHJmR1IydUprZ0VGVDM4WXJlVGlxNkJDTEVDci1ZdTYxcVhRVU1vTUJPSElTOUxhby1Pd1BjaWxxa1VlTkI5ZTZWV0dnYmRERFozeGFwUHJqcFl6TzBTODFNalk1ODA4d1lRNmc4VUlZaWVubS1IRHVDbXNTaVFVSk5JVXdOZDdybzl5NzZEVjdDazJ4WE1oTWx0dE1Qc3hzQ2NkaHlRdE5pSEduNzVFb3ZDVmlxNUhZeUk0WXZhWnIxOXJvV183ZEJZMWhEcXAxZlhUWTBTWEt5bzVJQmRfSzJYOVh3T3B5blZjeUdLWUhmZlEzRTljdlg0T2djQXBF?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "خبراء: سوق دبي العقاري يعيد التوازن.. و«أفضلية» التفاوض للمشتري - صحيفة الخليج",
+   "text": " خبراء: سوق دبي العقاري يعيد التوازن.. و«أفضلية» التفاوض للمشتري &nbsp;&nbsp; صحيفة الخليج ",
+   "url": "https://news.google.com/rss/articles/CBMigwVBVV95cUxNOG00cmV5dWNqVkU3aWt4Z2paN0VZcEt1UEItSVVLX19yUVJSMWU0VXAzaEtVUzVTVHNKSUx1LXNSMEdTUk9QRS13NWFMVGcweTZxcGlMMV9RdlhIWEFOMnRaMVZsbFBaZEkxSEQ3ZmVXVWMzOXhhdFRJR01LSUVOLTVQMXhsTzh4NTNLTXg0SHBlWlpyR3VDRlJFMnBZQXhGVU94UkYyNlhrSVIzcHBaclBmQWducDFDaFRlYmdmeU1jemJKMmtxUEFNWmZWNmN5MURtWGtKWFBaeERyaUp6N0pzV3U5bXJlN0ViT18tUUVCUDZkRTlFRGdveE1WSnpvYVpCOTVjdl8zYk92alFkMThQcTJqaDRGNWV1NHRfVXlnMG5UQlplS1dNYlNTOHZKcElUelhsR2lkekQxU2prM1ZXeDFxWmdZZTlJcWFHT3kyaU5MdTh3SjZCT3NwamdlNlBhdFhTT0pVZlRkT2ZnOS12Z3RaMklOQ1Y1ZUxnZktrVEt0eG41akk5RHJmR1IydUprZ0VGVDM4WXJlVGlxNkJDTEVDci1ZdTYxcVhRVU1vTUJPSElTOUxhby1Pd1BjaWxxa1VlTkI5ZTZWV0dnYmRERFozeGFwUHJqcFl6TzBTODFNalk1ODA4d1lRNmc4VUlZaWVubS1IRHVDbXNTaVFVSk5JVXdOZDdybzl5NzZEVjdDazJ4WE1oTWx0dE1Qc3hzQ2NkaHlRdE5pSEduNzVFb3ZDVmlxNUhZeUk0WXZhWnIxOXJvV183ZEJZMWhEcXAxZlhUWTBTWEt5bzVJQmRfSzJYOVh3T3B5blZjeUdLWUhmZlEzRTljdlg0T2djQXBF?oc=5",
+   "date": "2026-12-12",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-13T04:34:17Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iSmxfS3dzU2tkWXRmZE41bTJjVTRuMDI5RExNSG02Z3EtTGptVGQ5RjgtOENjTV9lMmhyVmtFeVllZV9YN2JV?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "مستقبل التملك العقاري في دبي.. فرص جديدة وخيارات أكثر مرونة - alwatan.ae",
+   "text": " مستقبل التملك العقاري في دبي.. فرص جديدة وخيارات أكثر مرونة &nbsp;&nbsp; alwatan.ae ",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iSmxfS3dzU2tkWXRmZE41bTJjVTRuMDI5RExNSG02Z3EtTGptVGQ5RjgtOENjTV9lMmhyVmtFeVllZV9YN2JV?oc=5",
+   "date": "2026-12-12",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-13T04:34:17Z"
+  },
+  {
+   "id": "yt:3AyeMoehLoA",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "betterhomes Abu Dhabi | Real Estate Agency",
+   "title": "Guggenheim Abu Dhabi is now open | Abu Dhabi Real Estate updates",
+   "text": "Guggenheim Abu Dhabi is now open, and we went inside on opening day.\n\nDesigned by Frank Gehry, the museum has 30 galleries around a central atrium and ten cones that reach up to 88 metres. The collection brings together more than 500 artists from over 80 countries, with a focus on art from the Gulf.\n\nIt also completes something Abu Dhabi has been building for years. The Saadiyat Cultural District now holds four major museums side by side: Louvre Abu Dhabi, Zayed National Museum, Natural History Museum Abu Dhabi and now the Guggenheim.\n\nFor anyone living on Saadiyat, or thinking about it, that ",
+   "url": "https://www.youtube.com/shorts/3AyeMoehLoA",
+   "date": "2026-12-12",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "40 views",
+   "firstSeenAt": "2026-12-13T04:32:07Z"
+  },
   {
    "id": "yt:2-u1kYUtwMw",
    "platform": "YouTube",
@@ -91,6 +136,21 @@
    "language": "en",
    "engagement": "2 views",
    "firstSeenAt": "2026-12-12T09:39:31Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMisAFBVV95cUxPNU4za053bUQxTkZ6ZngzQk1zLVQyakhsRTExZjFZRFU3aHdTRXlHZ0dDcERVNmVCb0NYV3Q0TWZaZVM5aFNPUU5Gb1VIYm0xV1VUN2xiUGhBYTAxTGFpbFl4emxrRGhsYzJ6ZnVuTVcwN1BmOU9RTTRLamk0U2NrY0s3T0dqU3hSUHp1SGJxZ2J4YWs4cFhWZWk0MVdLWU1qX2xQUEp0azhaWUJBS1U3ZQ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Higher Rates and Record 2027 Handovers Put Dubai Property Sellers Under Pressure - The National Law Review",
+   "text": " Higher Rates and Record 2027 Handovers Put Dubai Property Sellers Under Pressure &nbsp;&nbsp; The National Law Review ",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNU4za053bUQxTkZ6ZngzQk1zLVQyakhsRTExZjFZRFU3aHdTRXlHZ0dDcERVNmVCb0NYV3Q0TWZaZVM5aFNPUU5Gb1VIYm0xV1VUN2xiUGhBYTAxTGFpbFl4emxrRGhsYzJ6ZnVuTVcwN1BmOU9RTTRLamk0U2NrY0s3T0dqU3hSUHp1SGJxZ2J4YWs4cFhWZWk0MVdLWU1qX2xQUEp0azhaWUJBS1U3ZQ?oc=5",
+   "date": "2026-12-11",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-13T04:34:17Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMivwFBVV95cUxQMld5dzIyZll6c1U1dXZnRjZxNTJpQ08xNzJxeGwydW1KcHBucThKWC02aWtmekVFc09TdThzQ0JJc1ZDeHlMOXBBdDh6STdsNmlOeklYNEZWeFFXaW5kRnhmQ0tOd0xGY3RnS2FJbF9BZWxMVkJ0elRtazlnOUFMczVBcDZWTmZHYkN4eS1ocTFpOG9XYjFpYkdmdDBuNUhjWkk4RlFGeGtySWU3WVB4b2QtRVdHOC1pV2NpaXlOMA?oc=5",
@@ -2313,6 +2373,21 @@
    "firstSeenAt": "2026-11-24T09:58:51Z"
   },
   {
+   "id": "rs:https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3VMUHFpcHVDTC1FQldmWjU4UDRhN0g4dmpSOFFVSW1Yd3ZvUm5HaXR0bGtBTjhfLXU4VDlsUXlkYk1OQTMzMXo1Y0ktMVEyV3VRTy1vU0RzMWhjRm5JRHNUZEU0Vkw4MWc0aG1KNk9Bbm52Nkc3RzNoTTdqQXktbjg3SDRtZ1diY2xiV1k2MVU1YU1VUUwtX2VQMXQyRXVadzVmMDFRWmt2NmhxSFlCOGRvRmU5R2hoYTBqSXB2em5mZ3dHVkFWdHVHbHBGR1hJbW85NzRXNC1GU1BpcVMzRm9jY2tPOUxXQzBTSTlmMjFFaFBSdzJVOWFn0gH_AUFVX3lxTE1qdGItT1MtdHp3ZkVRLUMzN0tIb1EwX1NZcGtFS0swMXpJNzJwVUhaU0JOamVTSU12SzMwRFhsQVZraTRJcHFJUVQxMnBCRUpNd2dkT1lFTWp3UVZlU1B4Vnlob2dzaUNBbEhMVWxTWGtzYVZxaWdCLUdZNl8wOU50NVlJN2cyckhoblZVdVVaTDJtcjJDemNqWGptOVlUdmhDZEduT0thNEowM2NOa2piWnRsdzROX0pEUDB1d0djTVV1c05NOWhzZEpIUER2S1NrSjdadVFIVDl6UkxEX3I3ZkRtdjlqT3JyOC1XZTNaWm5JakVpZWJCcTcwYVA1VQ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai real estate boom: Palm Springs sells out 977 homes worth ₹13,904 crore; what’s driving the frenzy? - Livemint",
+   "text": " Dubai real estate boom: Palm Springs sells out 977 homes worth ₹13,904 crore; what’s driving the frenzy? &nbsp;&nbsp; Livemint ",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3VMUHFpcHVDTC1FQldmWjU4UDRhN0g4dmpSOFFVSW1Yd3ZvUm5HaXR0bGtBTjhfLXU4VDlsUXlkYk1OQTMzMXo1Y0ktMVEyV3VRTy1vU0RzMWhjRm5JRHNUZEU0Vkw4MWc0aG1KNk9Bbm52Nkc3RzNoTTdqQXktbjg3SDRtZ1diY2xiV1k2MVU1YU1VUUwtX2VQMXQyRXVadzVmMDFRWmt2NmhxSFlCOGRvRmU5R2hoYTBqSXB2em5mZ3dHVkFWdHVHbHBGR1hJbW85NzRXNC1GU1BpcVMzRm9jY2tPOUxXQzBTSTlmMjFFaFBSdzJVOWFn0gH_AUFVX3lxTE1qdGItT1MtdHp3ZkVRLUMzN0tIb1EwX1NZcGtFS0swMXpJNzJwVUhaU0JOamVTSU12SzMwRFhsQVZraTRJcHFJUVQxMnBCRUpNd2dkT1lFTWp3UVZlU1B4Vnlob2dzaUNBbEhMVWxTWGtzYVZxaWdCLUdZNl8wOU50NVlJN2cyckhoblZVdVVaTDJtcjJDemNqWGptOVlUdmhDZEduT0thNEowM2NOa2piWnRsdzROX0pEUDB1d0djTVV1c05NOWhzZEpIUER2S1NrSjdadVFIVDl6UkxEX3I3ZkRtdjlqT3JyOC1XZTNaWm5JakVpZWJCcTcwYVA1VQ?oc=5",
+   "date": "2026-11-23",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-13T04:34:17Z"
+  },
+  {
    "id": "rs:https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVFqNmdLSE9STVR6cG4tZFNTQzdUTTNBcU04Q2dpOVBqTTJnTEtlV1d5NXIwcFMyQXpxbThrZjRZTHFqWTZnNTBmWU5fRVBUTGd4a3I5S3JmMTgyUGRWdkxPVGxNckFaRTNvQTNjVVc5ZElvUnVQc2hZaGJMak9ybllwcGhpakQ0VUw1SkMxdEgydXFJVFZhcnp6Zkh2Vl84OHpVVGM4QXFHVUU3YVE?oc=5",
    "platform": "RSS",
    "channel": "News",
@@ -3751,81 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-15T18:54:26Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV1hwdzlIdVBDczBBX2Z0YkpiNU00NHAwY2hpbU9MMXFKNDRnSUd6c2g3QnZ4M3JaQ0Zfd1o1dS1aVGhjNWtxWENSRHBUalM0bWR2QVZvYjB1Y1Y3UGNXa2hGM25BWnBabjZncXdoNFVWTTJkWGVhVUZxc2NMYUt2NzJNbFFqRFRsWHJManpDV2lIU3BaQ2ZhSm9NcENKUUEyNGRZaXA4N0JSbDdveVB2RVFIOTRWOUxQeFlEVm9QbEZRT1NlU1N3cFBzVjBGMm9JUE1odFVRdUx4S1VXdENiRVVnWVRzMEY2Q3UyRER5QnVOZXNRWTI0RQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Orla Properties opens new headquarters in Business Bay, Reaffirming confidence in Dubai’s property market - Zawya",
-   "text": " Orla Properties opens new headquarters in Business Bay, Reaffirming confidence in Dubai’s property market &nbsp;&nbsp; Zawya ",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV1hwdzlIdVBDczBBX2Z0YkpiNU00NHAwY2hpbU9MMXFKNDRnSUd6c2g3QnZ4M3JaQ0Zfd1o1dS1aVGhjNWtxWENSRHBUalM0bWR2QVZvYjB1Y1Y3UGNXa2hGM25BWnBabjZncXdoNFVWTTJkWGVhVUZxc2NMYUt2NzJNbFFqRFRsWHJManpDV2lIU3BaQ2ZhSm9NcENKUUEyNGRZaXA4N0JSbDdveVB2RVFIOTRWOUxQeFlEVm9QbEZRT1NlU1N3cFBzVjBGMm9JUE1odFVRdUx4S1VXdENiRVVnWVRzMEY2Q3UyRER5QnVOZXNRWTI0RQ?oc=5",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:26Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMia0FVX3lxTFAxcU1FOTV5WmhqZzN1elVqTDN6WjZPSTdvRWpjakVlUXZ0ckRweHhLcXNlb1A0UnlVbjJoRjcwZDAteGMzMF9MemRmdEVDaHFXNkNpQTMyNENRWEdVRzY2bFpHM3BxbFdhXzZR?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "بنك «يو بي بي»: عقارات دبي السكنية أكثر مرونة من المتوقع - البيان",
-   "text": " بنك «يو بي بي»: عقارات دبي السكنية أكثر مرونة من المتوقع &nbsp;&nbsp; البيان ",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxcU1FOTV5WmhqZzN1elVqTDN6WjZPSTdvRWpjakVlUXZ0ckRweHhLcXNlb1A0UnlVbjJoRjcwZDAteGMzMF9MemRmdEVDaHFXNkNpQTMyNENRWEdVRzY2bFpHM3BxbFdhXzZR?oc=5",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:26Z"
-  },
-  {
-   "id": "rd:t3_1xx2fok",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "SUPER DISTRESSED 5 BR PENTHOUSES WITH SUPER 15% DISCOUNT IN DUBAI MARINA",
-   "text": "    Dubai Marina Luxury Properties – 15% Discount on 3 Exclusive Residences | Starting AED 25.7M    Super Discount | Brand New | Ready to Move In   Three ultra-luxury 5-bedroom residences are available in Dubai Marina with a  15% price reduction .   Property Details &amp; Discounted Prices    1. Luxury Penthouse – 26th Floor   Total Area: 6,054 sq. ft.  5 Bedrooms | 3 Master Bedrooms  360° Panoramic Views  Original Price: AED 30,267,800   Discounted Price: AED 25,727,630    2. Luxury Penthouse – 25th Floor   Total Area: 6,756 sq. ft.  5 Bedrooms | Private Elevators  Marina View Terraces  Origi",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xx2fok/super_distressed_5_br_penthouses_with_super_15/",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
-  },
-  {
-   "id": "rd:t3_1xx2bis",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "Who are these people buying JVC offplan apartments for 2,000 per square foot?",
-   "text": "   Why would anyone pay 2k per square foot for JVC, one of the worst areas in Dubai? plus if you want to live there why not buy a ready unit for almost half the price per square foot and immediately start saving money on rent, instead of waiting 4-5 years?     &#32; submitted by &#32;   /u/Helpful_Oli_9608       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xx2bis/who_are_these_people_buying_jvc_offplan/",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
-  },
-  {
-   "id": "rd:t3_1xx28k0",
-   "platform": "Reddit",
-   "channel": "Reddit",
-   "stream": "social",
-   "account": "r/DubaiRealEstate",
-   "title": "Looking for villa/townhouse with partial post-handover payment plan (direct from sellers ideally)",
-   "text": "   What&#39;s the best place to find this? feel free to DM me if you have something - please share the area and payment plan     &#32; submitted by &#32;   /u/Helpful_Oli_9608       [link]   &#32;   [comments]  ",
-   "url": "https://www.reddit.com/r/dubairealestate/comments/1xx28k0/looking_for_villatownhouse_with_partial/",
-   "date": "2026-11-15",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-15T18:54:02Z"
   }
  ]
 }
