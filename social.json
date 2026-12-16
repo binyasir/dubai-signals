@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T14:00:03Z",
- "newThisRun": 16,
+ "generatedAt": "2026-12-16T08:38:17Z",
+ "newThisRun": 4,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -49,7 +49,7 @@
    "source": "r/UAE",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "r/expats",
@@ -60,23 +60,68 @@
   {
    "source": "المصدر العقاري",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 29,
+   "items": 28,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 14,
+   "items": 13,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUxFV1pYclhncXdvNlA3RDNKN3hsdHd4a1JCOHZhZUNYeHYzYkJjbEZkdXM4Y0MwZ3R5dkZYSjU0Z3NIT0k4V2FyakVmczBneEZhemlEeWpfVlpnVHppUmZvWEpZU2hrOEE0S0xlTVFFcEtZa1I1UTdtcXljOTdtOUVLMTI2U09yQzFid3ZFeTBjWF82bTlLQg?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai property: Will AI replace real estate agents? - Arabian Business",
+   "text": " Dubai property: Will AI replace real estate agents? &nbsp;&nbsp; Arabian Business ",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUxFV1pYclhncXdvNlA3RDNKN3hsdHd4a1JCOHZhZUNYeHYzYkJjbEZkdXM4Y0MwZ3R5dkZYSjU0Z3NIT0k4V2FyakVmczBneEZhemlEeWpfVlpnVHppUmZvWEpZU2hrOEE0S0xlTVFFcEtZa1I1UTdtcXljOTdtOUVLMTI2U09yQzFid3ZFeTBjWF82bTlLQg?oc=5",
+   "date": "2026-12-16",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-16T08:38:17Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/new-projects/%d9%83%d8%a7%d8%b3%d9%88%d9%85%d9%8a%d8%ba%d8%a7%d8%b3%d9%8a%d9%83%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d8%af%d8%ae%d9%84-%d8%b3%d9%88%d9%82-%d8%af%d8%a8/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«كاسوميغاسيكي» اليابانية تدخل سوق دبي العقاري بمشروع في منطقة ميدان",
+   "text": "أعلنت شركة كاسوميغاسيكي بروبرتيز ديفلوبمنت Kasumigaseki Properties Development، ذراع التطوير العقاري لمجموعة «كاسوميغاسيكي كابيتال» اليابانية المدرجة في بورصة طوكيو، بدء&#8230;",
+   "url": "https://masdarak.com/new-projects/%d9%83%d8%a7%d8%b3%d9%88%d9%85%d9%8a%d8%ba%d8%a7%d8%b3%d9%8a%d9%83%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d8%aa%d8%af%d8%ae%d9%84-%d8%b3%d9%88%d9%82-%d8%af%d8%a8/",
+   "date": "2026-12-16",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-16T08:38:16Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiuAFBVV95cUxNemdoZUJweV9laUZsTGZNQV9KUVdxdkJ5ak8yMGJ4ZVdUa3dfQkxhd1JLMUVHSlpTY21QZER1QTdVMnlHR2dtT0wyNXhkblBDRWRLU1ZKc1lBVU1qRV8xUDRZZkpKU0w0Yloxdm1rTWJjQkZ3cmZQblBoRFVBT2pjZWdpWmJGRTB0a2laX1dzMnZXRW5iUEluR2RqTmRILWpOVF9kelBsRlcxekNxTVNEalVUSUVMMG0x?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai property investors earn 19.2% net return as apartment value rises 25% - Arabian Business",
+   "text": " Dubai property investors earn 19.2% net return as apartment value rises 25% &nbsp;&nbsp; Arabian Business ",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNemdoZUJweV9laUZsTGZNQV9KUVdxdkJ5ak8yMGJ4ZVdUa3dfQkxhd1JLMUVHSlpTY21QZER1QTdVMnlHR2dtT0wyNXhkblBDRWRLU1ZKc1lBVU1qRV8xUDRZZkpKU0w0Yloxdm1rTWJjQkZ3cmZQblBoRFVBT2pjZWdpWmJGRTB0a2laX1dzMnZXRW5iUEluR2RqTmRILWpOVF9kelBsRlcxekNxTVNEalVUSUVMMG0x?oc=5",
+   "date": "2026-12-15",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-16T08:38:17Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiT0FVX3lxTE93YkRabUVVemZXQmVJcVc0SnlDQUJmQkp2Ny1YTzhmeHBBWDFmMzNtNXJacVlVbXdnU3Zib3RJX1BBRHc3QzdRVWN5dVBSRkk?oc=5",
    "platform": "RSS",
@@ -2748,6 +2793,21 @@
    "firstSeenAt": "2026-11-25T21:45:03Z"
   },
   {
+   "id": "rs:https://news.google.com/rss/articles/CBMingVBVV95cUxOSDJjUzV2X1BOZThqWlh0ZHYtcmJiTzAxYUsyVXZrMGU4LWhXaVZHbkdvWVQ3N0c0ajdiOVNjWTFxOUF3WVJvYm5Ga25NR3VRNTMzcEtkbWVKNnlIUHBxMHlGMXZ5M3VxdHhza1JEOGhRZEs1YXh3M3dQem9OZ2x4TzFOTEVkbDlvV29SdmFCT1o0Q2VZTnFSQld3NE1Jb0YwQTZHUy1JN0lXNjVSLTNYTlhFY182MjFXN21PYXRDSnZvUXUtXzFJckdLbGVZNjhPc2tsUDRERmQxbGw3NERmZG5oQUVSeHlEekh6Nk5hc3Vyc3JES19QRTZNekFkUDZMTjN0eG9IdHBsaUF2dDR6WGhKTDVfdG9CNTduakNqYnpuWGJteWZad0hPd3B6THotMWYyZkNjUUo5Q2trX3p4U1Fhd0llRUQzZ2pHbU9KeGtCZVdOajJCY0x0aXlPZGY3cU10eFY4YXBKMjV1YWMtRWtYZ09kNjJ5b2tRNmJMeGhLb2pWcXQwWElfdkdCaF9McVA2ZHV5NUhWZ2RCb2F4UkFLUm9xTU5UUzJaQUZ1bVJjc2pKZlhEcGctZWUwd0dXaXNneFNNUDRHWnRqeWVMZHVZSThCanRtcFlPanljdVpZX0NCUFpMYzJFMTFxMEFoQnY4ZnVMd194RGFremZmZ0JQd3oyYTJmX3ZVNkFvV0pTTFJ4RjNGMVFjeUZsLWlZaHpHbUJxZlJFTkVmX3VtTU1CdmVDa0lOd1YtaWRqemRfQVI4QWdpLVQ0dkZ5eDNLeWRlZVc4RU8wM3JYYkxFd2ZzMWhScVgxVkNLa3U4MDBDR2VELUVyNGQ3ZEdJeENuLVlseElBUjF1eHlIai1OMTZ3NHUwa1hXNnF0N19n?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "الإمارات.. 72% من المشترين المحتملين للعقارات يخططون للتملك الشخصي - صحيفة الخليج",
+   "text": " الإمارات.. 72% من المشترين المحتملين للعقارات يخططون للتملك الشخصي &nbsp;&nbsp; صحيفة الخليج ",
+   "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxOSDJjUzV2X1BOZThqWlh0ZHYtcmJiTzAxYUsyVXZrMGU4LWhXaVZHbkdvWVQ3N0c0ajdiOVNjWTFxOUF3WVJvYm5Ga25NR3VRNTMzcEtkbWVKNnlIUHBxMHlGMXZ5M3VxdHhza1JEOGhRZEs1YXh3M3dQem9OZ2x4TzFOTEVkbDlvV29SdmFCT1o0Q2VZTnFSQld3NE1Jb0YwQTZHUy1JN0lXNjVSLTNYTlhFY182MjFXN21PYXRDSnZvUXUtXzFJckdLbGVZNjhPc2tsUDRERmQxbGw3NERmZG5oQUVSeHlEekh6Nk5hc3Vyc3JES19QRTZNekFkUDZMTjN0eG9IdHBsaUF2dDR6WGhKTDVfdG9CNTduakNqYnpuWGJteWZad0hPd3B6THotMWYyZkNjUUo5Q2trX3p4U1Fhd0llRUQzZ2pHbU9KeGtCZVdOajJCY0x0aXlPZGY3cU10eFY4YXBKMjV1YWMtRWtYZ09kNjJ5b2tRNmJMeGhLb2pWcXQwWElfdkdCaF9McVA2ZHV5NUhWZ2RCb2F4UkFLUm9xTU5UUzJaQUZ1bVJjc2pKZlhEcGctZWUwd0dXaXNneFNNUDRHWnRqeWVMZHVZSThCanRtcFlPanljdVpZX0NCUFpMYzJFMTFxMEFoQnY4ZnVMd194RGFremZmZ0JQd3oyYTJmX3ZVNkFvV0pTTFJ4RjNGMVFjeUZsLWlZaHpHbUJxZlJFTkVmX3VtTU1CdmVDa0lOd1YtaWRqemRfQVI4QWdpLVQ0dkZ5eDNLeWRlZVc4RU8wM3JYYkxFd2ZzMWhScVgxVkNLa3U4MDBDR2VELUVyNGQ3ZEdJeENuLVlseElBUjF1eHlIai1OMTZ3NHUwa1hXNnF0N19n?oc=5",
+   "date": "2026-11-24",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-16T08:38:17Z"
+  },
+  {
    "id": "rs:https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNlFoMzZjRW82djNwOWFfNnFGVHBGeFlTaGFTYlVHRFBNM05OUTFUeTN2ZFByU0NxaDZNbUdtQ251RVFBWFlORUFFQ3ROd1BOSHBVRFpmaUZXVWh6TlJ4dEJKd0k1RWZjVEhRRWJ3V3d4RUJ6QjBTUFl3eGFGbXQxV1U5SzNQZjZjYVhZa0dMdEtLRVloZXVZc0pvTFlWU0pETW9XdUh6UG5aaklIQkZNeFZUWFgyM01IMmhKVWdRR09iSnFPNDNLS2FxTmZObWMxQk1hOUVB0gHbAUFVX3lxTFBMLUFfZHR0ekFwbFgyRHkxWFJPVlJfWDgyam9RanBFQk9UYXhEeFRaUldHR2ZUb1dvbS1YMW1qZkZDM0ZoZFR4eWtLZmpUa05TOVMzUi1uVGVCWXNXN3c3LVFBVG1IanozRElROVhNa0pNdHZjR196ODVaMklUWHZuMko5X2tsWEQtZ0tmYTlvNXVLS3FHSGloX2NycXFMSWhUQjFDeDRYM2p4bHpIS3duUkRUa3JhX2RNaE9wRDZDaTZTWXhGUHUtT2VjWUpkTXlEZjVFMDVtRW1paw?oc=5",
    "platform": "RSS",
    "channel": "News",
@@ -3766,66 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-03T07:32:40Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMHZ0NFZVaTU0aVhpcGZ6Q0VMYjFrR1Z3c09yN0YzWWZKTmpmaHlhWFRack1xbzdsNFZPS3htc2xNQWtQQVJqN3FpLU9JeUdFLVdmeVVYdU8wVVAzb2Y4b2RabFluYmJDVE9RbWNGYXU5UlBRMHA4TlktT2hoblpaQXFGbzlPVFdpY2hHcVlxZVJsLUs4S3NSWGxrcjB3d2lPUGpLbXNFOUZEYzgyT21HSzRhY08wQ0hYWVg4VGRMaUFqcXY5LUZBV0tVQUFFSVJDQWFnS01yVjY?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property: Off-plan apartments now cheaper than ready homes as buyers find lower entry prices - Arabian Business",
-   "text": " Dubai property: Off-plan apartments now cheaper than ready homes as buyers find lower entry prices &nbsp;&nbsp; Arabian Business ",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMHZ0NFZVaTU0aVhpcGZ6Q0VMYjFrR1Z3c09yN0YzWWZKTmpmaHlhWFRack1xbzdsNFZPS3htc2xNQWtQQVJqN3FpLU9JeUdFLVdmeVVYdU8wVVAzb2Y4b2RabFluYmJDVE9RbWNGYXU5UlBRMHA4TlktT2hoblpaQXFGbzlPVFdpY2hHcVlxZVJsLUs4S3NSWGxrcjB3d2lPUGpLbXNFOUZEYzgyT21HSzRhY08wQ0hYWVg4VGRMaUFqcXY5LUZBV0tVQUFFSVJDQWFnS01yVjY?oc=5",
-   "date": "2026-11-17",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-17T20:59:24Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/real-estate-indicators/%d9%85%d9%88%d8%af%d9%8a%d8%b2-%d9%87%d8%a7%d9%85%d8%b4-%d8%b1%d8%a8%d8%ad-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«موديز»: هامش ربح شركات التطوير العقاري في الإمارات 47% مقابل 22% بأمريكا",
-   "text": "كشفت وكالة «موديز» للتصنيف الائتماني أن متوسط هامش الربح الإجمالي لشركات التطوير العقاري السكني في الإمارات بلغ 47% خلال عام&#8230;",
-   "url": "https://masdarak.com/real-estate-indicators/%d9%85%d9%88%d8%af%d9%8a%d8%b2-%d9%87%d8%a7%d9%85%d8%b4-%d8%b1%d8%a8%d8%ad-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1/",
-   "date": "2026-11-17",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-17T20:59:23Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d9%85%d9%90%d8%b1%d8%a7%d8%b3-%d8%aa%d8%b7%d8%b1%d8%ad-97-%d9%81%d9%8a%d9%84%d8%a7-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%81%d9%8a-%d9%86%d8%af-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7-%d8%ac/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«مِراس» تطرح 97 فيلا جديدة في «ند الشبا جاردنز» بدبي وتخطط لإنشاء مدرسة بالمشروع",
-   "text": "أعلنت شركة  مِراس ، التابعة لـ«دبي القابضة للعقارات»، إطلاق 97 فيلا جديدة تضم أربع وخمس غرف نوم في مشروع ند&#8230;",
-   "url": "https://masdarak.com/projects-updates/%d9%85%d9%90%d8%b1%d8%a7%d8%b3-%d8%aa%d8%b7%d8%b1%d8%ad-97-%d9%81%d9%8a%d9%84%d8%a7-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%81%d9%8a-%d9%86%d8%af-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7-%d8%ac/",
-   "date": "2026-11-17",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-17T20:59:23Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/real-estate-indicators/%d8%aa%d8%a3%d8%ac%d9%8a%d8%b1-%d8%b4%d9%82%d8%a9-%d9%81%d8%a7%d8%ae%d8%b1%d8%a9-%d9%81%d9%8a-%d9%85%d8%b1%d8%b3%d9%89-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8-%d8%a8%d8%af%d8%a8%d9%8a-%d9%85%d9%82%d8%a7/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "تأجير شقة فاخرة في \"مرسى العرب\" بدبي مقابل 1.23 مليون دولار سنوياً",
-   "text": "أعلنت شركة الاستشارات العقارية «نايت فرانك» Knight Frank إتمام صفقة تأجير شقة فاخرة تضم ثلاث غرف نوم في مرسى العرب&#8230;",
-   "url": "https://masdarak.com/real-estate-indicators/%d8%aa%d8%a3%d8%ac%d9%8a%d8%b1-%d8%b4%d9%82%d8%a9-%d9%81%d8%a7%d8%ae%d8%b1%d8%a9-%d9%81%d9%8a-%d9%85%d8%b1%d8%b3%d9%89-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8-%d8%a8%d8%af%d8%a8%d9%8a-%d9%85%d9%82%d8%a7/",
-   "date": "2026-11-17",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-17T20:59:23Z"
   }
  ]
 }
