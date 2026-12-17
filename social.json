@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-16T21:08:16Z",
- "newThisRun": 7,
- "sourcesOk": 7,
+ "generatedAt": "2026-12-17T05:59:03Z",
+ "newThisRun": 3,
+ "sourcesOk": 6,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 35,
@@ -28,16 +28,16 @@
    "error": null
   },
   {
-   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
-   "ok": true,
-   "items": 13,
-   "error": null
+   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "r/dubai",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/DubaiRealEstate",
@@ -49,34 +49,79 @@
    "source": "r/UAE",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 5,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 31,
+   "items": 30,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 21,
+   "items": 15,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiggFBVV95cUxNaXFTeGo4VzF3cUh2bzJuTmdKSVR5MzlBa1FNQVI4TmJkLW42RXNLQlAtNkdHMUdTUHBkMVBBanBkdkpSUHJpMVNrQXhkTGdSN21IeE44Q2RtUzBRbVBacEtwSzNEcFlXT0F2MzVxeUQ1R3RvMnpSTjVJVE1PSkNKUG1B?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai’s Property Tokens Put Liquidity to the Test - Hubbis",
+   "text": " Dubai’s Property Tokens Put Liquidity to the Test &nbsp;&nbsp; Hubbis ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaXFTeGo4VzF3cUh2bzJuTmdKSVR5MzlBa1FNQVI4TmJkLW42RXNLQlAtNkdHMUdTUHBkMVBBanBkdkpSUHJpMVNrQXhkTGdSN21IeE44Q2RtUzBRbVBacEtwSzNEcFlXT0F2MzVxeUQ1R3RvMnpSTjVJVE1PSkNKUG1B?oc=5",
+   "date": "2026-12-17",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-17T05:59:03Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMigAJBVV95cUxOUzZpblpKeEZ2VGVhNGQ0U0hUSzZjSTlDNTVzaUI4ZWJHa3hVZ2JPTUZCSzhrV1IwdmNocEs1WEpCT0JtUjlYMnpNT1VCWGhYOGZEbVJEaklUU0ZfcXh4dHlwck1XLVBJQ3gxS1NVbEszZlRnYjJqY1I2MEpCWm1rMk9NWjRoejZBZTB4Q2hsN1d2NS1XMkdaZHdvbUNXNy1zdEVBR2xnMVhHYkZWSzZTS2x4TTNkOTZrY01hVGxQYTVSTXlOVkx2Z0xEbWEzQjNDVzRYaWtSTC1pUDFiYVZOT3VVbjlueXR0dUhFN1IyRGVyZnpNUUJXNF9WODRIMXhy?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "دبي تتصدر قائمة أسرع 10 أسواق عقارية نمواً في العالم - صحيفة مال",
+   "text": " دبي تتصدر قائمة أسرع 10 أسواق عقارية نمواً في العالم &nbsp;&nbsp; صحيفة مال ",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUzZpblpKeEZ2VGVhNGQ0U0hUSzZjSTlDNTVzaUI4ZWJHa3hVZ2JPTUZCSzhrV1IwdmNocEs1WEpCT0JtUjlYMnpNT1VCWGhYOGZEbVJEaklUU0ZfcXh4dHlwck1XLVBJQ3gxS1NVbEszZlRnYjJqY1I2MEpCWm1rMk9NWjRoejZBZTB4Q2hsN1d2NS1XMkdaZHdvbUNXNy1zdEVBR2xnMVhHYkZWSzZTS2x4TTNkOTZrY01hVGxQYTVSTXlOVkx2Z0xEbWEzQjNDVzRYaWtSTC1pUDFiYVZOT3VVbjlueXR0dUhFN1IyRGVyZnpNUUJXNF9WODRIMXhy?oc=5",
+   "date": "2026-12-17",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-17T05:59:03Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcC14LWdpWHY1U3FlWjJKcnFXUEJSQzhoazNESjdRd2tORGdKTnRZczV4NFB0SkJqbzlDeElkUUJnMW1sbF9vNWlvZmlzMGpFa2hZZ0t1Mnh1U21YdG5mUlFXankxZllwbDhGNzVDM2NzQlEzWExSaExBczE2MHlsUDEtbThLVm02Z1pNejN5YklkcnNna25aYTVWUUZzZ0dPenBxNGN3SnhpMGRfVmVucnNJMHBxbVo0LXNMeHRVTzFybG1KQ3ZJdg?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 - Thailand Business News",
+   "text": " Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 &nbsp;&nbsp; Thailand Business News ",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcC14LWdpWHY1U3FlWjJKcnFXUEJSQzhoazNESjdRd2tORGdKTnRZczV4NFB0SkJqbzlDeElkUUJnMW1sbF9vNWlvZmlzMGpFa2hZZ0t1Mnh1U21YdG5mUlFXankxZllwbDhGNzVDM2NzQlEzWExSaExBczE2MHlsUDEtbThLVm02Z1pNejN5YklkcnNna25aYTVWUUZzZ0dPenBxNGN3SnhpMGRfVmVucnNJMHBxbVo0LXNMeHRVTzFybG1KQ3ZJdg?oc=5",
+   "date": "2026-12-16",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-17T05:59:03Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkJjcmtESXNCSTZZLUhWT0VtckNtek9VbDBGbkhTa3JBT1hmNU1qR0xlcURpeUtfUlNUSzdnZjIyb2RDNkhDRFM4RnlRUDRpODFpaDBrb05oNE5GTXdaTFFxN3dBS19qZjlZbGR2NS0wSi1Ra3I1VnlHNWpxNlg4NnZtczFCVkZqbXAxVnhNbUhYcEtfZmZYZ29QQW1ZOThxWXd6ZE1jVk9zRzc2a2E3UXZncmI4eWc?oc=5",
    "platform": "RSS",
@@ -3776,51 +3821,6 @@
    "title": "مجموعة الحبتور تعيّن «إف إيه إم العقارية» لتأجير شقق في برج الحبتور بدبي",
    "text": "أعلنت مجموعة الحبتور تعيين شركة إف إيه إم العقارية fäm Properties وكيلاً حصرياً لتأجير مجموعة مختارة من الوحدات السكنية المملوكة&#8230;",
    "url": "https://masdarak.com/business-news/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d8%a8%d8%aa%d9%88%d8%b1-%d8%aa%d8%b9%d9%8a%d9%91%d9%86-%d8%a5%d9%81-%d8%a5%d9%8a%d9%87-%d8%a5%d9%85-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1/",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-18T20:37:02Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d8%aa%d8%a7%d9%88%d9%86-%d8%a5%d9%83%d8%b3-%d8%aa%d9%86%d8%ac%d8%b2-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-11-%d9%87%d9%8a%d9%84%d8%b2-%d8%a8%d8%a7%d8%b1%d9%83-%d9%81%d9%8a-%d9%85%d8%ac/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«تاون إكس» تنجز مشروع «11 هيلز بارك» في «مجمع دبي للعلوم» قبل موعده بـ4 أشهر",
-   "text": "أعلنت شركة التطوير العقاري «تاون إكس» TownX Real Estate Development إنجاز مشروع «11 هيلز بارك» 11 Hills Park في مجمع&#8230;",
-   "url": "https://masdarak.com/projects-updates/%d8%aa%d8%a7%d9%88%d9%86-%d8%a5%d9%83%d8%b3-%d8%aa%d9%86%d8%ac%d8%b2-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-11-%d9%87%d9%8a%d9%84%d8%b2-%d8%a8%d8%a7%d8%b1%d9%83-%d9%81%d9%8a-%d9%85%d8%ac/",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-18T20:37:02Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/real-estate-indicators/%d8%a7%d8%b3%d8%aa%d8%b7%d9%84%d8%a7%d8%b9-69-%d9%85%d9%86-%d8%a7%d9%84%d8%a8%d8%a7%d8%ad%d8%ab%d9%8a%d9%86-%d8%b9%d9%86-%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d9%8a/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "استطلاع: 69% من الباحثين عن عقارات في دبي يخططون للشراء خلال 6 أشهر",
-   "text": "كشف استطلاع أجرته منصة «بروبرتي فايندر» Property Finder أن 69% من الباحثين عن عقارات في دبي يخططون للشراء خلال الأشهر&#8230;",
-   "url": "https://masdarak.com/real-estate-indicators/%d8%a7%d8%b3%d8%aa%d8%b7%d9%84%d8%a7%d8%b9-69-%d9%85%d9%86-%d8%a7%d9%84%d8%a8%d8%a7%d8%ad%d8%ab%d9%8a%d9%86-%d8%b9%d9%86-%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d9%8a/",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-18T20:37:02Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/home-finance/%d8%a5%d8%b9%d9%85%d8%a7%d8%b1-%d8%aa%d8%aa%d9%8a%d8%ad-%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a6%d9%87%d8%a7-%d9%85%d9%82%d8%a7%d8%b1%d9%86%d8%a9-%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d8%aa/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«إعمار» تتيح لعملائها مقارنة عروض التمويل العقاري من أكثر من 20 بنكاً عبر «هسبي»",
-   "text": "أعلنت شركة إعمار العقارية عن شراكة مع هسبي Huspy، الشركة المتخصصة في التكنولوجيا العقارية والتمويل العقاري، التي تأسست في دبي&#8230;",
-   "url": "https://masdarak.com/home-finance/%d8%a5%d8%b9%d9%85%d8%a7%d8%b1-%d8%aa%d8%aa%d9%8a%d8%ad-%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%a6%d9%87%d8%a7-%d9%85%d9%82%d8%a7%d8%b1%d9%86%d8%a9-%d8%b9%d8%b1%d9%88%d8%b6-%d8%a7%d9%84%d8%aa/",
    "date": "2026-11-18",
    "dateApprox": false,
    "language": "ar",
