@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-17T05:59:03Z",
- "newThisRun": 3,
- "sourcesOk": 6,
+ "generatedAt": "2026-12-17T13:14:16Z",
+ "newThisRun": 7,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 35,
+  "youtube": 36,
   "reddit": 0,
-  "rss": 215
+  "rss": 214
  },
  "sources": [
   {
@@ -28,16 +28,16 @@
    "error": null
   },
   {
-   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
+   "ok": true,
+   "items": 13,
+   "error": null
   },
   {
    "source": "r/dubai",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "r/DubaiRealEstate",
@@ -49,19 +49,19 @@
    "source": "r/UAE",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 4,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
@@ -72,11 +72,86 @@
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 15,
+   "items": 16,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjFHUXZRa0RWcVBWSGk4dkxuNkY3cC0yX1NVVm41dkhVSkl1UjhOUkF3eVl2MHYxaGROUS1kVXZyVTh0QnlhTVhXdHhYeGg1S2FsdGhxcWRiR2tYSUQzc0Flc0Fhbm9iYm52VXBOOUo2c1BNWU4wcVpOZDRGLTNDQy1LQUtNME1hYklITmVMUU1CM0J1VTFLcWtOcw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai Property Discounts Settle At 4.5-9 Per Cent As Buyers Return - Mena FN",
+   "text": " Dubai Property Discounts Settle At 4.5-9 Per Cent As Buyers Return &nbsp;&nbsp; Mena FN ",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjFHUXZRa0RWcVBWSGk4dkxuNkY3cC0yX1NVVm41dkhVSkl1UjhOUkF3eVl2MHYxaGROUS1kVXZyVTh0QnlhTVhXdHhYeGg1S2FsdGhxcWRiR2tYSUQzc0Flc0Fhbm9iYm52VXBOOUo2c1BNWU4wcVpOZDRGLTNDQy1LQUtNME1hYklITmVMUU1CM0J1VTFLcWtOcw?oc=5",
+   "date": "2026-12-17",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-17T13:14:16Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMie0FVX3lxTE9aaUwyS0E5dFVXUTFsUWxwVjRvTzl5dElPRS1tVGttc1l4RXJBalBwTmdsT2M2UzBCZXN0R041dkE1em94dHp3dE4zMm9DLU85bk5zUnhWMTl3aG5iVTlSNWMzbkd0R2F3Y3FYREtweDNnalRLUUlnOXQ3dw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "دبي تتصدر سوق العقارات السكنية ذات العلامات التجارية خلال 2026 - الإمارات اليوم",
+   "text": " دبي تتصدر سوق العقارات السكنية ذات العلامات التجارية خلال 2026 &nbsp;&nbsp; الإمارات اليوم ",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aaUwyS0E5dFVXUTFsUWxwVjRvTzl5dElPRS1tVGttc1l4RXJBalBwTmdsT2M2UzBCZXN0R041dkE1em94dHp3dE4zMm9DLU85bk5zUnhWMTl3aG5iVTlSNWMzbkd0R2F3Y3FYREtweDNnalRLUUlnOXQ3dw?oc=5",
+   "date": "2026-12-17",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-17T13:14:16Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/projects-updates/%d8%a3%d9%88%d9%87%d8%a7%d9%86%d8%a7-%d8%aa%d8%b3%d8%aa%d9%83%d9%85%d9%84-%d9%87%d9%8a%d9%83%d9%84-%d8%a8%d8%b1%d8%ac-%d8%a5%d9%8a%d9%84%d9%8a-%d8%b5%d8%b9%d8%a8-%d9%88%d9%88%d8%aa/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«أوهانا» تستكمل هيكل برج «إيلي صعب ووترفرونت» في جزيرة الريم والإنجاز يتجاوز 61%",
+   "text": "أعلنت شركة أوهانا للتطوير العقاري Ohana Development اكتمال الهيكل الخرساني لمشروع «إيلي صعب ووترفرونت من أوهانا» ELIE SAAB Waterfront by&#8230;",
+   "url": "https://masdarak.com/projects-updates/%d8%a3%d9%88%d9%87%d8%a7%d9%86%d8%a7-%d8%aa%d8%b3%d8%aa%d9%83%d9%85%d9%84-%d9%87%d9%8a%d9%83%d9%84-%d8%a8%d8%b1%d8%ac-%d8%a5%d9%8a%d9%84%d9%8a-%d8%b5%d8%b9%d8%a8-%d9%88%d9%88%d8%aa/",
+   "date": "2026-12-17",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-17T13:14:15Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%aa%d8%ae%d8%b5%d9%8a%d8%b5-16-%d9%83%d8%b4%d9%83%d8%a7%d9%8b-%d9%84%d8%b1%d9%88%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa%d9%8a%d9%8a/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "تخصيص 16 كشكاً لرواد الأعمال الإماراتيين في الخليج التجاري ونخلة جميرا دون إيجار لعامين",
+   "text": "تعتزم دبي القابضة لإدارة المجمّعات تخصيص 16 كشكاً لروّاد الأعمال الإماراتيين من أعضاء مؤسسة محمد بن راشد لتنمية المشاريع الصغيرة&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%aa%d8%ae%d8%b5%d9%8a%d8%b5-16-%d9%83%d8%b4%d9%83%d8%a7%d9%8b-%d9%84%d8%b1%d9%88%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa%d9%8a%d9%8a/",
+   "date": "2026-12-17",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-17T13:14:15Z"
+  },
+  {
+   "id": "yt:32umzl2mt6I",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "Allsopp & Allsopp",
+   "title": "Moving from the UK to Dubai Real Estate: Career Webinar for UK Agents | Allsopp & Allsopp",
+   "text": "Thinking about moving from the UK to a career in Dubai real estate? This is the full recording of our free live webinar for UK estate agents, held on Wednesday 9 December 2026 at 12:30pm UK time.\n\nHosted by Allsopp & Allsopp, the session brings together four of the team: Marc Walters (Managing Director), Naomi Slakmon (Head of Talent Acquisition), Laura Davies (Head of Training) and Ben Streeton (Senior Sales Consultant).\n\nThey cover the story of Allsopp & Allsopp, life and culture in the business, relocation and visa support, how training works from week one, and what the first months look li",
+   "url": "https://www.youtube.com/watch?v=32umzl2mt6I",
+   "date": "2026-12-17",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "43 views",
+   "firstSeenAt": "2026-12-17T13:13:41Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiggFBVV95cUxNaXFTeGo4VzF3cUh2bzJuTmdKSVR5MzlBa1FNQVI4TmJkLW42RXNLQlAtNkdHMUdTUHBkMVBBanBkdkpSUHJpMVNrQXhkTGdSN21IeE44Q2RtUzBRbVBacEtwSzNEcFlXT0F2MzVxeUQ1R3RvMnpSTjVJVE1PSkNKUG1B?oc=5",
    "platform": "RSS",
@@ -106,6 +181,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-17T05:59:03Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLS1POXhpdzdiQWczYWhIT2ZnSzNabGVrRUpib3ZOX1BBS3lXeXp0VzB2TmFaVDZiMG45dTRsX0l4N2NSVndKeXFuSkxmRzBIN1lTbmtjZHMzVHJSZkRKbmVBOFluOFlRd3huc0FMVE5SenRmQXk4cHNVY1Zya0ZQWVV6YjdQNFhacXdGWUdOeGs3QlhBMmwzYlotZURKQWxOaUN4X01aQlpUekdZcmZrNlV1OGl4Mm5wMnhkNXkyeGVWRFlOMDBIbl9xVUtMcFM5aU5CTnVmaWdaWUxzdVU4N2VXM2VvV3V1STVvMzZHTmZLdw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 - FinancialContent",
+   "text": " Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 &nbsp;&nbsp; FinancialContent ",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLS1POXhpdzdiQWczYWhIT2ZnSzNabGVrRUpib3ZOX1BBS3lXeXp0VzB2TmFaVDZiMG45dTRsX0l4N2NSVndKeXFuSkxmRzBIN1lTbmtjZHMzVHJSZkRKbmVBOFluOFlRd3huc0FMVE5SenRmQXk4cHNVY1Zya0ZQWVV6YjdQNFhacXdGWUdOeGs3QlhBMmwzYlotZURKQWxOaUN4X01aQlpUekdZcmZrNlV1OGl4Mm5wMnhkNXkyeGVWRFlOMDBIbl9xVUtMcFM5aU5CTnVmaWdaWUxzdVU4N2VXM2VvV3V1STVvMzZHTmZLdw?oc=5",
+   "date": "2026-12-16",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-17T13:14:16Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcC14LWdpWHY1U3FlWjJKcnFXUEJSQzhoazNESjdRd2tORGdKTnRZczV4NFB0SkJqbzlDeElkUUJnMW1sbF9vNWlvZmlzMGpFa2hZZ0t1Mnh1U21YdG5mUlFXankxZllwbDhGNzVDM2NzQlEzWExSaExBczE2MHlsUDEtbThLVm02Z1pNejN5YklkcnNna25aYTVWUUZzZ0dPenBxNGN3SnhpMGRfVmVucnNJMHBxbVo0LXNMeHRVTzFybG1KQ3ZJdg?oc=5",
@@ -1156,6 +1246,21 @@
    "language": "en",
    "engagement": "8 views",
    "firstSeenAt": "2026-12-10T22:53:35Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMickFVX3lxTE1BbEpNUFlvSHg0OXVUVmFYcVRBUU9YNWxpUV81aTBoUkZXQ0YzX2V4UEVPV01LUnRkX1FDRnVCUUdlX0twNGRVNzhwTDNxbnNCU3dkdWl5WGkxQllYdU4xdy0tOHlZajZ1VEVfOS1kNDFhZw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "عقارات دبي واستقطاب العقول - الإمارات اليوم",
+   "text": " عقارات دبي واستقطاب العقول &nbsp;&nbsp; الإمارات اليوم ",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BbEpNUFlvSHg0OXVUVmFYcVRBUU9YNWxpUV81aTBoUkZXQ0YzX2V4UEVPV01LUnRkX1FDRnVCUUdlX0twNGRVNzhwTDNxbnNCU3dkdWl5WGkxQllYdU4xdy0tOHlZajZ1VEVfOS1kNDFhZw?oc=5",
+   "date": "2026-12-09",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-17T13:14:16Z"
   },
   {
    "id": "rs:https://masdarak.com/home-finance/%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a-%d9%8a%d9%82%d8%af%d9%85-%d8%aa%d9%85%d9%88%d9%8a%d9%84%d8%a7%d9%8b-%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a7/",
@@ -3721,111 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-04T20:54:55Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTVFOaS1VczU4QU9QN1hiQlhtN2FhRkpqVkZDVGUwSDJKT3gtaUtkVjhJWFNGVnZnZVN4czVzVFpEQ0Z5Mlo2RG8xMHhDMHl2eDN4cFZYS182eVNfeHkwcWgtNWZrdFB3XzI3S2diOXRQOWRCZHJjcXd6V29aXzBvYkFHYmpiT1RUQ0c2SWZpUWxpWkVPYU5DY096OXlWeS01RndnM3RGZnFVWjhranl0TzRMR2hIZC1wQkEzMkJWOTVmQzJpdGdxTHlwbEk1TjdfTHN0VWRjQWpZLW9HWE5RajVSSG5jN2tDVVJwcUpGZzdqMjRMcDZLc0dSWjJNcS1nUGNaSS00VHBJRENSbllkeG9BRUZlRnpsaGREV05NSXJDM3hWb0pzUjcxbHJKOU9pYU1xbnlsWDd4VXZ6Nnl0R1V3OXN3UDF5X3Z5YkxnaHhIQXBPTFdvRTVyQWJaVlA1b2NkYWFMdi1XQkR3TkkxTTNuX0p0MFUwa3R3d3VzSVVlRDdxbzIwOFNZSQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "مباشر | متوسط أسعار العقارات في دبي يرتفع خلال أكتوبر - Mubasher",
-   "text": " مباشر | متوسط أسعار العقارات في دبي يرتفع خلال أكتوبر &nbsp;&nbsp; Mubasher ",
-   "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTVFOaS1VczU4QU9QN1hiQlhtN2FhRkpqVkZDVGUwSDJKT3gtaUtkVjhJWFNGVnZnZVN4czVzVFpEQ0Z5Mlo2RG8xMHhDMHl2eDN4cFZYS182eVNfeHkwcWgtNWZrdFB3XzI3S2diOXRQOWRCZHJjcXd6V29aXzBvYkFHYmpiT1RUQ0c2SWZpUWxpWkVPYU5DY096OXlWeS01RndnM3RGZnFVWjhranl0TzRMR2hIZC1wQkEzMkJWOTVmQzJpdGdxTHlwbEk1TjdfTHN0VWRjQWpZLW9HWE5RajVSSG5jN2tDVVJwcUpGZzdqMjRMcDZLc0dSWjJNcS1nUGNaSS00VHBJRENSbllkeG9BRUZlRnpsaGREV05NSXJDM3hWb0pzUjcxbHJKOU9pYU1xbnlsWDd4VXZ6Nnl0R1V3OXN3UDF5X3Z5YkxnaHhIQXBPTFdvRTVyQWJaVlA1b2NkYWFMdi1XQkR3TkkxTTNuX0p0MFUwa3R3d3VzSVVlRDdxbzIwOFNZSQ?oc=5",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-03T07:32:40Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2tlUklsOWRaU0Q5N01KMzVNdHFGRzYyNkxkMGhlbjlWTVQyMzUzY3hWQ3VvbXNkX09tNlRYVHZWNklqaU5aX09MRHZta2JINmpCeTFidGI4OGZ0SjgtV1owd2lyRGdRUmxjUlFNb0NTWVVvMVJFR1RINUJoeGVweHJtdVZhZW45TjAxb2s2RUt2YXh4TEdBck5RSzcxcnVHWEs3YVZNU1BzOUh1Z2dhaER2cVFLZVNkQ2RqcjFjYw?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai Property Market Enters New Phase of Maturity in 2026 - Zawya",
-   "text": " Dubai Property Market Enters New Phase of Maturity in 2026 &nbsp;&nbsp; Zawya ",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2tlUklsOWRaU0Q5N01KMzVNdHFGRzYyNkxkMGhlbjlWTVQyMzUzY3hWQ3VvbXNkX09tNlRYVHZWNklqaU5aX09MRHZta2JINmpCeTFidGI4OGZ0SjgtV1owd2lyRGdRUmxjUlFNb0NTWVVvMVJFR1RINUJoeGVweHJtdVZhZW45TjAxb2s2RUt2YXh4TEdBck5RSzcxcnVHWEs3YVZNU1BzOUh1Z2dhaER2cVFLZVNkQ2RqcjFjYw?oc=5",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-19T07:31:02Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMilARBVV95cUxPTnNVeVNKU0ctOGVhUEJRc29ZSS1rY1NvSGJDQ1BwR0ZESFQ0MFBsMldBVVB3NDBfTG5mNGc4Tk02cmN1MnBWSUNDYXN0Q3d3bGNNZ0NaNjBCSFdXUTM5RTJJb3pEUXBrYnBRVkRkc1ZrQ0xMVG5YWGNGQUJORzdkOWpZQTNLelNPb1puZzNzTU0zSG9odk01VTR4UndqekJTX3ROOTBFQXNQVDVDd2gxWGRQeGdOVHhEVnBmZ0o0OE5nNV9EUVlGYVpOYmlXejB1MFMteFpreHYyelNxMkx3YmdQZk5vcnlFSm9tRUoxY2x3T0t4QURpNmVtSHRlTUJySEtEZGdnNEk0N09SeDRFQThNb2ZYVWxZVG5TaTczcjduckdRT3Q0WFNDSkVjOXhrN2c3N0hDREk1UlFSSE1fYXVLY1h4M0ZMbzFUaGw2MVNjSnRWbmVJZm91S3FFUGlZVGd3cTN3Q0VrOEZFTUhaZkdZbWdqYmJsUGRnM3hKLUxvYU5qX1pweFlPQnNHdmtpMTYzMkkydkY1dDNwLVhrSll0OHY5a2FRckpDN3lFOUVxNEtWa2VVZGxVNVVLTmwtUnZ1Z2NjbDg1UkpweUJ5REc2RElrUENwQlRPRGo1cl82XzRIa1Bscm44ZDFJN0RocXlEUFhnTHRuSDJ2cXhTbkRsN3Z3WWxOQTJFY0twck0teHhu?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "76 مليار درهم مبيعات عقارات دبي بالربع الثالث - صحيفة الخليج",
-   "text": " 76 مليار درهم مبيعات عقارات دبي بالربع الثالث &nbsp;&nbsp; صحيفة الخليج ",
-   "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxPTnNVeVNKU0ctOGVhUEJRc29ZSS1rY1NvSGJDQ1BwR0ZESFQ0MFBsMldBVVB3NDBfTG5mNGc4Tk02cmN1MnBWSUNDYXN0Q3d3bGNNZ0NaNjBCSFdXUTM5RTJJb3pEUXBrYnBRVkRkc1ZrQ0xMVG5YWGNGQUJORzdkOWpZQTNLelNPb1puZzNzTU0zSG9odk01VTR4UndqekJTX3ROOTBFQXNQVDVDd2gxWGRQeGdOVHhEVnBmZ0o0OE5nNV9EUVlGYVpOYmlXejB1MFMteFpreHYyelNxMkx3YmdQZk5vcnlFSm9tRUoxY2x3T0t4QURpNmVtSHRlTUJySEtEZGdnNEk0N09SeDRFQThNb2ZYVWxZVG5TaTczcjduckdRT3Q0WFNDSkVjOXhrN2c3N0hDREk1UlFSSE1fYXVLY1h4M0ZMbzFUaGw2MVNjSnRWbmVJZm91S3FFUGlZVGd3cTN3Q0VrOEZFTUhaZkdZbWdqYmJsUGRnM3hKLUxvYU5qX1pweFlPQnNHdmtpMTYzMkkydkY1dDNwLVhrSll0OHY5a2FRckpDN3lFOUVxNEtWa2VVZGxVNVVLTmwtUnZ1Z2NjbDg1UkpweUJ5REc2RElrUENwQlRPRGo1cl82XzRIa1Bscm44ZDFJN0RocXlEUFhnTHRuSDJ2cXhTbkRsN3Z3WWxOQTJFY0twck0teHhu?oc=5",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-18T20:37:03Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMipAVBVV95cUxQd3RlMWVOd185NUpUZXYyRHhUaUI2cXlablpEMHhUblpOU0daT0tQejNnWkQ5NGxacXJVTGtJV1dXem50ZUpkNmltbGRabFVJLU5lR2VZTGpWY28wVDNBOTRYNVYyWi1PUUVLRUhWajUxay1MbjBZVk9VcTNCQVdLOG1YVUVPUnppUzRIN0UzZzBJbzZwQm51Q2dUaDFScm55d2UwTGJpeDBlS1ZDd1Jjek5CdTBqYU9VdUVVbWJHSkM1YkdLQ0x0VEhZeG5sbl9KcHI2NDVNNWJMYUxyWWJ1MGlWLXIzQjRKVVllaHdfbks5eXcwbnJUckdzeWZfS1NfSkROaEo5UWF4c3BUTVlSLTBGWVNpRXdBcDRnQmdqVmJuVEs5NThPQ1lNTFBSNS1NcGhreHcwQ3dmLXhlRC1EZ2NWcngzVVlOaUpESUpiaUtwMmg2TmdKUVBqOXJMRGJQTk0xWkl3RlRZMG8xSmFtNk5QTllwY21JNDJzTmNnbWxaOUlSdl9OREIwZG1JN1lETkVwOVB0YUt0bzRPLWJNdHN4RDlUTXI0VVU1ZWJIcERIOW9RdUMycWctTFhCc0dPWXA5WDN0UGwwclVEdnoxV2hreXNvWkZ0cmVuYlMyeUllelRNdER4cERpWVFONXdoMlU1d0o5cTBlZ2J2NmVTVlJzYXA0SjhSdzVNVG5Edkx5QnRia2lHV2xkaFJBMzI2eXFTejlVRV9SNDB1QkozMGwtOG01ekNOdzNzY3VCTkU4alhweTY1V1JBV0M5MmN0ajc3blBRSVg4bXdhVEhBR2pWSVZkZWY5eEZwcDVKdUl5YkFRNkhVSk05blJXaFd5MVBiR1dKeU1FTEQxQ1ljaWRIX3YtNXhfQUVBNkI5Vm0xY1ds?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "خبراء: سوق دبي العقاري يعيد التوازن.. والمشتري ينال «أفضلية» التفاوض - صحيفة الخليج",
-   "text": " خبراء: سوق دبي العقاري يعيد التوازن.. والمشتري ينال «أفضلية» التفاوض &nbsp;&nbsp; صحيفة الخليج ",
-   "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxQd3RlMWVOd185NUpUZXYyRHhUaUI2cXlablpEMHhUblpOU0daT0tQejNnWkQ5NGxacXJVTGtJV1dXem50ZUpkNmltbGRabFVJLU5lR2VZTGpWY28wVDNBOTRYNVYyWi1PUUVLRUhWajUxay1MbjBZVk9VcTNCQVdLOG1YVUVPUnppUzRIN0UzZzBJbzZwQm51Q2dUaDFScm55d2UwTGJpeDBlS1ZDd1Jjek5CdTBqYU9VdUVVbWJHSkM1YkdLQ0x0VEhZeG5sbl9KcHI2NDVNNWJMYUxyWWJ1MGlWLXIzQjRKVVllaHdfbks5eXcwbnJUckdzeWZfS1NfSkROaEo5UWF4c3BUTVlSLTBGWVNpRXdBcDRnQmdqVmJuVEs5NThPQ1lNTFBSNS1NcGhreHcwQ3dmLXhlRC1EZ2NWcngzVVlOaUpESUpiaUtwMmg2TmdKUVBqOXJMRGJQTk0xWkl3RlRZMG8xSmFtNk5QTllwY21JNDJzTmNnbWxaOUlSdl9OREIwZG1JN1lETkVwOVB0YUt0bzRPLWJNdHN4RDlUTXI0VVU1ZWJIcERIOW9RdUMycWctTFhCc0dPWXA5WDN0UGwwclVEdnoxV2hreXNvWkZ0cmVuYlMyeUllelRNdER4cERpWVFONXdoMlU1d0o5cTBlZ2J2NmVTVlJzYXA0SjhSdzVNVG5Edkx5QnRia2lHV2xkaFJBMzI2eXFTejlVRV9SNDB1QkozMGwtOG01ekNOdzNzY3VCTkU4alhweTY1V1JBV0M5MmN0ajc3blBRSVg4bXdhVEhBR2pWSVZkZWY5eEZwcDVKdUl5YkFRNkhVSk05blJXaFd5MVBiR1dKeU1FTEQxQ1ljaWRIX3YtNXhfQUVBNkI5Vm0xY1ds?oc=5",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-18T20:37:03Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/real-estate-indicators/%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d9%82%d9%8a%d9%8a%d9%85-%d8%b9%d9%82%d8%a7%d8%b1%d9%8a-%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%b4%d9%82%d9%82-%d9%88/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "شركة تقييم عقاري: استقرار أسعار الشقق والفلل في دبي خلال الربع الثالث 2026",
-   "text": "حافظت أسعار العقارات السكنية في دبي على استقرارها النسبي خلال الربع الثالث من عام 2026، رغم انخفاض متوسط قيمة العقار&#8230;",
-   "url": "https://masdarak.com/real-estate-indicators/%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d9%82%d9%8a%d9%8a%d9%85-%d8%b9%d9%82%d8%a7%d8%b1%d9%8a-%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%b4%d9%82%d9%82-%d9%88/",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-18T20:37:02Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d9%86%d8%ae%d9%8a%d9%84-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%b5%d8%a7%d9%85%d9%8a%d9%85-%d8%a3%d9%88%d9%84%d9%89-%d9%81%d9%84%d9%84-%d9%88%d8%aa%d8%a7%d9%88%d9%86-%d9%87%d8%a7%d9%88%d8%b3/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«نخيل» تكشف تصاميم أولى فلل وتاون هاوس مشروع «بالم سبرينغز» في دبي",
-   "text": "كشفت شركة نخيل، التابعة لدبي القابضة للعقارات، عن تصاميم أول مجموعتين سكنيتين ضمن مشروع بالم سبرينغز Palm Springs بجوار نخلة&#8230;",
-   "url": "https://masdarak.com/projects-updates/%d9%86%d8%ae%d9%8a%d9%84-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%b5%d8%a7%d9%85%d9%8a%d9%85-%d8%a3%d9%88%d9%84%d9%89-%d9%81%d9%84%d9%84-%d9%88%d8%aa%d8%a7%d9%88%d9%86-%d9%87%d8%a7%d9%88%d8%b3/",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-18T20:37:02Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d8%a8%d8%aa%d9%88%d8%b1-%d8%aa%d8%b9%d9%8a%d9%91%d9%86-%d8%a5%d9%81-%d8%a5%d9%8a%d9%87-%d8%a5%d9%85-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "مجموعة الحبتور تعيّن «إف إيه إم العقارية» لتأجير شقق في برج الحبتور بدبي",
-   "text": "أعلنت مجموعة الحبتور تعيين شركة إف إيه إم العقارية fäm Properties وكيلاً حصرياً لتأجير مجموعة مختارة من الوحدات السكنية المملوكة&#8230;",
-   "url": "https://masdarak.com/business-news/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d8%a8%d8%aa%d9%88%d8%b1-%d8%aa%d8%b9%d9%8a%d9%91%d9%86-%d8%a5%d9%81-%d8%a5%d9%8a%d9%87-%d8%a5%d9%85-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1/",
-   "date": "2026-11-18",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-18T20:37:02Z"
   }
  ]
 }
