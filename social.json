@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-18T12:55:08Z",
- "newThisRun": 6,
- "sourcesOk": 6,
+ "generatedAt": "2026-12-18T22:03:37Z",
+ "newThisRun": 7,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 37,
+  "youtube": 35,
   "reddit": 0,
-  "rss": 213
+  "rss": 215
  },
  "sources": [
   {
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/UAE",
@@ -58,25 +58,130 @@
    "error": "HTTP 429"
   },
   {
-   "source": "https://masdarak.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "URLError"
+   "source": "المصدر العقاري",
+   "ok": true,
+   "items": 8,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 31,
+   "items": 33,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 24,
+   "items": 19,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiswNBVV95cUxQOTFFSUZfYUk3MUtnLW92UnktU0llNFU1d2s5LUhaUkJXcktKdDJDaFpOY3M3NExLQXpCT3NvRXVWMnZWeVVVUkxHbW5yY3ZCdFZSYUxYaHNnaVVUd0hudDd3SVMxc3Rsa0tva3c5SmJuM3JvaENISFBHekdkcUZyUDRvY1doTnB1MHhub1A5bWxSUkRLbUVzc2pURkFJN01CNkNyeWtWalBfQWxxSWpyTWl3NU40b1lUczVRZ01PWVE1ZmVocXRvbjRUT2R3ZzRmd2RIV2ZrUnk3eGdNSEZmOXJvNV83YlI2ZXhDS2p0RVpYMDlnWmtVd0pBcXp0WWw4Z19RdjNYMWdPTVpHYUhSVUphMjV4dWhwUjhLS0x6Tm5mcUNNNVhhVU1rZTJoYjA4VG9ZbHFpSElKMExyQ1ZDbjZRT2JBRE91TTlwTHZta1hkNjBqRjN1VGl2bVY4NEpCZktzd05XNnVJYjV0bEpHd0FUN2I4Q0NoVUp0RXJWZ0VkTk9Kb25PMko2N2dUek0zekl6ZTRFMG1YMlA3REZzaG1neldsbVZtLWN2bFhvc0RRbTQ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "خلال أسبوع.. التصرفات العقارية في دبي تتخطى 16.6 مليار درهم - موقع 24",
+   "text": " خلال أسبوع.. التصرفات العقارية في دبي تتخطى 16.6 مليار درهم &nbsp;&nbsp; موقع 24 ",
+   "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQOTFFSUZfYUk3MUtnLW92UnktU0llNFU1d2s5LUhaUkJXcktKdDJDaFpOY3M3NExLQXpCT3NvRXVWMnZWeVVVUkxHbW5yY3ZCdFZSYUxYaHNnaVVUd0hudDd3SVMxc3Rsa0tva3c5SmJuM3JvaENISFBHekdkcUZyUDRvY1doTnB1MHhub1A5bWxSUkRLbUVzc2pURkFJN01CNkNyeWtWalBfQWxxSWpyTWl3NU40b1lUczVRZ01PWVE1ZmVocXRvbjRUT2R3ZzRmd2RIV2ZrUnk3eGdNSEZmOXJvNV83YlI2ZXhDS2p0RVpYMDlnWmtVd0pBcXp0WWw4Z19RdjNYMWdPTVpHYUhSVUphMjV4dWhwUjhLS0x6Tm5mcUNNNVhhVU1rZTJoYjA4VG9ZbHFpSElKMExyQ1ZDbjZRT2JBRE91TTlwTHZta1hkNjBqRjN1VGl2bVY4NEpCZktzd05XNnVJYjV0bEpHd0FUN2I4Q0NoVUp0RXJWZ0VkTk9Kb25PMko2N2dUek0zekl6ZTRFMG1YMlA3REZzaG1neldsbVZtLWN2bFhvc0RRbTQ?oc=5",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T22:03:37Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZDBnNndGc25HalpkU1RGX05oc3lzeUFKQlNqVFdKQzVFV3RqZGxzbGN1c3JIRE1CMV9GNWIwQjIwdXAyQ1lINDNmdG95Rlk1c3NtYmd5U0dmaU5SdXdzQ1dUMzNpT3dSVHBmcy1ESXVhVWNxSnRKbzJsdmpHWXM1QWw2N3NtU3JGYXJLbWhNcFRWdWZPWGN6U2I2QkJCdjZRaFNTQWJ6QVVodS1EWWNRYzJVQ3czRVJKLWRPSEZSNnZhTmZvbHBzZ2ZRYzNSbk92bU5FYWpQM0FpQQ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai Real Estate: Prices Fall by 6.8% Year-on-Year, New Housing Boom Raises Concerns - Idéal Investisseur",
+   "text": " Dubai Real Estate: Prices Fall by 6.8% Year-on-Year, New Housing Boom Raises Concerns &nbsp;&nbsp; Idéal Investisseur ",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZDBnNndGc25HalpkU1RGX05oc3lzeUFKQlNqVFdKQzVFV3RqZGxzbGN1c3JIRE1CMV9GNWIwQjIwdXAyQ1lINDNmdG95Rlk1c3NtYmd5U0dmaU5SdXdzQ1dUMzNpT3dSVHBmcy1ESXVhVWNxSnRKbzJsdmpHWXM1QWw2N3NtU3JGYXJLbWhNcFRWdWZPWGN6U2I2QkJCdjZRaFNTQWJ6QVVodS1EWWNRYzJVQ3czRVJKLWRPSEZSNnZhTmZvbHBzZ2ZRYzNSbk92bU5FYWpQM0FpQQ?oc=5",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T22:03:36Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/real-estate-indicators/%d9%85%d8%b4%d8%aa%d8%b1%d9%88-%d8%a7%d9%84%d9%85%d8%b3%d8%a7%d9%83%d9%86-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d9%8a%d9%88%d8%a7%d8%ac%d9%87%d9%88%d9%86-%d8%b5%d8%b9%d9%88%d8%a8%d8%a9-%d8%a3%d9%83%d8%a8/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "مشترو المساكن في دبي يواجهون صعوبة أكبر في التفاوض على الأسعار",
+   "text": "يواجه مشترو العقارات السكنية في السوق الثانوية في دبي صعوبة أكبر في التفاوض مع المالكين للحصول على أسعار أقل من&#8230;",
+   "url": "https://masdarak.com/real-estate-indicators/%d9%85%d8%b4%d8%aa%d8%b1%d9%88-%d8%a7%d9%84%d9%85%d8%b3%d8%a7%d9%83%d9%86-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d9%8a%d9%88%d8%a7%d8%ac%d9%87%d9%88%d9%86-%d8%b5%d8%b9%d9%88%d8%a8%d8%a9-%d8%a3%d9%83%d8%a8/",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T22:03:35Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%a8%d9%8a-%d8%a5%d9%86-%d8%af%d8%a8%d9%84%d9%8a%d9%88-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%aa%d8%b3%d9%84%d9%8a%d9%85-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-10-%d8%a2%d9%84%d8%a7/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«بي إن دبليو» تستهدف تسليم أكثر من 10 آلاف وحدة سكنية في رأس الخيمة بحلول 2030",
+   "text": "تستهدف شركة بي إن دبليو للتطوير العقاري  BNW Developments تسليم أكثر من 10 آلاف وحدة سكنية في رأس الخيمة بحلول&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%a8%d9%8a-%d8%a5%d9%86-%d8%af%d8%a8%d9%84%d9%8a%d9%88-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%aa%d8%b3%d9%84%d9%8a%d9%85-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-10-%d8%a2%d9%84%d8%a7/",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T22:03:35Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/real-estate-indicators/%d9%83%d9%85-%d9%8a%d8%b1%d8%a8%d8%ad-%d9%85%d9%84%d8%a7%d9%83-%d8%a7%d9%84%d9%81%d9%84%d9%84-%d8%a7%d9%84%d9%81%d8%a7%d8%ae%d8%b1%d8%a9-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%b9%d9%86%d8%af-%d8%a5%d8%b9/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "كم يربح ملاك الفلل الفاخرة في دبي عند إعادة بيعها؟",
+   "text": "حقق معظم ملاك الفلل الفاخرة في دبي الذين أعادوا بيع عقاراتهم مكاسب مالية، تراوح متوسطها بين 15% و16% ضمن 3&#8230;",
+   "url": "https://masdarak.com/real-estate-indicators/%d9%83%d9%85-%d9%8a%d8%b1%d8%a8%d8%ad-%d9%85%d9%84%d8%a7%d9%83-%d8%a7%d9%84%d9%81%d9%84%d9%84-%d8%a7%d9%84%d9%81%d8%a7%d8%ae%d8%b1%d8%a9-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%b9%d9%86%d8%af-%d8%a5%d8%b9/",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T22:03:35Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/projects-updates/%d9%87%d9%88%d9%84%d9%85-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a8%d9%86%d8%a7%d8%a1-%d8%ab%d8%a7%d9%84%d8%ab-%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9%d9%87%d8%a7-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%a8/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«هولم» تبدأ بناء ثالث مشاريعها في دبي بعد بيع كامل وحدات أول مشروعين",
+   "text": "أعلنت شركة «هولم للتطوير العقاري» HOLM Developments بيع جميع الوحدات السكنية في أول مشروعين لها في منطقة جميرا جاردن سيتي&#8230;",
+   "url": "https://masdarak.com/projects-updates/%d9%87%d9%88%d9%84%d9%85-%d8%aa%d8%a8%d8%af%d8%a3-%d8%a8%d9%86%d8%a7%d8%a1-%d8%ab%d8%a7%d9%84%d8%ab-%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9%d9%87%d8%a7-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%a8/",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T22:03:35Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%a7%d9%84%d8%b2%d9%88%d8%b1%d8%a7-%d8%aa%d8%b9%d8%aa%d9%85%d8%af-136-1-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9%d9%87/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«الزورا» تعتمد 136.1 مليون دولار لمشاريعها التطويرية في عجمان خلال 2027",
+   "text": "اعتمد مجلس إدارة شركة «الزورا للتطوير العقاري» Al Zorah Development Company، المشروع المشترك بين حكومة عجمان وشركة «سوليدير إنترناشيونال»، ميزانية&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%a7%d9%84%d8%b2%d9%88%d8%b1%d8%a7-%d8%aa%d8%b9%d8%aa%d9%85%d8%af-136-1-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%8a%d8%b9%d9%87/",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T22:03:35Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMie0FVX3lxTE5aeUt5eUxLVHZkUU5OaVhycFRUZ1JQUlRUV0hfMFQzZmx2VGVqSHBvR3NYSEt1RWZjNF82VFNCWU8xUnJsRHY0aElwZEh5M2VFT0RER0dmTlBMcTVlcEdJZWpyUV9qOEgydXgxdXp4SUlWZm1MUFdOS2MyZw?oc=5",
    "platform": "RSS",
@@ -3721,111 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-20T20:26:16Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/new-projects/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%86%d9%88%d9%85%d8%a7-%d8%a7%d9%84%d8%b3%d9%83%d9%86%d9%8a-%d9%88%d8%a7%d9%84%d8%ab/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«الدار» تطلق مشروع «نوما» السكني والثقافي على مساحة 88 ألف متر مربع في جزيرة السعديات",
-   "text": "كشفت مجموعة الدار العقارية عن المخطط الرئيسي لمشروع «نوما» NOMA، وهو حي سكني وثقافي متعدد الاستخدامات يمتد على مساحة 88&#8230;",
-   "url": "https://masdarak.com/new-projects/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%86%d9%88%d9%85%d8%a7-%d8%a7%d9%84%d8%b3%d9%83%d9%86%d9%8a-%d9%88%d8%a7%d9%84%d8%ab/",
-   "date": "2026-11-20",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-20T20:26:15Z"
-  },
-  {
-   "id": "yt:nH4cWHRI84g",
-   "platform": "YouTube",
-   "channel": "YouTube",
-   "stream": "social",
-   "account": "betterhomes Abu Dhabi | Real Estate Agency",
-   "title": "Abu Dhabi Real Estate: best areas to live | Brokers After Hours episode 3",
-   "text": "Abu Dhabi real estate, explained by the brokers who work in it every day. In episode 3 of Brokers After Hours, our team walks through the best areas to live in Abu Dhabi in 2026: Saadiyat Island, Jubail Island, Yas Island, Al Raha Beach and Reem Island.\n\nWhether you're moving to Abu Dhabi for work, relocating with your family, or looking for your next home in the city, we cover what each area is really like to live in: the communities worth knowing, villas, townhouses and apartments, typical rent prices, beach access, schools and commute times, and who each area suits best.\n\nInside this episod",
-   "url": "https://www.youtube.com/watch?v=nH4cWHRI84g",
-   "date": "2026-11-20",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "8 views",
-   "firstSeenAt": "2026-11-20T20:25:47Z"
-  },
-  {
-   "id": "yt:GSglhwnsFvk",
-   "platform": "YouTube",
-   "channel": "YouTube",
-   "stream": "social",
-   "account": "Allsopp & Allsopp",
-   "title": "The Truth About Selling a Dubai Villa Right Now | Tilal Al Ghaf",
-   "text": "Thinking of selling your Dubai villa? The market's shifting, and the sellers who move smartly are the ones getting deals done.\n\nCarl Allsopp sits down with Ryan Vaitkus, Associate Director and our Tilal Al Ghaf specialist, to talk through what's really happening on the ground, and what owners need to know before 2027.\n\nIn this episode:\n\n- Why pricing well now matters more than it has in years\n- The end of 60/40 post-handover payment plans, and what it means for owners with 50% due at handover\n- What interest rates could mean for buyers and sellers\n- Big handovers coming in 2027\n- How a staged ",
-   "url": "https://www.youtube.com/watch?v=GSglhwnsFvk",
-   "date": "2026-11-20",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "1,125 views",
-   "firstSeenAt": "2026-11-20T20:25:46Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/real-estate-indicators/%d8%a5%d9%8a%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d9%82%d9%82-%d9%81%d9%8a-8-%d9%85%d9%86%d8%a7%d8%b7%d9%82-%d8%a8%d8%af%d8%a8%d9%8a-%d8%a8%d8%a7%d8%aa%d8%aa-%d8%a3%d9%82%d9%84-%d8%aa/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "إيجارات الشقق في 8 مناطق بدبي باتت أقل تكلفة بحلول شهر أكتوبر 2026",
-   "text": "أظهرت بيانات عقارية حديثة أن متوسط إيجارات الشقق في 8 مناطق بدبي سجل مستويات أقل خلال أكتوبر 2026 مقارنة بالشهر&#8230;",
-   "url": "https://masdarak.com/real-estate-indicators/%d8%a5%d9%8a%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d9%82%d9%82-%d9%81%d9%8a-8-%d9%85%d9%86%d8%a7%d8%b7%d9%82-%d8%a8%d8%af%d8%a8%d9%8a-%d8%a8%d8%a7%d8%aa%d8%aa-%d8%a3%d9%82%d9%84-%d8%aa/",
-   "date": "2026-11-20",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-20T07:22:15Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/new-projects/%d8%a3%d9%81%d9%8a%d9%86%d9%8a%d9%88-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b3%d8%a7%d9%86%d8%aa-%d8%b1%d9%8a%d8%ac%d9%8a%d8%b3-%d9%81%d9%8a-%d8%ac%d8%b2/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«أفينيو» تطلق مشروع «سانت ريجيس» في جزر دبي بـ248 وحدة سكنية",
-   "text": "أطلقت  شركة أفينيو للتطوير العقاري AVENEW Development  مشروع «مساكن سانت ريجيس في جزر دبي» The St. Regis Residences at Dubai&#8230;",
-   "url": "https://masdarak.com/new-projects/%d8%a3%d9%81%d9%8a%d9%86%d9%8a%d9%88-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b3%d8%a7%d9%86%d8%aa-%d8%b1%d9%8a%d8%ac%d9%8a%d8%b3-%d9%81%d9%8a-%d8%ac%d8%b2/",
-   "date": "2026-11-20",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-20T07:22:15Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbExPSXZ2NnJ6VVlpS1JwRWtBbmpVSmVzVW5veGtMc3dvRHdJcTdKdDkzMzJ2dkVabUxKalZ4YVFFUmxhN2tONW14TGlFY05vYnEtejZUSUdXZWd5NFREOGJ1Y19PUEtmbndXYTU3VHp0dVFjcS1TNEllbUhmNzR0SWZBczBNUkRDUHVva1lmM0lKLVE3eGdSdnk5R2w2UnZwQnBVQWF1NmFlZW1Jay0zdEQxVHF6NTJHdlhiX0w3OUZabjRwUEFIejFnblUwZFBEQ3ZoUks2Tl92alhmazEzdVhqdE1CYjBScE9US21STUd1cE1XQkHSAfYBQVVfeXFMT2xMT0l2djZyelVZaUtScEVrQW5qVUplc1Vub3hrTHN3b0R3SXE3SnQ5MzMydnZFWm1MSmpWeGFRRVJsYTdrTjVteExpRWNOb2JxLXo2VElHV2VneTRURDhidWNfT1BLZm53V2E1N1R6dHVRY3EtUzRJZW1IZjc0dElmQXMwTVJEQ1B1b2tZZjNJSi1RN3hnUnZ5OUdsNlJ2cEJwVUFhdTZhZWVtSWstM3REMVRxejUyR3ZYYl9MNzlGWm40cFBBSHoxZ25VMGRQREN2aFJLNk5fdmpYZmsxM3VYanRNQmIwUnBPVEttUk1HdXBNV0JB?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property transactions reach Dh2 billion in a day, with 713 deals recorded by the Land Department - Emirates 24|7",
-   "text": " Dubai property transactions reach Dh2 billion in a day, with 713 deals recorded by the Land Department &nbsp;&nbsp; Emirates 24|7 ",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbExPSXZ2NnJ6VVlpS1JwRWtBbmpVSmVzVW5veGtMc3dvRHdJcTdKdDkzMzJ2dkVabUxKalZ4YVFFUmxhN2tONW14TGlFY05vYnEtejZUSUdXZWd5NFREOGJ1Y19PUEtmbndXYTU3VHp0dVFjcS1TNEllbUhmNzR0SWZBczBNUkRDUHVva1lmM0lKLVE3eGdSdnk5R2w2UnZwQnBVQWF1NmFlZW1Jay0zdEQxVHF6NTJHdlhiX0w3OUZabjRwUEFIejFnblUwZFBEQ3ZoUks2Tl92alhmazEzdVhqdE1CYjBScE9US21STUd1cE1XQkHSAfYBQVVfeXFMT2xMT0l2djZyelVZaUtScEVrQW5qVUplc1Vub3hrTHN3b0R3SXE3SnQ5MzMydnZFWm1MSmpWeGFRRVJsYTdrTjVteExpRWNOb2JxLXo2VElHV2VneTRURDhidWNfT1BLZm53V2E1N1R6dHVRY3EtUzRJZW1IZjc0dElmQXMwTVJEQ1B1b2tZZjNJSi1RN3hnUnZ5OUdsNlJ2cEJwVUFhdTZhZWVtSWstM3REMVRxejUyR3ZYYl9MNzlGWm40cFBBSHoxZ25VMGRQREN2aFJLNk5fdmpYZmsxM3VYanRNQmIwUnBPVEttUk1HdXBNV0JB?oc=5",
-   "date": "2026-11-19",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-24T09:58:51Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMivgFBVV95cUxOQkM5YzhJLUdnNHB4dnhNV2lYNmJxLVpGZzVNOUxUcENqUVFmdzVSTXBSd3RJNGZWdXRPajl6dGRqRFczamZGVXM2bGtWVmdqTDFEZVdFUjd6eVBVSndCUThFUWNVMDd2Uk1Mb1JOTWJ3N3A3b3d0X0piRDV1NzY0QzI4R1FwR25SZE5uNVo0M0p2Q3RpWU0tMjZaU0VEQ0ZfNTFCZjZDTE5EVlVMVFNGLUJfOHpBUl9sU2M3NGZB?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property market shifts as ready-home sales jump 18% and prices stabilise - Arabian Business",
-   "text": " Dubai property market shifts as ready-home sales jump 18% and prices stabilise &nbsp;&nbsp; Arabian Business ",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQkM5YzhJLUdnNHB4dnhNV2lYNmJxLVpGZzVNOUxUcENqUVFmdzVSTXBSd3RJNGZWdXRPajl6dGRqRFczamZGVXM2bGtWVmdqTDFEZVdFUjd6eVBVSndCUThFUWNVMDd2Uk1Mb1JOTWJ3N3A3b3d0X0piRDV1NzY0QzI4R1FwR25SZE5uNVo0M0p2Q3RpWU0tMjZaU0VEQ0ZfNTFCZjZDTE5EVlVMVFNGLUJfOHpBUl9sU2M3NGZB?oc=5",
-   "date": "2026-11-19",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-20T07:22:15Z"
   }
  ]
 }
