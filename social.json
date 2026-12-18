@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-18T05:29:38Z",
- "newThisRun": 0,
- "sourcesOk": 7,
+ "generatedAt": "2026-12-18T12:55:08Z",
+ "newThisRun": 6,
+ "sourcesOk": 6,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 36,
+  "youtube": 37,
   "reddit": 0,
-  "rss": 214
+  "rss": 213
  },
  "sources": [
   {
    "source": "YouTube Allsopp & Allsopp",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "r/UAE",
@@ -59,14 +59,14 @@
   },
   {
    "source": "https://masdarak.com/feed/",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "error": "unchanged"
+   "error": "URLError"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 30,
+   "items": 31,
    "error": null
   },
   {
@@ -77,6 +77,96 @@
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMie0FVX3lxTE5aeUt5eUxLVHZkUU5OaVhycFRUZ1JQUlRUV0hfMFQzZmx2VGVqSHBvR3NYSEt1RWZjNF82VFNCWU8xUnJsRHY0aElwZEh5M2VFT0RER0dmTlBMcTVlcEdJZWpyUV9qOEgydXgxdXp4SUlWZm1MUFdOS2MyZw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "سوق إعادة بيع الفيلات الفاخرة في دبي تحافظ على مستويات الأسعار خلال 2026 - الإمارات اليوم",
+   "text": " سوق إعادة بيع الفيلات الفاخرة في دبي تحافظ على مستويات الأسعار خلال 2026 &nbsp;&nbsp; الإمارات اليوم ",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aeUt5eUxLVHZkUU5OaVhycFRUZ1JQUlRUV0hfMFQzZmx2VGVqSHBvR3NYSEt1RWZjNF82VFNCWU8xUnJsRHY0aElwZEh5M2VFT0RER0dmTlBMcTVlcEdJZWpyUV9qOEgydXgxdXp4SUlWZm1MUFdOS2MyZw?oc=5",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T12:55:08Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0FXdmJoNkhOOUFyaWY5LUo3LVdoaGdCODM3TDVUckN1OFBIMmZ5WHhqbVdOeTFDTHhBMVR2MGdOb3hIMEtPY0haV1Y1Q2xIdWV4VkEwZGoybWIzb1VDaEdBX0RHOENMeDNka1FLRGg0MkJ2NHhQS1Q2SXFkWXVIUkVieDBQd0ZMM1IyTmtCb3g3UFdTRXNqUlczbWhJa0FTbmJZbVBBZTZ6OXhhcGJ0Z1VWMUJoLVVvR0NZNnhQaXI?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai real estate: Why Tomorrow World is betting on its next decade - Construction Week Online",
+   "text": " Dubai real estate: Why Tomorrow World is betting on its next decade &nbsp;&nbsp; Construction Week Online ",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0FXdmJoNkhOOUFyaWY5LUo3LVdoaGdCODM3TDVUckN1OFBIMmZ5WHhqbVdOeTFDTHhBMVR2MGdOb3hIMEtPY0haV1Y1Q2xIdWV4VkEwZGoybWIzb1VDaEdBX0RHOENMeDNka1FLRGg0MkJ2NHhQS1Q2SXFkWXVIUkVieDBQd0ZMM1IyTmtCb3g3UFdTRXNqUlczbWhJa0FTbmJZbVBBZTZ6OXhhcGJ0Z1VWMUJoLVVvR0NZNnhQaXI?oc=5",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T12:55:04Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMixwFBVV95cUxORmdaWFQyQnNJSWlNREZQckZQaVA3V1hMT3ZXMTI1d1phWG5RbEZjTjU5R1JOVkhYQzFoUUFLanJ4MllpV1FFRjFWRDE0WGJHOF9RQW5GajRtd0YyNEtpUjVGYWduRDFVUW0zRDVpLTJ1N0FNX3hzaUllNmUzSVhDcndzX0NOYzMycU1Qb3QzaFp0blZaVUp0cE9keEFHbEpFUlEzaVNodUpnaXN2NFBQczNpNHpQOGx1Y1QxNWRLc1E4SzdtZ25z?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "IRTH and Rove aim to shake up Dubai property ownership with new ‘Managed Living’ model - Arabian Business",
+   "text": " IRTH and Rove aim to shake up Dubai property ownership with new ‘Managed Living’ model &nbsp;&nbsp; Arabian Business ",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORmdaWFQyQnNJSWlNREZQckZQaVA3V1hMT3ZXMTI1d1phWG5RbEZjTjU5R1JOVkhYQzFoUUFLanJ4MllpV1FFRjFWRDE0WGJHOF9RQW5GajRtd0YyNEtpUjVGYWduRDFVUW0zRDVpLTJ1N0FNX3hzaUllNmUzSVhDcndzX0NOYzMycU1Qb3QzaFp0blZaVUp0cE9keEFHbEpFUlEzaVNodUpnaXN2NFBQczNpNHpQOGx1Y1QxNWRLc1E4SzdtZ25z?oc=5",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T12:55:04Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdXZnQ1lxNlVZVlhvVWZZWTRiMDBMWlh3anlqSWI0UVJfc2FPclRyWTZBeFlXOGhpbkFUQ2c2eUlvUjlRcU5tcW9TN2pESW5hemhNa1BkQnNCM3A5aEJ4cUVpQkhqQ0dGZnkxekczTHV6VXVlcE5vYmdWbXRVd2txQ1NITWhDOWIwTE12eFh0MDQtTXp2dlF6cnVCUWdGTWNDRXdvYUVNVVNCTm03YU9SRWtZN2psZWtwVV82dkNHUnZxVGJkdzMzb3NPZFBXYnFFckdlU1BtN3IxeGZkTklETDBmZVlORWtD0gHuAUFVX3lxTE9wN3ZBMDJyZmx6QWU4YVVOX19Lc1F1bW8xYUlGYWhMZUR3Y25ZcnNoUFU2Q0JrUXJ3OU02YkpPRWFxVndiX3hjVnkxbVgzSGh1OVZmeXlQV1ZzMHlXWWlOV2lYQ3BpMDJTUGFzRWNrZ0xrQlU0NzRvbDR6LUxoYW1TOWRRZ0ZwRnRzTUE1RG83aXRyOTEwcGV3V2E3anZ1S0w5S1BLeDFSaWtybXc0T28tWjUtZm9NSVd1MUFabFVzMXhEYVlqRWlfclNISkViMjFOaTJwSk1PWmMzdzRDVVN1ZWNqbzJXa1V6VzNkQWc?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "From Dubai property to foreign accounts: I-T Dept tracks overseas assets ahead of Dec 31 deadline - Moneycontrol.com",
+   "text": " From Dubai property to foreign accounts: I-T Dept tracks overseas assets ahead of Dec 31 deadline &nbsp;&nbsp; Moneycontrol.com ",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdXZnQ1lxNlVZVlhvVWZZWTRiMDBMWlh3anlqSWI0UVJfc2FPclRyWTZBeFlXOGhpbkFUQ2c2eUlvUjlRcU5tcW9TN2pESW5hemhNa1BkQnNCM3A5aEJ4cUVpQkhqQ0dGZnkxekczTHV6VXVlcE5vYmdWbXRVd2txQ1NITWhDOWIwTE12eFh0MDQtTXp2dlF6cnVCUWdGTWNDRXdvYUVNVVNCTm03YU9SRWtZN2psZWtwVV82dkNHUnZxVGJkdzMzb3NPZFBXYnFFckdlU1BtN3IxeGZkTklETDBmZVlORWtD0gHuAUFVX3lxTE9wN3ZBMDJyZmx6QWU4YVVOX19Lc1F1bW8xYUlGYWhMZUR3Y25ZcnNoUFU2Q0JrUXJ3OU02YkpPRWFxVndiX3hjVnkxbVgzSGh1OVZmeXlQV1ZzMHlXWWlOV2lYQ3BpMDJTUGFzRWNrZ0xrQlU0NzRvbDR6LUxoYW1TOWRRZ0ZwRnRzTUE1RG83aXRyOTEwcGV3V2E3anZ1S0w5S1BLeDFSaWtybXc0T28tWjUtZm9NSVd1MUFabFVzMXhEYVlqRWlfclNISkViMjFOaTJwSk1PWmMzdzRDVVN1ZWNqbzJXa1V6VzNkQWc?oc=5",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T12:55:04Z"
+  },
+  {
+   "id": "yt:UXfWvmiglJM",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "Allsopp & Allsopp",
+   "title": "Why the Super Rich Are Still Buying in Dubai (2027) (main)",
+   "text": "\"There's a lot of people fully committed to the region.\" So why are the super rich still buying in Dubai in 2027?\n\nAllsopp & Allsopp Chairman Lewis Allsopp sits down with Clementine Munro from the Allsopp & Allsopp Private Office, who sells homes over $10 million in Dubai, for an honest look at who is buying super luxury property right now and why.\n\nClem explains why buyers are still willing to deploy significant capital in Dubai, who is buying (25% of buyers over $10 million are British, with most of the rest coming from India, Africa and the wider Middle East), and why anyone buying over AED",
+   "url": "https://www.youtube.com/watch?v=UXfWvmiglJM",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "28 views",
+   "firstSeenAt": "2026-12-18T12:52:53Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHZ1R0Rla3JDTjN6UWhBVV9ZYVF1TnlMWldQZDZrTmxfMzZzalpsSDJXRHROOHN2Q2w0NklVU1czOXdSWGhHY2RBX3NXOFFGaVBGRWdUdjlNMjFqUGx4V094QlczR0o4d1FmQ0paV19pLWd5Mm80M3hmY1pvaGM2MS1jdmNUbnR1Qk1kekhUSmdzNjVfLWFGaXVhRTdaLS1QWkF2RlRNQndSQ0VNZHJuYjZrbkh0ZlF6VzVNVGdfZEJqLXRucHJLRldKNlgtX2p2Z3liZFk3VFdkemFDSWFJ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Navigating Dubai Property Disputes Through Specialized Real Estate Litigation and Legal Strategy - Global Advisory Experts",
+   "text": " Navigating Dubai Property Disputes Through Specialized Real Estate Litigation and Legal Strategy &nbsp;&nbsp; Global Advisory Experts ",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHZ1R0Rla3JDTjN6UWhBVV9ZYVF1TnlMWldQZDZrTmxfMzZzalpsSDJXRHROOHN2Q2w0NklVU1czOXdSWGhHY2RBX3NXOFFGaVBGRWdUdjlNMjFqUGx4V094QlczR0o4d1FmQ0paV19pLWd5Mm80M3hmY1pvaGM2MS1jdmNUbnR1Qk1kekhUSmdzNjVfLWFGaXVhRTdaLS1QWkF2RlRNQndSQ0VNZHJuYjZrbkh0ZlF6VzVNVGdfZEJqLXRucHJLRldKNlgtX2p2Z3liZFk3VFdkemFDSWFJ?oc=5",
+   "date": "2026-12-17",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-18T12:55:04Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMipgFBVV95cUxPbi1wUkNKX2Q0Z0ZYV3Bnbjhybnh1c1BEaEZGLUNwTk9DcUF3VHdSQllqUmYtaS1Xd1htWlNEbFkwdENJOVVhLS02YXQ0eGpzLTFRdmVRejUwS0hqMkpyZmtRa29GRFRxcnA2QTVhcmRTWU9MQ1pLNWVGWWJ6ajVJMGVQWmp3SjktNWZvOGhMX0RCdXp2TU11T1VMSkJYM2hrc0djRmdB0gGuAUFVX3lxTFBEM2RIRmw4THM2QTRiQVVkRmdUUTdPWjB5SG96UEdoRGlYOVMyVDhGU09WSmlvWHBkbXVKU2taZE1GSUFmeTFpd0FQOGpsVHRnNzhfUUoyWENFemJFeFJTYVZvSU0wcExVZE05NXB2VUhzRFVwdHY5aTlMWnc2RVQwODhyWDVTRnhQeFdzenltWmJzTlB6YU1GZ01tamNyN0Z3RElJYWtQQWNSQTgwQQ?oc=5",
    "platform": "RSS",
@@ -3736,96 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-20T07:22:15Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMijgFBVV95cUxQenM3WWFwSE1td2tTa1ZBY0RULUtuaFktX2tiVFRaN19zTjM1d0txWXFKZ2p4V3Z2SVdJdm82ZjU0TkdYcS1ibzBZTGV2N2dSWW9lMG5HdVAyQVBuMUg3V2MtVGtaa0FnREtZdkc5YnNJOUswQ2UteFlCT252Q3Jjay1nRUIwN2dvQzFkNUFn?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai homebuyers offered mortgage comparisons from 20 UAE banks in Emaar deal - Arabian Business",
-   "text": " Dubai homebuyers offered mortgage comparisons from 20 UAE banks in Emaar deal &nbsp;&nbsp; Arabian Business ",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenM3WWFwSE1td2tTa1ZBY0RULUtuaFktX2tiVFRaN19zTjM1d0txWXFKZ2p4V3Z2SVdJdm82ZjU0TkdYcS1ibzBZTGV2N2dSWW9lMG5HdVAyQVBuMUg3V2MtVGtaa0FnREtZdkc5YnNJOUswQ2UteFlCT252Q3Jjay1nRUIwN2dvQzFkNUFn?oc=5",
-   "date": "2026-11-19",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-20T07:22:15Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYnNud3dpNmhUWHA5UDk0djNoS1pnenhnZ29teVpPV2swSWo5NGF0R05tRVYxNmc3dVhSUWNEOGxTc2FHbTRheXgyRUFpVVRpUy1YYzVOZ0RHeC1JV2N1cXVMTHhBZFkwOFR4c2h6RFJlUG9jUzBSWTYxZ05NcUFzVEdnOFgxbkxkWkpPdzRROHIwSDhKdmlIdWhUYmlKdm14QUpuZTl0amgyU01JQkNrb2ZKZlpTRE5KbWtLTkVMNDJqNHpoc0hReGxjSVNkZ2pyV3BPVE02RXA5QUXSAfYBQVVfeXFMT2xMT0l2djZyelVZaUtScEVrQW5qVUplc1Vub3hrTHN3b0R3SXE3SnQ5MzMydnZFWm1MSmpWeGFRRVJsYTdrTjVteExpRWNOb2JxLXo2VElHV2VneTRURDhidWNfT1BLZm53V2E1N1R6dHVRY3EtUzRJZW1IZjc0dElmQXMwTVJEQ1B1b2tZZjNJSi1RN3hnUnZ5OUdsNlJ2cEJwVUFhdTZhZWVtSWstM3REMVRxejUyR3ZYYl9MNzlGWm40cFBBSHoxZ25VMGRQREN2aFJLNk5fdmpYZmsxM3VYanRNQmIwUnBPVEttUk1HdXBNV0JB?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property transactions reach Dh2 billion in a day, with 713 deals recorded by the Land Department - Emirates 24|7",
-   "text": " Dubai property transactions reach Dh2 billion in a day, with 713 deals recorded by the Land Department &nbsp;&nbsp; Emirates 24|7 ",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYnNud3dpNmhUWHA5UDk0djNoS1pnenhnZ29teVpPV2swSWo5NGF0R05tRVYxNmc3dVhSUWNEOGxTc2FHbTRheXgyRUFpVVRpUy1YYzVOZ0RHeC1JV2N1cXVMTHhBZFkwOFR4c2h6RFJlUG9jUzBSWTYxZ05NcUFzVEdnOFgxbkxkWkpPdzRROHIwSDhKdmlIdWhUYmlKdm14QUpuZTl0amgyU01JQkNrb2ZKZlpTRE5KbWtLTkVMNDJqNHpoc0hReGxjSVNkZ2pyV3BPVE02RXA5QUXSAfYBQVVfeXFMT2xMT0l2djZyelVZaUtScEVrQW5qVUplc1Vub3hrTHN3b0R3SXE3SnQ5MzMydnZFWm1MSmpWeGFRRVJsYTdrTjVteExpRWNOb2JxLXo2VElHV2VneTRURDhidWNfT1BLZm53V2E1N1R6dHVRY3EtUzRJZW1IZjc0dElmQXMwTVJEQ1B1b2tZZjNJSi1RN3hnUnZ5OUdsNlJ2cEJwVUFhdTZhZWVtSWstM3REMVRxejUyR3ZYYl9MNzlGWm40cFBBSHoxZ25VMGRQREN2aFJLNk5fdmpYZmsxM3VYanRNQmIwUnBPVEttUk1HdXBNV0JB?oc=5",
-   "date": "2026-11-19",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-19T20:41:55Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMitgFBVV95cUxPZmdLMEMzUE90dEMzQVFkY3k3cGQ1QnJQdV9FSU5ZUzhkQWhJaFlvMzJtOXVCSlpPT2g5V0tLZ2VIeXJJYVZhdlhWY1dycEV3aEtDZVVjSU9RNVFKUkVhRWlwZDZZTC1DUEVwLVFPUUx6V2FGaUR3T0o0YnVDSk9JTW1aWmRGcmlBdl96QTdDVy1yUTF3WXkxaXBzWHZfdmtfQkN3RUxSNjRZdzcteVFTTXg1dkxjQQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Why villa budgets overrun, and how owners can spot it early - Construction Week Online",
-   "text": " Why villa budgets overrun, and how owners can spot it early &nbsp;&nbsp; Construction Week Online ",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZmdLMEMzUE90dEMzQVFkY3k3cGQ1QnJQdV9FSU5ZUzhkQWhJaFlvMzJtOXVCSlpPT2g5V0tLZ2VIeXJJYVZhdlhWY1dycEV3aEtDZVVjSU9RNVFKUkVhRWlwZDZZTC1DUEVwLVFPUUx6V2FGaUR3T0o0YnVDSk9JTW1aWmRGcmlBdl96QTdDVy1yUTF3WXkxaXBzWHZfdmtfQkN3RUxSNjRZdzcteVFTTXg1dkxjQQ?oc=5",
-   "date": "2026-11-19",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-19T20:41:55Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d9%86%d8%ae%d9%8a%d9%84-%d8%aa%d8%b9%d9%84%d9%86-%d8%ad%d8%ac%d8%b2-%d8%ac%d9%85%d9%8a%d8%b9-%d9%88%d8%ad%d8%af%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b1%d8%ad%d9%84%d8%a9-%d8%a7%d9%84%d8%a3/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«نخيل» تعلن حجز جميع وحدات المرحلة الأولى من «بالم سبرينغز» في يوم الطرح",
-   "text": "أعلنت اليوم شركة نخيل، التابعة لدبي القابضة للعقارات، حجز جميع الوحدات السكنية المطروحة ضمن المرحلة الأولى من مشروع بالم سبرينغز&#8230;",
-   "url": "https://masdarak.com/projects-updates/%d9%86%d8%ae%d9%8a%d9%84-%d8%aa%d8%b9%d9%84%d9%86-%d8%ad%d8%ac%d8%b2-%d8%ac%d9%85%d9%8a%d8%b9-%d9%88%d8%ad%d8%af%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b1%d8%ad%d9%84%d8%a9-%d8%a7%d9%84%d8%a3/",
-   "date": "2026-11-19",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-19T20:41:54Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/new-projects/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%b3%d9%85%d9%8a%d8%b3%d9%85%d8%a9-%d9%81%d9%8a-%d9%82%d8%b7%d8%b1-%d8%a8%d9%81%d9%84%d9%84/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "إطلاق مشروع «ترامب سميسمة» في قطر بفلل تبدأ أسعارها من 1.4 مليون دولار",
-   "text": "أعلنت شركة دار جلوبال Dar Global، المدرجة في بورصة لندن والمتخصصة في التطوير العقاري، بالتعاون مع منظمة ترامب Trump Organization،&#8230;",
-   "url": "https://masdarak.com/new-projects/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d8%b3%d9%85%d9%8a%d8%b3%d9%85%d8%a9-%d9%81%d9%8a-%d9%82%d8%b7%d8%b1-%d8%a8%d9%81%d9%84%d9%84/",
-   "date": "2026-11-19",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-19T20:41:54Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d9%81%d9%8a%d9%86%d9%8a%d9%83%d8%b3-%d9%87%d9%88%d9%85%d8%b2-%d8%aa%d8%ad%d8%b5%d8%af-%d8%ac%d8%a7%d8%a6%d8%b2%d8%aa%d9%8a%d9%86-%d8%a8%d8%b9%d8%af-%d8%b5%d9%81%d9%82%d8%a9-%d9%81%d9%8a/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«فينيكس هومز» تحصد جائزتين بعد صفقة فيلا بـ36.5 مليون دولار في تلال الإمارات",
-   "text": "أعلنت شركة الوساطة العقارية «فينيكس هومز» Phoenix Homes، التي تتخذ من دبي مقراً لها، حصولها على جائزتين ضمن جوائز دبي&#8230;",
-   "url": "https://masdarak.com/business-news/%d9%81%d9%8a%d9%86%d9%8a%d9%83%d8%b3-%d9%87%d9%88%d9%85%d8%b2-%d8%aa%d8%ad%d8%b5%d8%af-%d8%ac%d8%a7%d8%a6%d8%b2%d8%aa%d9%8a%d9%86-%d8%a8%d8%b9%d8%af-%d8%b5%d9%81%d9%82%d8%a9-%d9%81%d9%8a/",
-   "date": "2026-11-19",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-19T20:41:54Z"
   }
  ]
 }
