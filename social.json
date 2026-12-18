@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T22:09:37Z",
- "newThisRun": 6,
+ "generatedAt": "2026-12-18T05:29:38Z",
+ "newThisRun": 0,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -58,15 +58,15 @@
    "error": "HTTP 429"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 6,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 31,
+   "items": 30,
    "error": null
   },
   {
