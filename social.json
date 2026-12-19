@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-19T05:19:40Z",
+ "generatedAt": "2026-12-19T12:18:45Z",
  "newThisRun": 2,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 35,
+  "youtube": 34,
   "reddit": 0,
-  "rss": 215
+  "rss": 216
  },
  "sources": [
   {
@@ -66,7 +66,7 @@
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 31,
+   "items": 32,
    "error": null
   },
   {
@@ -77,6 +77,36 @@
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi0wJBVV95cUxPSHRJLUU4eEdfeGJsb3lDbkJqbHNrSlQ1aUdfVWstYThFbkF6QVJEaG1kNUp6Nl9BVFVrSmNxRDhzUUtodjZ3OWRBNGFLREdtSnlESE1xT3UydUFBeENxWnE0aWo1eXp2OXQ5dE0xVUtOSlFzTWtZcWpIVnRHbGJuREVkc3BQZzQyWElObVExektlUm5tak9QZmRjRUdTbmFPWGtQaGg0UkdIWHdOR3lYODc4djRaTzBmYS1wTE1PM1d0QURqTS1CM08wMW9pWVRQVTVjR2Nxcm5EQ1JQUk5SQ1poVDA5Z0VSdmtBbGJCX3dkR1pmSlFGSkQwQlJoaUUwVnRBQ0ZmS3hmZVlpWUlZRTFwVGwwc0k0Y3hNSFhxbDJoTU52eFlBLXVPLVVRQmJmbmcwT3A1VzNORndxUGZlVVlodXFBcHhQX0NwZjE0QlNPTWc?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "كاسوميغاسيكي للتطوير العقاري تستهلّ أعمالها التطويرية في الإمارات بمشروع سكني بالصف الأول المطلّ على محمية رأس الخور للحياة البرية في ميدان هورايزون - www.uaebarq.ae",
+   "text": " كاسوميغاسيكي للتطوير العقاري تستهلّ أعمالها التطويرية في الإمارات بمشروع سكني بالصف الأول المطلّ على محمية رأس الخور للحياة البرية في ميدان هورايزون &nbsp;&nbsp; www.uaebarq.ae ",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPSHRJLUU4eEdfeGJsb3lDbkJqbHNrSlQ1aUdfVWstYThFbkF6QVJEaG1kNUp6Nl9BVFVrSmNxRDhzUUtodjZ3OWRBNGFLREdtSnlESE1xT3UydUFBeENxWnE0aWo1eXp2OXQ5dE0xVUtOSlFzTWtZcWpIVnRHbGJuREVkc3BQZzQyWElObVExektlUm5tak9QZmRjRUdTbmFPWGtQaGg0UkdIWHdOR3lYODc4djRaTzBmYS1wTE1PM1d0QURqTS1CM08wMW9pWVRQVTVjR2Nxcm5EQ1JQUk5SQ1poVDA5Z0VSdmtBbGJCX3dkR1pmSlFGSkQwQlJoaUUwVnRBQ0ZmS3hmZVlpWUlZRTFwVGwwc0k0Y3hNSFhxbDJoTU52eFlBLXVPLVVRQmJmbmcwT3A1VzNORndxUGZlVVlodXFBcHhQX0NwZjE0QlNPTWc?oc=5",
+   "date": "2026-12-19",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-19T12:18:45Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMifkFVX3lxTE4xSTVVOHd1bFZuLXpVdTZ0aUgtS05vNlphMk1IbnMyMG40Ulh5LW9iZHVGOVA3YkVLQUlFMm1pZTctTk5HaE9hM252M3lmOXY4TDFrclkyQ0JrNExDY2hnbGlXM1JucWx0YzgyR2t6MFpWMDNDUGxxeDJoaUE4dw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai Property Prices Are Holding, but Sales Have Not Recovered - Dubai Chronicle",
+   "text": " Dubai Property Prices Are Holding, but Sales Have Not Recovered &nbsp;&nbsp; Dubai Chronicle ",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xSTVVOHd1bFZuLXpVdTZ0aUgtS05vNlphMk1IbnMyMG40Ulh5LW9iZHVGOVA3YkVLQUlFMm1pZTctTk5HaE9hM252M3lmOXY4TDFrclkyQ0JrNExDY2hnbGlXM1JucWx0YzgyR2t6MFpWMDNDUGxxeDJoaUE4dw?oc=5",
+   "date": "2026-12-19",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-19T12:18:44Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnVXUmtGR281ZUMtQ2NJYTlmM2NZVVJlczFCZE9VMWRZb3lFQkt0WHo0TDVwV1pGdVk3NUlfWUw5dTg1MTA2UXpoWVpSZy1NcHduNVJSVG85dms1S1F4NmQzUU9lWC1oRHhfUlFyelAtWjJKT3FwemttbERXMEJSVGYyRlZrQktJeVN3SXotRTlKYktSU2dzZjY5STI?oc=5",
    "platform": "RSS",
@@ -3796,36 +3826,6 @@
    "language": "en",
    "engagement": "41 views",
    "firstSeenAt": "2026-11-21T19:20:31Z"
-  },
-  {
-   "id": "yt:uTCyMXt_AJ4",
-   "platform": "YouTube",
-   "channel": "YouTube",
-   "stream": "social",
-   "account": "betterhomes Abu Dhabi | Real Estate Agency",
-   "title": "Living in Abu Dhabi: Khalifa City vs Raha Beach vs Fay Alreeman | Abu Dhabi Real Estate",
-   "text": "Living in Abu Dhabi: three years, three homes. From a studio to a four-bedroom villa in Fay Alreeman, one of our brokers shares what it's really like to live in Khalifa City, Raha Beach and Fay Alreeman, and why the right area changes as life does.\n\nFrom episode 3 of Brokers After Hours: the best areas to live in Abu Dhabi. Watch the full episode here:\nhttps://www.youtube.com/watch?v=nH4cWHRI84g\n\n#LivingInAbuDhabi #MovingToAbuDhabi #AbuDhabiRealEstate #BrokersAfterHours",
-   "url": "https://www.youtube.com/shorts/uTCyMXt_AJ4",
-   "date": "2026-11-21",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "17 views",
-   "firstSeenAt": "2026-11-21T19:20:31Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiswFBVV95cUxOUm5VRDRhakMwSGNOMUJDQl9CSnNLMzJGdTJjYVdTVmZfa0lSZlZ3dkZGa2RrU3hZbUdERDV1UzdkWWlKVDRGVk5BR1lSVkp0dGVXZGg2ZXJBcmxOLVJkSG1ZYkhMNkhMc29MRGpzUjBDSndWRm1MNzc3U2VmOE5tUE90UUFfOHRGNVhGM0FVb2RfQTg4Y3Rod0Y4WC1Vc0tQLUhPX0xuWlVZVWRkbTB4b2MzUdIBuAFBVV95cUxPNkdTTXBrQjY5Wm1jZnh1YV92eU1Pa21MeU54TEFFMnpBM2xVc21WRmRjN2k4Yk0zRW8yNThuQkFCR3VXamRObm9wRG5WNXFpaDF4M3JpRmtSbjFKVkJHaVlmTmVlOFpoclc5YVduc3l0QjVOTkxCRVpwZXF2cjFKdURiUk42enJ6LThSX0ZmaXVMUVZDX1hma3VKX2JvUFF0bmlkMUFnVlVUT0Jjb2VmVWI3ZjhONnMx?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property market sees rise in ready-home sales as prices stabilise - Consultancy-me.com",
-   "text": " Dubai property market sees rise in ready-home sales as prices stabilise &nbsp;&nbsp; Consultancy-me.com ",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUm5VRDRhakMwSGNOMUJDQl9CSnNLMzJGdTJjYVdTVmZfa0lSZlZ3dkZGa2RrU3hZbUdERDV1UzdkWWlKVDRGVk5BR1lSVkp0dGVXZGg2ZXJBcmxOLVJkSG1ZYkhMNkhMc29MRGpzUjBDSndWRm1MNzc3U2VmOE5tUE90UUFfOHRGNVhGM0FVb2RfQTg4Y3Rod0Y4WC1Vc0tQLUhPX0xuWlVZVWRkbTB4b2MzUdIBuAFBVV95cUxPNkdTTXBrQjY5Wm1jZnh1YV92eU1Pa21MeU54TEFFMnpBM2xVc21WRmRjN2k4Yk0zRW8yNThuQkFCR3VXamRObm9wRG5WNXFpaDF4M3JpRmtSbjFKVkJHaVlmTmVlOFpoclc5YVduc3l0QjVOTkxCRVpwZXF2cjFKdURiUk42enJ6LThSX0ZmaXVMUVZDX1hma3VKX2JvUFF0bmlkMUFnVlVUT0Jjb2VmVWI3ZjhONnMx?oc=5",
-   "date": "2026-11-20",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-24T09:58:51Z"
   }
  ]
 }
