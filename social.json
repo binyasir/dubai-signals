@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T22:03:37Z",
- "newThisRun": 7,
+ "generatedAt": "2026-12-19T05:19:40Z",
+ "newThisRun": 2,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -58,25 +58,40 @@
    "error": "HTTP 429"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 8,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 33,
+   "items": 31,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 19,
+   "items": 18,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnVXUmtGR281ZUMtQ2NJYTlmM2NZVVJlczFCZE9VMWRZb3lFQkt0WHo0TDVwV1pGdVk3NUlfWUw5dTg1MTA2UXpoWVpSZy1NcHduNVJSVG85dms1S1F4NmQzUU9lWC1oRHhfUlFyelAtWjJKT3FwemttbERXMEJSVGYyRlZrQktJeVN3SXotRTlKYktSU2dzZjY5STI?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "How did Dubai’s real estate market recover after the 2009 crisis? - Britannica",
+   "text": " How did Dubai’s real estate market recover after the 2009 crisis? &nbsp;&nbsp; Britannica ",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnVXUmtGR281ZUMtQ2NJYTlmM2NZVVJlczFCZE9VMWRZb3lFQkt0WHo0TDVwV1pGdVk3NUlfWUw5dTg1MTA2UXpoWVpSZy1NcHduNVJSVG85dms1S1F4NmQzUU9lWC1oRHhfUlFyelAtWjJKT3FwemttbERXMEJSVGYyRlZrQktJeVN3SXotRTlKYktSU2dzZjY5STI?oc=5",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-19T05:19:39Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiswNBVV95cUxQOTFFSUZfYUk3MUtnLW92UnktU0llNFU1d2s5LUhaUkJXcktKdDJDaFpOY3M3NExLQXpCT3NvRXVWMnZWeVVVUkxHbW5yY3ZCdFZSYUxYaHNnaVVUd0hudDd3SVMxc3Rsa0tva3c5SmJuM3JvaENISFBHekdkcUZyUDRvY1doTnB1MHhub1A5bWxSUkRLbUVzc2pURkFJN01CNkNyeWtWalBfQWxxSWpyTWl3NU40b1lUczVRZ01PWVE1ZmVocXRvbjRUT2R3ZzRmd2RIV2ZrUnk3eGdNSEZmOXJvNV83YlI2ZXhDS2p0RVpYMDlnWmtVd0pBcXp0WWw4Z19RdjNYMWdPTVpHYUhSVUphMjV4dWhwUjhLS0x6Tm5mcUNNNVhhVU1rZTJoYjA4VG9ZbHFpSElKMExyQ1ZDbjZRT2JBRE91TTlwTHZta1hkNjBqRjN1VGl2bVY4NEpCZktzd05XNnVJYjV0bEpHd0FUN2I4Q0NoVUp0RXJWZ0VkTk9Kb25PMko2N2dUek0zekl6ZTRFMG1YMlA3REZzaG1neldsbVZtLWN2bFhvc0RRbTQ?oc=5",
    "platform": "RSS",
@@ -256,6 +271,21 @@
    "language": "en",
    "engagement": "28 views",
    "firstSeenAt": "2026-12-18T12:52:53Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2pMTk91Q0NOaFltOUlsMGI0VnNLb25oYmFqbUFmM1pNbnpRT3NWMW1VRkY2N1MwWkdEdjJ2bGFoeFFNZWU4TUdrOFlnTTVkdFhFU3BEWklmLTZabUNPWVkySi1lMVEwV3BaeGJJM19yZFV0b1YzUlU0SnZUZTQzOHlMSWVaY0k?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai’s Property Tokens Put Liquidity to the Test - Hubbis",
+   "text": " Dubai’s Property Tokens Put Liquidity to the Test &nbsp;&nbsp; Hubbis ",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2pMTk91Q0NOaFltOUlsMGI0VnNLb25oYmFqbUFmM1pNbnpRT3NWMW1VRkY2N1MwWkdEdjJ2bGFoeFFNZWU4TUdrOFlnTTVkdFhFU3BEWklmLTZabUNPWVkySi1lMVEwV3BaeGJJM19yZFV0b1YzUlU0SnZUZTQzOHlMSWVaY0k?oc=5",
+   "date": "2026-12-17",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-19T05:19:39Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHZ1R0Rla3JDTjN6UWhBVV9ZYVF1TnlMWldQZDZrTmxfMzZzalpsSDJXRHROOHN2Q2w0NklVU1czOXdSWGhHY2RBX3NXOFFGaVBGRWdUdjlNMjFqUGx4V094QlczR0o4d1FmQ0paV19pLWd5Mm80M3hmY1pvaGM2MS1jdmNUbnR1Qk1kekhUSmdzNjVfLWFGaXVhRTdaLS1QWkF2RlRNQndSQ0VNZHJuYjZrbkh0ZlF6VzVNVGdfZEJqLXRucHJLRldKNlgtX2p2Z3liZFk3VFdkemFDSWFJ?oc=5",
@@ -3796,36 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-24T09:58:51Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM05sQV9hVENTUTNMdmEzVXAtcVo2SEdmUzNKOE54N2MtMDZ2b2hwdzk4UEczdzRyd2tFOHFQd2xyRVlKWDMySkhVM1NzUkx1RmhNcEFzQWpFV09nem5RZHh4aURRcV9VNEtvdnRPSUdteTQ2MVZBN2d1SzZRNm1IeFlNVXZ5NUIwb3R3bHAyUEVIa2RNSFY1TTZfalI5MzU5S18wWEtXbkV0eFJIczFuT0xuQW12QWFXYTFhWUtXVnlGaWlQMHhVcG5RVWlIYnZySTlMSXhxb2o4ZFJ6YTlZQU16WU4wMV85SWRya0FfQlhPeG1xOEhMejZR0gH_AUFVX3lxTFBpUG1SU21BTG5JTW9YMThxY0pwQ2l6Y1BLSngyXzFqX3c2dm11VTlzRVJDRlhSd1BCSVRRR2ZCYXF4NWtBeWxPRlRSbVdKbkI0Wk5TZzlOLTRWdFlVb3lRY1RpRHNfUF9feHE5dnFqWUIzOVo2UURCdFBRRGxna3pFdVZVR0l6UDk0azRuXzNBVkhMc0V3cE40NTB1UE5Xd3FNTjBjTGU3NG9rRWp0Q1NreDk3ZHpQSDJzWUtHZWpDemxYUldlcHZUM1hvWHRkcEVpVDRHYTRibUZxYmMzZlpMckFJSndkdGY4d19LYUhUSzNIbDN2N0FYRmE3UHUxTQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property prices less than half of Mumbai's, set to double in 4-5 years: Danube Group chairman - Moneycontrol.com",
-   "text": " Dubai property prices less than half of Mumbai's, set to double in 4-5 years: Danube Group chairman &nbsp;&nbsp; Moneycontrol.com ",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM05sQV9hVENTUTNMdmEzVXAtcVo2SEdmUzNKOE54N2MtMDZ2b2hwdzk4UEczdzRyd2tFOHFQd2xyRVlKWDMySkhVM1NzUkx1RmhNcEFzQWpFV09nem5RZHh4aURRcV9VNEtvdnRPSUdteTQ2MVZBN2d1SzZRNm1IeFlNVXZ5NUIwb3R3bHAyUEVIa2RNSFY1TTZfalI5MzU5S18wWEtXbkV0eFJIczFuT0xuQW12QWFXYTFhWUtXVnlGaWlQMHhVcG5RVWlIYnZySTlMSXhxb2o4ZFJ6YTlZQU16WU4wMV85SWRya0FfQlhPeG1xOEhMejZR0gH_AUFVX3lxTFBpUG1SU21BTG5JTW9YMThxY0pwQ2l6Y1BLSngyXzFqX3c2dm11VTlzRVJDRlhSd1BCSVRRR2ZCYXF4NWtBeWxPRlRSbVdKbkI0Wk5TZzlOLTRWdFlVb3lRY1RpRHNfUF9feHE5dnFqWUIzOVo2UURCdFBRRGxna3pFdVZVR0l6UDk0azRuXzNBVkhMc0V3cE40NTB1UE5Xd3FNTjBjTGU3NG9rRWp0Q1NreDk3ZHpQSDJzWUtHZWpDemxYUldlcHZUM1hvWHRkcEVpVDRHYTRibUZxYmMzZlpMckFJSndkdGY4d19LYUhUSzNIbDN2N0FYRmE3UHUxTQ?oc=5",
-   "date": "2026-11-20",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-21T19:21:06Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiswFBVV95cUxPSXdoaGVzR1JSS2pCYUpLLUFBYnhWVko4bU42ZGJWejctYWVGdlFhcE53RFhHZlJRSHE0azV1dHZ3M0thQlY0WG5aTGFhNEdKNmhtekctZTE4bkdWWHpaeXppOVVINlhRcXNNUm1fNEgtMFhrQUU0OElkeC1teDAyWXlQVzZUY25VeWItOFBya2NQOGpoWkwyYzNDdlY3UVBnMlBzOEh4amlZUWdXZWlkRlkyQdIBuAFBVV95cUxNZUlJWHctb0NWcnkxdS16a1pBSUFFQkgtWHVMRE1ILUlVMnZPOFNNeFVPd3N4cTAtRTVIUzNJSlh5T2pac1J1VEF2cUEzZloyaFJvbHNBeTNuaGFWTllyTngyWkNMVGNnU1RXRmx4bXdMSFl4M2FOaVpJUV9WeUV0eFB0SnJKNHBZWnZXdlYtZl9sWWVpOGFzMkUzbnEta2QyWS1NUDkxN1RfSXVNeEotS2toRW53R1d0?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai Real Estate Cheaper Than Mumbai, Delhi: Danube Properties - Rediff MoneyWiz",
-   "text": " Dubai Real Estate Cheaper Than Mumbai, Delhi: Danube Properties &nbsp;&nbsp; Rediff MoneyWiz ",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSXdoaGVzR1JSS2pCYUpLLUFBYnhWVko4bU42ZGJWejctYWVGdlFhcE53RFhHZlJRSHE0azV1dHZ3M0thQlY0WG5aTGFhNEdKNmhtekctZTE4bkdWWHpaeXppOVVINlhRcXNNUm1fNEgtMFhrQUU0OElkeC1teDAyWXlQVzZUY25VeWItOFBya2NQOGpoWkwyYzNDdlY3UVBnMlBzOEh4amlZUWdXZWlkRlkyQdIBuAFBVV95cUxNZUlJWHctb0NWcnkxdS16a1pBSUFFQkgtWHVMRE1ILUlVMnZPOFNNeFVPd3N4cTAtRTVIUzNJSlh5T2pac1J1VEF2cUEzZloyaFJvbHNBeTNuaGFWTllyTngyWkNMVGNnU1RXRmx4bXdMSFl4M2FOaVpJUV9WeUV0eFB0SnJKNHBZWnZXdlYtZl9sWWVpOGFzMkUzbnEta2QyWS1NUDkxN1RfSXVNeEotS2toRW53R1d0?oc=5",
-   "date": "2026-11-20",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-20T20:26:16Z"
   }
  ]
 }
