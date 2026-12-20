@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T05:09:04Z",
- "newThisRun": 1,
+ "generatedAt": "2026-12-20T12:26:46Z",
+ "newThisRun": 3,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -55,7 +55,7 @@
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "https://masdarak.com/feed/",
@@ -66,17 +66,47 @@
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 32,
+   "items": 35,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 18,
+   "items": 25,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUW40eDBDeXVhZC0zN1RHMWFUN2l2LVBTWUZIazNlckNIcy05V0h4NXBQenNnTTd2RkNWUTJSNWxJVUFKQTBjRk5JODZONzluSlpUZG9GUHN4YnVtX0Y2cUxaOGdneE1wTzhvdzl3cV9LYktqb09ueFJMZHpCdTY0MV92MzdHbXZweFE0b3MxbnpEUlVvUGd1QkxJMDVhRjFDVVB3eUlZS0tvTXExUFlJRVZzUllmekNjMWhrT3phQ0x5Nk1QaVZ1ag?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai real estate sector recorded $4.5bn of transactions last week, including $1.7bn of gifts - Arabian Business",
+   "text": " Dubai real estate sector recorded $4.5bn of transactions last week, including $1.7bn of gifts &nbsp;&nbsp; Arabian Business ",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUW40eDBDeXVhZC0zN1RHMWFUN2l2LVBTWUZIazNlckNIcy05V0h4NXBQenNnTTd2RkNWUTJSNWxJVUFKQTBjRk5JODZONzluSlpUZG9GUHN4YnVtX0Y2cUxaOGdneE1wTzhvdzl3cV9LYktqb09ueFJMZHpCdTY0MV92MzdHbXZweFE0b3MxbnpEUlVvUGd1QkxJMDVhRjFDVVB3eUlZS0tvTXExUFlJRVZzUllmekNjMWhrT3phQ0x5Nk1QaVZ1ag?oc=5",
+   "date": "2026-12-20",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-20T12:26:46Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiywFBVV95cUxQb1ItWkdzSDBUdUpsMENoMThBZ3VOT0lqWjJlUWd3cXE2VWpzUlFSMWI2M2JkQlQ0Z3lmZmxuVURFVmwxUDctUHlzUWtqVFNVV3ZUQVFsTWE2Q25sbzJhaUo5ZUpzRXRiZ0FUeWhVZGtkT3RpZVdENHZheVBHWV9RQjlqRUM4UEk2TnJzME9fbzd2VGdLa0VsMEdVLURWelZNSWdzRllwdkpaWi0zaVJaSXZlNE90MVlOUlJOTjZNU3RGeEk0Y2dtc1o3UQ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Indian buyers expected to drive international demand for Dubai property in 2027 - PropNewsTime",
+   "text": " Indian buyers expected to drive international demand for Dubai property in 2027 &nbsp;&nbsp; PropNewsTime ",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb1ItWkdzSDBUdUpsMENoMThBZ3VOT0lqWjJlUWd3cXE2VWpzUlFSMWI2M2JkQlQ0Z3lmZmxuVURFVmwxUDctUHlzUWtqVFNVV3ZUQVFsTWE2Q25sbzJhaUo5ZUpzRXRiZ0FUeWhVZGtkT3RpZVdENHZheVBHWV9RQjlqRUM4UEk2TnJzME9fbzd2VGdLa0VsMEdVLURWelZNSWdzRllwdkpaWi0zaVJaSXZlNE90MVlOUlJOTjZNU3RGeEk0Y2dtc1o3UQ?oc=5",
+   "date": "2026-12-20",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-20T12:26:46Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiwwRBVV95cUxOeUFWcGsxR2VoQVI4cUNjaDloR0p6TlcwRGxKR3VGeFJLc2JEaTRmbXBWODJRWmR0OEQtMmFzWlQ3aHBCZ3JTdHFoaS1ObWxOZDFONlp5T1NDeEs2b3hTdnRXUDV5VEFfMEZ0N2x3cmdtTlhtamlWTVBDTXlSdXc2ODExMUxKdmkwREFENE5tQWZqZHVPSE1QaEU2ZDRvb0U0amU0b2QxMHBoeThnR0FULUZLLTRvaUYydTlac0hQVDNZaHF0VDVaOGY3VzYtdXExRC0zelNfeWZYLUpKbjA1M2szQ05pNlp6ZEl1RnE5NXR1QXkyRk5jcjhYS0xsUGFoeUNVYjc5cUhOamtyZzltMWdDeEp2YjhGamlBUnAtN3p0MUR5ang0aC1DRW56UDdGUWlYX2R2X3lGT1h3bDBKRGJaSFlwVUxuQ2JuaFhqc0c2b3g2cFhSVzBXRUFVQjM3SUp4bFd1RzNNNHREYjBpTVBBVHZ1QVNpX3E1NzhxNU53c2MyZGhZS0N3VmVWTFpHbHlqSldOX2pmMUxhNVhaaXlEamJ6ZUw4Mk5HeGdENjBqYVV4Sl9zTndNQzJJdTB6VjNYYjdzSDlCam9IOXFIWm9WRG4yOGJEMnJLWk5kTFBOWGVCczZrUTVDRlBrbmhUelZNTjBWTW1IeW5lOVFmUWxaZ1B3Q3BkSGlDZEFzblNqM2NtTU8xUVgtalRtS09EVlFldFlfX0FsS2NYeVY0YnFWSUJkUHhBazVjQUVMQ1I2cXc?oc=5",
    "platform": "RSS",
@@ -136,6 +166,21 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-12-19T12:18:44Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGREdmNWRFUtRUFTbDJoSXF0NTVXbkdDcnNLaEtBUkdtcjFPQU1YWFlvanZBWXl2dGxQUHFjRXJJdWVJZEJEWi1Td0hJYmEtalBvdU5pQUlzLWtIb0dMV216ektSQkxQbkpieGN4VTJ3dHFYQkRQTHhxT2VoNDN4T0hjR2ZFMVpIRDRrTnRVZEprdU0?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "What level will the Dubai Real Estate Index hit in 2027? - Decrypt",
+   "text": " What level will the Dubai Real Estate Index hit in 2027? &nbsp;&nbsp; Decrypt ",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGREdmNWRFUtRUFTbDJoSXF0NTVXbkdDcnNLaEtBUkdtcjFPQU1YWFlvanZBWXl2dGxQUHFjRXJJdWVJZEJEWi1Td0hJYmEtalBvdU5pQUlzLWtIb0dMV216ektSQkxQbkpieGN4VTJ3dHFYQkRQTHhxT2VoNDN4T0hjR2ZFMVpIRDRrTnRVZEprdU0?oc=5",
+   "date": "2026-12-18",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-20T12:26:46Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMizwJBVV95cUxPQVM1ZDgwTjBFQXU0aE9YUU55VTE0cmV3cHZYbzQ1QjNkTGFtRnBEVmoxN196X281LUNoUWw4MTY2SjJlanhOejZjU21FNVRhVEVfSHlMRms5bVRLcnZPQWUzLTJmOWw5S0EwM0tEVGtOaGFLdTU3R3BtRGVKVHY2Um0zLVBXUi1SdkdWY1JwMW1oVEJ4NVFJUEFhNFV4cG9CaThvdGRqRjU1YzcyZXEtV25pclpPMVl0MDVJWW9zSWpDX0JtMXhzbDNiZkpCMmF4NVhWMGUxZ2dJQ3h4dG11aTN6d09EejZlRWw4ekVySkpKVGNEcG0xZDIzdE5ENkRIODFDLTQzd0p1MjBWeHgyd2pvZUZ5dS1ySEYxcy13WHpCdUxXa0ROZkdTM05HSE9walNnN3Y4Y28zNEJTcUQ1MEhTWGhZQ0hDSndYRGlaTQ?oc=5",
@@ -3781,51 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-22T19:45:08Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMia0FVX3lxTE92dmktUjB3QTEtSXFyTUhVTkJ0QV9nb2Zyd3BhWW5LSmZQSXlaMTdpRmQwN1Z4UzlHc0FhZk0yV25fRXl1cTd6RGM4TVZnNFhsbFk0N1VKc29iY0tlay13SzV2dUJESVJTUFRN?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "دبي ترسّخ مكانتها وجهة مفضلة للعيش والاستثمار العقاري - البيان",
-   "text": " دبي ترسّخ مكانتها وجهة مفضلة للعيش والاستثمار العقاري &nbsp;&nbsp; البيان ",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92dmktUjB3QTEtSXFyTUhVTkJ0QV9nb2Zyd3BhWW5LSmZQSXlaMTdpRmQwN1Z4UzlHc0FhZk0yV25fRXl1cTd6RGM4TVZnNFhsbFk0N1VKc29iY0tlay13SzV2dUJESVJTUFRN?oc=5",
-   "date": "2026-11-22",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-22T19:45:08Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMia0FVX3lxTE5yYXBIa25zU1FZYUxxTWkxZlplWWpoN2RQU0lubERSWWprdTVtZktvam1Id1JEaE1Ja2hlX2tINHNpQ3gwbDB1ZThQMFBGd3RWTVVUYXh5eWFhYnZyaDhJNzVRVDFGaFdDX1pB?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "15 شراكة تمويلية تعزز تملك العقارات في دبي خلال 2026 - البيان",
-   "text": " 15 شراكة تمويلية تعزز تملك العقارات في دبي خلال 2026 &nbsp;&nbsp; البيان ",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yYXBIa25zU1FZYUxxTWkxZlplWWpoN2RQU0lubERSWWprdTVtZktvam1Id1JEaE1Ja2hlX2tINHNpQ3gwbDB1ZThQMFBGd3RWTVVUYXh5eWFhYnZyaDhJNzVRVDFGaFdDX1pB?oc=5",
-   "date": "2026-11-22",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-22T19:45:08Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d9%86%d8%ae%d9%8a%d9%84-%d8%aa%d8%a8%d9%8a%d8%b9-%d8%ac%d9%85%d9%8a%d8%b9-%d9%81%d9%84%d9%84-%d9%88%d8%aa%d8%a7%d9%88%d9%86-%d9%87%d8%a7%d9%88%d8%b3-%d8%a7%d9%84%d9%85%d8%b1%d8%ad%d9%84/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«نخيل» تبيع جميع فلل وتاون هاوس المرحلة الأولى من «بالم سبرينغز» بدبي بـ1.5 مليار دولار",
-   "text": "أعلنت شركة نخيل، التابعة لدبي القابضة للعقارات، بيع جميع الوحدات السكنية البالغ عددها 977 وحدة ضمن المرحلة الأولى من مشروع &#8230;",
-   "url": "https://masdarak.com/projects-updates/%d9%86%d8%ae%d9%8a%d9%84-%d8%aa%d8%a8%d9%8a%d8%b9-%d8%ac%d9%85%d9%8a%d8%b9-%d9%81%d9%84%d9%84-%d9%88%d8%aa%d8%a7%d9%88%d9%86-%d9%87%d8%a7%d9%88%d8%b3-%d8%a7%d9%84%d9%85%d8%b1%d8%ad%d9%84/",
-   "date": "2026-11-22",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-22T19:45:07Z"
   }
  ]
 }
