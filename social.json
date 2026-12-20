@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-20T12:26:46Z",
- "newThisRun": 3,
- "sourcesOk": 7,
+ "generatedAt": "2026-12-20T21:42:17Z",
+ "newThisRun": 1,
+ "sourcesOk": 6,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 33,
@@ -59,24 +59,39 @@
   },
   {
    "source": "https://masdarak.com/feed/",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "error": "unchanged"
+   "error": "URLError"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 35,
+   "items": 33,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 25,
+   "items": 26,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiiwJBVV95cUxObXRIX2lFVlRZSHNqQkZRNXZreG9vMUdsQW5ackxpcERtdWJLbXlrMDNRT3liOHBkWEdCU3VLZW1mOWFxUjdjVFpRVTZxNV9iYnBNMk1mcThDUU5ZX1Y2THpXZjhaczh4UEpvelJBbmFTcWVZVFVNWVRjR3pFdGxIRHFFckV0OS1PZ1BZQmRJMDN3Tlg0Vzd1WUZJTzZHSmgxYldMbXpLZjFObWNrSkFKSjNVRG1maGxtVXhvZW4wMzFSWXVJNkRKYV94TE1HRmNsbWtiejN0ZUJ4RS1ld1c4TVNMN0UxT2xRdmc1bVlkNzg3bnNLWXVwNDNEWEp1aXk2M1pfeEZKSUs3T0E?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "بالفيديو.. تراجع سوق العقارات في دبي بسبب أسعار النفط - صحيفة مال",
+   "text": " بالفيديو.. تراجع سوق العقارات في دبي بسبب أسعار النفط &nbsp;&nbsp; صحيفة مال ",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObXRIX2lFVlRZSHNqQkZRNXZreG9vMUdsQW5ackxpcERtdWJLbXlrMDNRT3liOHBkWEdCU3VLZW1mOWFxUjdjVFpRVTZxNV9iYnBNMk1mcThDUU5ZX1Y2THpXZjhaczh4UEpvelJBbmFTcWVZVFVNWVRjR3pFdGxIRHFFckV0OS1PZ1BZQmRJMDN3Tlg0Vzd1WUZJTzZHSmgxYldMbXpLZjFObWNrSkFKSjNVRG1maGxtVXhvZW4wMzFSWXVJNkRKYV94TE1HRmNsbWtiejN0ZUJ4RS1ld1c4TVNMN0UxT2xRdmc1bVlkNzg3bnNLWXVwNDNEWEp1aXk2M1pfeEZKSUs3T0E?oc=5",
+   "date": "2026-12-20",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-20T21:42:17Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUW40eDBDeXVhZC0zN1RHMWFUN2l2LVBTWUZIazNlckNIcy05V0h4NXBQenNnTTd2RkNWUTJSNWxJVUFKQTBjRk5JODZONzluSlpUZG9GUHN4YnVtX0Y2cUxaOGdneE1wTzhvdzl3cV9LYktqb09ueFJMZHpCdTY0MV92MzdHbXZweFE0b3MxbnpEUlVvUGd1QkxJMDVhRjFDVVB3eUlZS0tvTXExUFlJRVZzUllmekNjMWhrT3phQ0x5Nk1QaVZ1ag?oc=5",
    "platform": "RSS",
@@ -3811,21 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-11-23T07:45:01Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2dMQWxDRXpVZ3BMaFYxaWFOcjJoMXVralQ2a3cwRk9RWDJMcGhvYUJ2QTQ4eHZTMWhZZklUeWZLeHlWbUNhbTU2WTNVS0QwUUlPWi1Hd3NrdjhjVXdDUnBVX3lrMEF6TUk3UVREd3lhMl9LSlY3WmF2RTVRd19iSG9pYjBjZFM4LVNhV1h6dmktSHpxWkRLYU0yMndIYlFXOEE?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "API Global targets Nigerian buyers with UK, Dubai property pitch - Business News Nigeria",
-   "text": " API Global targets Nigerian buyers with UK, Dubai property pitch &nbsp;&nbsp; Business News Nigeria ",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2dMQWxDRXpVZ3BMaFYxaWFOcjJoMXVralQ2a3cwRk9RWDJMcGhvYUJ2QTQ4eHZTMWhZZklUeWZLeHlWbUNhbTU2WTNVS0QwUUlPWi1Hd3NrdjhjVXdDUnBVX3lrMEF6TUk3UVREd3lhMl9LSlY3WmF2RTVRd19iSG9pYjBjZFM4LVNhV1h6dmktSHpxWkRLYU0yMndIYlFXOEE?oc=5",
-   "date": "2026-11-22",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-22T19:45:08Z"
   }
  ]
 }
