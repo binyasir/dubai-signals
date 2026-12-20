@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T21:24:34Z",
- "newThisRun": 4,
+ "generatedAt": "2026-12-20T05:09:04Z",
+ "newThisRun": 1,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -24,7 +24,7 @@
   {
    "source": "YouTube betterhomes",
    "ok": true,
-   "items": 9,
+   "items": 8,
    "error": null
   },
   {
@@ -55,7 +55,7 @@
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "https://masdarak.com/feed/",
@@ -72,7 +72,7 @@
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 19,
+   "items": 18,
    "error": null
   }
  ],
@@ -571,6 +571,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-17T05:59:03Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMizwFBVV95cUxPTXZtVmdUWWlYeEtrWGF3Wms2R2VfVXRRTFhmQm9BTy1BNVhHdUJfN3Z0NEUwVWRDbklRS1VRVXpuQUdrWjl0a2VzWTVQX0hCRTRkODI0VkJmaFBjOGlYME0teXlqM3h1czkxM1ZPaExWQXJoa1gwQ0lpU3hKNXQ0QlZ0UFVlZ1hnTnhzV0U5ekhSN3lPUGVSaWY2bURNSEV1ZzY1T2JoSGhhWHRuRzlGZ1lxczdIUTNQZW5UN2lXZ0pHZXF3VG9VQWFaaHRRb2s?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 - USA Today",
+   "text": " Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 &nbsp;&nbsp; USA Today ",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTXZtVmdUWWlYeEtrWGF3Wms2R2VfVXRRTFhmQm9BTy1BNVhHdUJfN3Z0NEUwVWRDbklRS1VRVXpuQUdrWjl0a2VzWTVQX0hCRTRkODI0VkJmaFBjOGlYME0teXlqM3h1czkxM1ZPaExWQXJoa1gwQ0lpU3hKNXQ0QlZ0UFVlZ1hnTnhzV0U5ekhSN3lPUGVSaWY2bURNSEV1ZzY1T2JoSGhhWHRuRzlGZ1lxczdIUTNQZW5UN2lXZ0pHZXF3VG9VQWFaaHRRb2s?oc=5",
+   "date": "2026-12-16",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-20T05:09:03Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiygFBVV95cUxPM0szMTNPVUtWbmxOc05XWTA4WnpnUEllWVhNcnVuc0JlZDNKamtUaHlmTDV5RHNEMjMyS2pINGdNbmw5Z3kxbjdKMjVBdXBkQ1pxenlHcGRSbmZGV2NRbmhZekFHeGgzdXBJM2pNRDdQY2hTRjZmT3hLd1A1Yy10QWxRVHhUN1RuZmJLSnRVT0E0U2dCUEpOODRFZ1VadUxPQnB4TVdCeG9LZk4yVWVVTjdGNXhZNGJ6UzliNHVhUk5XYkQ3Y3BpZEtn?oc=5",
@@ -3806,21 +3821,6 @@
    "title": "«نخيل» تبيع جميع فلل وتاون هاوس المرحلة الأولى من «بالم سبرينغز» بدبي بـ1.5 مليار دولار",
    "text": "أعلنت شركة نخيل، التابعة لدبي القابضة للعقارات، بيع جميع الوحدات السكنية البالغ عددها 977 وحدة ضمن المرحلة الأولى من مشروع &#8230;",
    "url": "https://masdarak.com/projects-updates/%d9%86%d8%ae%d9%8a%d9%84-%d8%aa%d8%a8%d9%8a%d8%b9-%d8%ac%d9%85%d9%8a%d8%b9-%d9%81%d9%84%d9%84-%d9%88%d8%aa%d8%a7%d9%88%d9%86-%d9%87%d8%a7%d9%88%d8%b3-%d8%a7%d9%84%d9%85%d8%b1%d8%ad%d9%84/",
-   "date": "2026-11-22",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-22T19:45:07Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d8%aa%d8%b3%d8%a7%d8%b1%d8%b9-%d8%a8%d9%86%d8%a7%d8%a1-36-%d8%a3%d9%84%d9%81-%d9%88%d8%ad%d8%af%d8%a9-%d9%81%d9%8a-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b9%d8%b2%d9%8a%d8%b2%d9%8a-%d9%81%d9%8a/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "تسارع بناء 36 ألف وحدة في مشروع «عزيزي فينيس» بدبي مع مبيعات بـ 2.8 مليار دولار",
-   "text": "تتواصل أعمال البناء في مشروع عزيزي فينيس Azizi Venice ، الذي تطوره شركة عزيزي للتطوير العقاري في دبي الجنوب بالقرب&#8230;",
-   "url": "https://masdarak.com/projects-updates/%d8%aa%d8%b3%d8%a7%d8%b1%d8%b9-%d8%a8%d9%86%d8%a7%d8%a1-36-%d8%a3%d9%84%d9%81-%d9%88%d8%ad%d8%af%d8%a9-%d9%81%d9%8a-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b9%d8%b2%d9%8a%d8%b2%d9%8a-%d9%81%d9%8a/",
    "date": "2026-11-22",
    "dateApprox": false,
    "language": "ar",
