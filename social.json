@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T14:10:02Z",
- "newThisRun": 8,
+ "generatedAt": "2026-12-22T23:12:29Z",
+ "newThisRun": 4,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "r/UAE",
@@ -72,11 +72,56 @@
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 26,
+   "items": 27,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/real-estate-indicators/%d9%86%d8%a7%d9%8a%d8%aa-%d9%81%d8%b1%d8%a7%d9%86%d9%83-%d8%aa%d8%ae%d9%81%d8%b6-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa%d9%87%d8%a7-%d9%84%d9%86%d9%85%d9%88-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«نايت فرانك» تخفض توقعاتها لنمو أسعار العقارات السكنية الفاخرة عالمياً في 2027",
+   "text": "خفضت شركة «نايت فرانك» Knight Frank للاستشارات العقارية توقعاتها لمتوسط نمو أسعار العقارات السكنية الفاخرة في 20 مدينة حول العالم&#8230;",
+   "url": "https://masdarak.com/real-estate-indicators/%d9%86%d8%a7%d9%8a%d8%aa-%d9%81%d8%b1%d8%a7%d9%86%d9%83-%d8%aa%d8%ae%d9%81%d8%b6-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa%d9%87%d8%a7-%d9%84%d9%86%d9%85%d9%88-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1/",
+   "date": "2026-12-22",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-22T23:12:28Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%b9%d8%b2%d9%8a%d8%b2%d9%8a-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a7%d9%82%d8%aa%d8%b1%d8%a7%d8%b6-%d9%86%d8%ad%d9%88-900-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«عزيزي» تدرس اقتراض نحو 900 مليون دولار لدعم مشروع «عزيزي فينيس» بدبي",
+   "text": "تدرس شركة عزيزي للتطوير العقاري جمع تمويل بالدين تصل قيمته إلى نحو 900 مليون دولار (3.31 مليار درهم)، بهدف دعم&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%b9%d8%b2%d9%8a%d8%b2%d9%8a-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a7%d9%82%d8%aa%d8%b1%d8%a7%d8%b6-%d9%86%d8%ad%d9%88-900-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%84/",
+   "date": "2026-12-22",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-22T23:12:28Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTVzZmhNTFc0cG5LMDNVbVdET29RT3JjbkRWTVpvUnd1WTVMSE9SYkR1YVR1MDZVM19pTnNoTVB5RnhuWkU3Z253ZEY3Y01aeUlKbnpQQVNoc2F1VUE5Q3Z0enJaSV9hQ3BFVnVPS2M1THBic1c2UjV0QXU1MWozN05aNTRHYWxUelJCeDhxaFl6ZnNEQW01UzY3RUZ6YWRJMGJ1Z3MyT3FCMzg3TENSY25iNHhEWk5VSDEtcg?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai real estate: Aldar sells 1,575 homes for $1.5bn in record-breaking launch - Arabian Business",
+   "text": " Dubai real estate: Aldar sells 1,575 homes for $1.5bn in record-breaking launch &nbsp;&nbsp; Arabian Business ",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTVzZmhNTFc0cG5LMDNVbVdET29RT3JjbkRWTVpvUnd1WTVMSE9SYkR1YVR1MDZVM19pTnNoTVB5RnhuWkU3Z253ZEY3Y01aeUlKbnpQQVNoc2F1VUE5Q3Z0enJaSV9hQ3BFVnVPS2M1THBic1c2UjV0QXU1MWozN05aNTRHYWxUelJCeDhxaFl6ZnNEQW01UzY3RUZ6YWRJMGJ1Z3MyT3FCMzg3TENSY25iNHhEWk5VSDEtcg?oc=5",
+   "date": "2026-12-22",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-22T23:12:28Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2RtUmVHa2dOekxXc2t6NVNRM0FyclE0Z2h2TTJrckQ5dHViZGZ0M2NoczVJZ1JQU0FfTXdUV1otcnpBOGx5VXdUVXdvWTRVQm9KbDZZWUt5aG42RWp1YnJha2ViUXo1LTlaa3h5ZUptUmZGMHYyaHRqY2puaXlHaU84c3lJcjFwb0pvUlFHSkRVaUxuVVV4MHV0NNIBowFBVV95cUxPWXlkWk4wT0xoU3J2NVVETTVwNndlSzFmUmdqQWFXZmNyV1RDOVhFbG1lSlVQcTBWc3I4QVFkT0ZNRWdoeFF3V2tYcHV2WElTalU2WXN6TjUxYmVVcnlaWTRCWHJGTjIzLUJGT2ZVdzBpZHNNSkJuX0xldF9yMUJsdHNmdC1aeHdDVFZUSXpnbXNNLUNOOGFBOW13STZhQlFqNWxv?oc=5",
    "platform": "RSS",
@@ -856,6 +901,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-17T05:59:03Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMickFVX3lxTE5hanFYMWt5ejVNckxsRndBU0wxZDBCY0E5bVVGUXhyR3J6SDRydmI0WXUzdUZrZkJmdUZBZk1rOGF5WHRlTTZ3UW9jVk11OWw4Q3E1X21iREVNVG9oaEFsRUkwR3I1N0dFel8tZVEzNjR2UQ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "الطوابير العقارية ومتانة سوق دبي - الإمارات اليوم",
+   "text": " الطوابير العقارية ومتانة سوق دبي &nbsp;&nbsp; الإمارات اليوم ",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hanFYMWt5ejVNckxsRndBU0wxZDBCY0E5bVVGUXhyR3J6SDRydmI0WXUzdUZrZkJmdUZBZk1rOGF5WHRlTTZ3UW9jVk11OWw4Q3E1X21iREVNVG9oaEFsRUkwR3I1N0dFel8tZVEzNjR2UQ?oc=5",
+   "date": "2026-12-16",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-22T23:12:29Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMizwFBVV95cUxPTXZtVmdUWWlYeEtrWGF3Wms2R2VfVXRRTFhmQm9BTy1BNVhHdUJfN3Z0NEUwVWRDbklRS1VRVXpuQUdrWjl0a2VzWTVQX0hCRTRkODI0VkJmaFBjOGlYME0teXlqM3h1czkxM1ZPaExWQXJoa1gwQ0lpU3hKNXQ0QlZ0UFVlZ1hnTnhzV0U5ekhSN3lPUGVSaWY2bURNSEV1ZzY1T2JoSGhhWHRuRzlGZ1lxczdIUTNQZW5UN2lXZ0pHZXF3VG9VQWFaaHRRb2s?oc=5",
@@ -3766,66 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-16T08:38:17Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNlFoMzZjRW82djNwOWFfNnFGVHBGeFlTaGFTYlVHRFBNM05OUTFUeTN2ZFByU0NxaDZNbUdtQ251RVFBWFlORUFFQ3ROd1BOSHBVRFpmaUZXVWh6TlJ4dEJKd0k1RWZjVEhRRWJ3V3d4RUJ6QjBTUFl3eGFGbXQxV1U5SzNQZjZjYVhZa0dMdEtLRVloZXVZc0pvTFlWU0pETW9XdUh6UG5aaklIQkZNeFZUWFgyM01IMmhKVWdRR09iSnFPNDNLS2FxTmZObWMxQk1hOUVB0gHbAUFVX3lxTFBMLUFfZHR0ekFwbFgyRHkxWFJPVlJfWDgyam9RanBFQk9UYXhEeFRaUldHR2ZUb1dvbS1YMW1qZkZDM0ZoZFR4eWtLZmpUa05TOVMzUi1uVGVCWXNXN3c3LVFBVG1IanozRElROVhNa0pNdHZjR196ODVaMklUWHZuMko5X2tsWEQtZ0tmYTlvNXVLS3FHSGloX2NycXFMSWhUQjFDeDRYM2p4bHpIS3duUkRUa3JhX2RNaE9wRDZDaTZTWXhGUHUtT2VjWUpkTXlEZjVFMDVtRW1paw?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property buyers favour ready homes as under-construction sales slide - The Economic Times",
-   "text": " Dubai property buyers favour ready homes as under-construction sales slide &nbsp;&nbsp; The Economic Times ",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNlFoMzZjRW82djNwOWFfNnFGVHBGeFlTaGFTYlVHRFBNM05OUTFUeTN2ZFByU0NxaDZNbUdtQ251RVFBWFlORUFFQ3ROd1BOSHBVRFpmaUZXVWh6TlJ4dEJKd0k1RWZjVEhRRWJ3V3d4RUJ6QjBTUFl3eGFGbXQxV1U5SzNQZjZjYVhZa0dMdEtLRVloZXVZc0pvTFlWU0pETW9XdUh6UG5aaklIQkZNeFZUWFgyM01IMmhKVWdRR09iSnFPNDNLS2FxTmZObWMxQk1hOUVB0gHbAUFVX3lxTFBMLUFfZHR0ekFwbFgyRHkxWFJPVlJfWDgyam9RanBFQk9UYXhEeFRaUldHR2ZUb1dvbS1YMW1qZkZDM0ZoZFR4eWtLZmpUa05TOVMzUi1uVGVCWXNXN3c3LVFBVG1IanozRElROVhNa0pNdHZjR196ODVaMklUWHZuMko5X2tsWEQtZ0tmYTlvNXVLS3FHSGloX2NycXFMSWhUQjFDeDRYM2p4bHpIS3duUkRUa3JhX2RNaE9wRDZDaTZTWXhGUHUtT2VjWUpkTXlEZjVFMDVtRW1paw?oc=5",
-   "date": "2026-11-24",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-14T14:17:04Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMivwJBVV95cUxPVGJwTXFUZ1dEQjU5VVh4SU4tVzN5Rk9aME1VaTFkNEc2UERLZkRfc1lINnhGMVZ2akVpYVhGNDFzbFhCVHNkallmTXZFenc0aEFRZ0tTb203OEdJb1UwcHRMVXpvNllrSk1yX2VFQ1U4M2JtSXQ1TUpfMk12NVJIald0UGpJZUp4UzZzcGhhWVFjNFZhNXlDSHUxdzNOa25tb3JMUDVMQnZXTVRzaWx5S1BWNGtnbUxvVEdWcEVqQ0xQSGNWUl9ULUJLQ1pWd0cwdGF0ekJ4aC11dm5VY1I2VlBlZThLcmVyWDVkeHhBZXFNaE1UM1I1TlB4YlByemkxUFBrNmp5Q05GQzVfRjc0LW1SeVYtSDhZM1VacmlxSTZLZXlXNVJOT1JveTFoZEs2Sm1GMEc5NjlXdUVpZ3Zn?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "مبيعات عقارات دبي تسجل 34.7 مليار درهم.. و72% من المشترين يستهدفون التملك السكني - followict",
-   "text": " مبيعات عقارات دبي تسجل 34.7 مليار درهم.. و72% من المشترين يستهدفون التملك السكني &nbsp;&nbsp; followict ",
-   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPVGJwTXFUZ1dEQjU5VVh4SU4tVzN5Rk9aME1VaTFkNEc2UERLZkRfc1lINnhGMVZ2akVpYVhGNDFzbFhCVHNkallmTXZFenc0aEFRZ0tTb203OEdJb1UwcHRMVXpvNllrSk1yX2VFQ1U4M2JtSXQ1TUpfMk12NVJIald0UGpJZUp4UzZzcGhhWVFjNFZhNXlDSHUxdzNOa25tb3JMUDVMQnZXTVRzaWx5S1BWNGtnbUxvVEdWcEVqQ0xQSGNWUl9ULUJLQ1pWd0cwdGF0ekJ4aC11dm5VY1I2VlBlZThLcmVyWDVkeHhBZXFNaE1UM1I1TlB4YlByemkxUFBrNmp5Q05GQzVfRjc0LW1SeVYtSDhZM1VacmlxSTZLZXlXNVJOT1JveTFoZEs2Sm1GMEc5NjlXdUVpZ3Zn?oc=5",
-   "date": "2026-11-24",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T21:38:19Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMinwFBVV95cUxObnJMS2x6TVFuVDdzeXFFTGdrSFVqcWN1SGNrcm9OYVh5Ml9oc2hiSE1uX3NLMXVrYmlsNEV1akNxZG9XWHB0Ylpjd19ZcWE1XzJkVTgyTnVxOExoMV9PTzNVQnVnZXIyRFo3ZGJ5T2RtVFhYMVhIa1hnemcyVHJuTHFKYnRrX2lkNjBlNl9wYWlzOXlyOG85eXkxNVRGc3c?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai Property Market Seen Rivaling Global Leaders: betterhomes Future Living Report 2026 - News and Statistics - IndexBox",
-   "text": " Dubai Property Market Seen Rivaling Global Leaders: betterhomes Future Living Report 2026 - News and Statistics &nbsp;&nbsp; IndexBox ",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObnJMS2x6TVFuVDdzeXFFTGdrSFVqcWN1SGNrcm9OYVh5Ml9oc2hiSE1uX3NLMXVrYmlsNEV1akNxZG9XWHB0Ylpjd19ZcWE1XzJkVTgyTnVxOExoMV9PTzNVQnVnZXIyRFo3ZGJ5T2RtVFhYMVhIa1hnemcyVHJuTHFKYnRrX2lkNjBlNl9wYWlzOXlyOG85eXkxNVRGc3c?oc=5",
-   "date": "2026-11-24",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T08:26:43Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjlZN1o0cXFBczFqVXc5VldOZEZ4Qy0zOTdxZ2FLcDQ0RjY3M0NSbXRlRzZmbnBQZmJzb2VBRkNBTnRUY3lzMXFMM2tHdXhZNWtwa1l4dTRURGlldk81dy1JTGNBbHVQZjVkR3Y4Rzd6TVc5TE9NaHNGalVmSjVzRHRoYnRtcHhhY21GREQyX0l0ajZWeThtMUhZd05KNVU5N3Rz?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "سوق العقارات في دبي ينافس أبرز الأسواق العالمية: تقرير betterhomes للعيش المستقبلي 2026 - الأخبار والإحصاءات - IndexBox",
-   "text": " سوق العقارات في دبي ينافس أبرز الأسواق العالمية: تقرير betterhomes للعيش المستقبلي 2026 - الأخبار والإحصاءات &nbsp;&nbsp; IndexBox ",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjlZN1o0cXFBczFqVXc5VldOZEZ4Qy0zOTdxZ2FLcDQ0RjY3M0NSbXRlRzZmbnBQZmJzb2VBRkNBTnRUY3lzMXFMM2tHdXhZNWtwa1l4dTRURGlldk81dy1JTGNBbHVQZjVkR3Y4Rzd6TVc5TE9NaHNGalVmSjVzRHRoYnRtcHhhY21GREQyX0l0ajZWeThtMUhZd05KNVU5N3Rz?oc=5",
-   "date": "2026-11-24",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-25T21:45:04Z"
   }
  ]
 }
