@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-23T06:07:42Z",
- "newThisRun": 1,
- "sourcesOk": 4,
+ "generatedAt": "2026-12-23T13:55:06Z",
+ "newThisRun": 3,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 32,
+  "youtube": 33,
   "reddit": 0,
-  "rss": 218
+  "rss": 217
  },
  "sources": [
   {
-   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Allsopp & Allsopp",
+   "ok": true,
+   "items": 9,
+   "error": null
   },
   {
-   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Driven Properties",
+   "ok": true,
+   "items": 2,
+   "error": null
   },
   {
    "source": "YouTube betterhomes",
@@ -28,10 +28,10 @@
    "error": null
   },
   {
-   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
+   "ok": true,
+   "items": 13,
+   "error": null
   },
   {
    "source": "r/dubai",
@@ -55,28 +55,73 @@
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 6,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 29,
+   "items": 28,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 17,
+   "items": 18,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMitgRBVV95cUxQOEIzSU1QRl9rNFZjU2FNUzdrbHZWdzBIWE9INnBsUnY3TnRvTktYOFk1Y1dRWmFWZE5xbDdQdVBBSkZWSk5uVnFpNjNrY0RyaTZVUnUtTjNTQWpBNE1uVGxlZEVUaTZYT3VNMEVrWlFpMW8wWXpDNTJGeW5jVHdpUlBpLUlLRlRDalFTSHRTWUFhMnNNWUhib1Z2bTA4N2dHT2ZWZ1VPR2ZrenRKUmxXYktJeFFuQTRuQUtuQmZTQUxCeGlxc1ZpNHdfU3Z0T1BxTlZZUFZTMnFVbVNSaWtoWVlrc0FpdFBaNXdLRVczNU43TTFPZnlWNzFKdkpab25iS1IwTXZJT0w2QVJpZ0Nheld6NWlyTFYxV0lMMTBvRlNCaXh4eVFxS1RPMkJGYk90LUloSjN5SkJ4aXBldGhqMWVfM3hvWjZPUkgzUXdsbDMwXzU0cUFITnJyNzZYQU9GWTBwUU92RjJUS2lxTk53UUcyNW1VbXRqS1lHOGZsckdmdmVtenRieFVSUHRrejdPTkVvcXoyczBqQUxfeUU3R2JMSVZabVI2bFJWLXZVY2tRS2NpcUxvbWI5M2dsRl9EdXEwc3VyU2RFYnZFWFJYc0hfd3Y3Q1pwNzVPNy1Lbk1scllDTDAwN2h6dWI0T2pNZUZmaUlkaTZtbzlJM2pQX1FzZ3BuWTNCcWlvcTVMTGl6SW5WcnRGb0MtaEVhY3BodkxuWGZURUFvcktlQUtMejZKekZxQQ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "7.3 مليار درهم مبيعات عقارات دبي التجارية في نوفمبر - صحيفة الخليج",
+   "text": " 7.3 مليار درهم مبيعات عقارات دبي التجارية في نوفمبر &nbsp;&nbsp; صحيفة الخليج ",
+   "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQOEIzSU1QRl9rNFZjU2FNUzdrbHZWdzBIWE9INnBsUnY3TnRvTktYOFk1Y1dRWmFWZE5xbDdQdVBBSkZWSk5uVnFpNjNrY0RyaTZVUnUtTjNTQWpBNE1uVGxlZEVUaTZYT3VNMEVrWlFpMW8wWXpDNTJGeW5jVHdpUlBpLUlLRlRDalFTSHRTWUFhMnNNWUhib1Z2bTA4N2dHT2ZWZ1VPR2ZrenRKUmxXYktJeFFuQTRuQUtuQmZTQUxCeGlxc1ZpNHdfU3Z0T1BxTlZZUFZTMnFVbVNSaWtoWVlrc0FpdFBaNXdLRVczNU43TTFPZnlWNzFKdkpab25iS1IwTXZJT0w2QVJpZ0Nheld6NWlyTFYxV0lMMTBvRlNCaXh4eVFxS1RPMkJGYk90LUloSjN5SkJ4aXBldGhqMWVfM3hvWjZPUkgzUXdsbDMwXzU0cUFITnJyNzZYQU9GWTBwUU92RjJUS2lxTk53UUcyNW1VbXRqS1lHOGZsckdmdmVtenRieFVSUHRrejdPTkVvcXoyczBqQUxfeUU3R2JMSVZabVI2bFJWLXZVY2tRS2NpcUxvbWI5M2dsRl9EdXEwc3VyU2RFYnZFWFJYc0hfd3Y3Q1pwNzVPNy1Lbk1scllDTDAwN2h6dWI0T2pNZUZmaUlkaTZtbzlJM2pQX1FzZ3BuWTNCcWlvcTVMTGl6SW5WcnRGb0MtaEVhY3BodkxuWGZURUFvcktlQUtMejZKekZxQQ?oc=5",
+   "date": "2026-12-23",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-23T13:55:06Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/new-projects/%d9%85%d9%8a%d8%ac%d9%88%d8%b1-%d8%aa%d8%b4%d8%aa%d8%b1%d9%8a-%d8%a3%d8%b1%d8%b6%d8%a7%d9%8b-%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%aa%d8%ac%d8%a7%d8%b1/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«ميجور» تشتري أرضاً لتطوير مشروع تجاري بـ245 مليون دولار في جميرا جاردن سيتي بدبي",
+   "text": "وقّعت شركة «ميجور ديفيلوبمنتس» Major Developments للتطوير العقاري اتفاقية لشراء قطعة أرض تجارية في منطقة جميرا جاردن سيتي بدبي، لتطوير&#8230;",
+   "url": "https://masdarak.com/new-projects/%d9%85%d9%8a%d8%ac%d9%88%d8%b1-%d8%aa%d8%b4%d8%aa%d8%b1%d9%8a-%d8%a3%d8%b1%d8%b6%d8%a7%d9%8b-%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%aa%d8%ac%d8%a7%d8%b1/",
+   "date": "2026-12-23",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-23T13:55:02Z"
+  },
+  {
+   "id": "yt:X1Rkt6r4YEI",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "Allsopp & Allsopp",
+   "title": "Buying in Jumeirah Golf Estates? Nearly Half of Homes Sell Off-Market | Dubai 2027",
+   "text": "“Nearly half of our houses that we transact on and sell are off-market.” If you're searching for a villa in Jumeirah Golf Estates on the portals alone, you could be missing out on what could be your dream home.\n\nAllsopp & Allsopp CEO Carl Allsopp sits down with Matthew Wilson, who has sold homes in Jumeirah Golf Estates for more than three years, for an inside look at one of Dubai's most popular family communities. Matthew shares why buyers have more choice right now, what's selling in Flame Tree, Lime Tree and Whispering Pines, and why families are using this moment to move up to their dream ",
+   "url": "https://www.youtube.com/watch?v=X1Rkt6r4YEI",
+   "date": "2026-12-23",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "53 views",
+   "firstSeenAt": "2026-12-23T13:54:37Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3VnVFF3bE1nZG1rLWdYUG5wVHR2WnJGbERPcC1YcnA5Y2hhdUQyY2NWUFVTd0JQTTk1eFpxOWpXOWZtclRTaTMyMjBOS0NveFJxdnI4V3JaYzRfWHpWODJGVmVXc3JONWc0ZlFZR0w0a3FfYTR4azdQeTljX3gybnVMcWduT2JQNy1Va3dSOEtpd1pBRzlRYTlBaF9TZ1pidHB2b09lU1VJNlY2enBnOS1rRjVveWxy0gHLAUFVX3lxTE13eHgyOWxvSS1ObXp5d0xwZWRZWDhVei1CaVpsRWZJSnd4MGtvUWUydlVvemFseUMxaHpPSHhQOW5lbWlWN29nUzFHMVN4ZXB1YktLQmV0a3FnZ1BCRjlOUEpjMHJxZzhGNHV0a1FoSmd5MXptakhzcE9XSE55WU9iTWZTLVI5eGZpN2xHTkNQSGUwYWEwcUpJQU9ESEx1Z3dTZGF0b3NLNjRpb3pZbHhEODB2Q0FjYkhoVHhYbi02dzFzQzNxVmtJUm1R?oc=5",
    "platform": "RSS",
@@ -3781,51 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-11-25T21:45:03Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d8%b3%d9%88%d9%8a%d8%af-%d8%a2%d9%86%d8%af-%d8%b3%d9%88%d9%8a%d8%af-%d8%aa%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d9%86-%d8%a8%d9%86%d9%83-%d8%a7%d9%84/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«سويد آند سويد» تحصل على تمويل من بنك الشارقة لتطوير مشروع «باي 360» في دبي",
-   "text": "حصلت شركة سويد آند سويد Sweid &#038; Sweid للتطوير والاستثمار العقاري على تسهيلات تمويلية إنشائية من بنك الشارقة، لتطوير مشروع&#8230;",
-   "url": "https://masdarak.com/projects-updates/%d8%b3%d9%88%d9%8a%d8%af-%d8%a2%d9%86%d8%af-%d8%b3%d9%88%d9%8a%d8%af-%d8%aa%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d9%86-%d8%a8%d9%86%d9%83-%d8%a7%d9%84/",
-   "date": "2026-11-25",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-25T21:45:03Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d8%b9%d8%b2%d9%8a%d8%b2%d9%8a-%d8%aa%d8%b4%d8%aa%d8%b1%d9%8a-10-%d8%ad%d9%81%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-%d8%a8%d8%a7%d9%88%d8%b1-%d8%a7%d9%84%d8%a3%d9%84%d9%85%d8%a7/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«عزيزي» تشتري 10 حفارات من «باور» الألمانية لمشاريعها في دبي",
-   "text": "وقّعت شركة عزيزي للتطوير العقاري اتفاقية بقيمة عدة ملايين من الدولارت مع شركة «باور إكويبمنت جلف» Bauer Equipment Gulf، التابعة&#8230;",
-   "url": "https://masdarak.com/business-news/%d8%b9%d8%b2%d9%8a%d8%b2%d9%8a-%d8%aa%d8%b4%d8%aa%d8%b1%d9%8a-10-%d8%ad%d9%81%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-%d8%a8%d8%a7%d9%88%d8%b1-%d8%a7%d9%84%d8%a3%d9%84%d9%85%d8%a7/",
-   "date": "2026-11-25",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-25T21:45:03Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMia0FVX3lxTE1aZm1GTUFPNGh2eFlFMnBodS1FYkM2NGw4WWQwUUU0V291UlJ5QjJvY0hVS3ltVUdUbFBQcEVZd053S1ZfT0k5dTQ0b3pOY3l0VTNiZHFCNzFvMlF5a20tV1Fna1VhcXE4eUtR?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "72 % من مشتري العقارات في الإمارات يستهدفون التملك للسكن - البيان",
-   "text": " 72 % من مشتري العقارات في الإمارات يستهدفون التملك للسكن &nbsp;&nbsp; البيان ",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aZm1GTUFPNGh2eFlFMnBodS1FYkM2NGw4WWQwUUU0V291UlJ5QjJvY0hVS3ltVUdUbFBQcEVZd053S1ZfT0k5dTQ0b3pOY3l0VTNiZHFCNzFvMlF5a20tV1Fna1VhcXE4eUtR?oc=5",
-   "date": "2026-11-24",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-22T14:10:02Z"
   }
  ]
 }
