@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T23:12:29Z",
- "newThisRun": 4,
- "sourcesOk": 7,
+ "generatedAt": "2026-12-23T06:07:42Z",
+ "newThisRun": 1,
+ "sourcesOk": 4,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 32,
@@ -10,16 +10,16 @@
  },
  "sources": [
   {
-   "source": "YouTube Allsopp & Allsopp",
-   "ok": true,
-   "items": 8,
-   "error": null
+   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube Driven Properties",
-   "ok": true,
-   "items": 2,
-   "error": null
+   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "YouTube betterhomes",
@@ -28,10 +28,10 @@
    "error": null
   },
   {
-   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
-   "ok": true,
-   "items": 13,
-   "error": null
+   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "r/dubai",
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/UAE",
@@ -58,10 +58,10 @@
    "error": "HTTP 429"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 8,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
@@ -72,11 +72,26 @@
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 27,
+   "items": 17,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3VnVFF3bE1nZG1rLWdYUG5wVHR2WnJGbERPcC1YcnA5Y2hhdUQyY2NWUFVTd0JQTTk1eFpxOWpXOWZtclRTaTMyMjBOS0NveFJxdnI4V3JaYzRfWHpWODJGVmVXc3JONWc0ZlFZR0w0a3FfYTR4azdQeTljX3gybnVMcWduT2JQNy1Va3dSOEtpd1pBRzlRYTlBaF9TZ1pidHB2b09lU1VJNlY2enBnOS1rRjVveWxy0gHLAUFVX3lxTE13eHgyOWxvSS1ObXp5d0xwZWRZWDhVei1CaVpsRWZJSnd4MGtvUWUydlVvemFseUMxaHpPSHhQOW5lbWlWN29nUzFHMVN4ZXB1YktLQmV0a3FnZ1BCRjlOUEpjMHJxZzhGNHV0a1FoSmd5MXptakhzcE9XSE55WU9iTWZTLVI5eGZpN2xHTkNQSGUwYWEwcUpJQU9ESEx1Z3dTZGF0b3NLNjRpb3pZbHhEODB2Q0FjYkhoVHhYbi02dzFzQzNxVmtJUm1R?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai property in 2027: Why delivery will matter more than promises - Gulf News",
+   "text": " Dubai property in 2027: Why delivery will matter more than promises &nbsp;&nbsp; Gulf News ",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3VnVFF3bE1nZG1rLWdYUG5wVHR2WnJGbERPcC1YcnA5Y2hhdUQyY2NWUFVTd0JQTTk1eFpxOWpXOWZtclRTaTMyMjBOS0NveFJxdnI4V3JaYzRfWHpWODJGVmVXc3JONWc0ZlFZR0w0a3FfYTR4azdQeTljX3gybnVMcWduT2JQNy1Va3dSOEtpd1pBRzlRYTlBaF9TZ1pidHB2b09lU1VJNlY2enBnOS1rRjVveWxy0gHLAUFVX3lxTE13eHgyOWxvSS1ObXp5d0xwZWRZWDhVei1CaVpsRWZJSnd4MGtvUWUydlVvemFseUMxaHpPSHhQOW5lbWlWN29nUzFHMVN4ZXB1YktLQmV0a3FnZ1BCRjlOUEpjMHJxZzhGNHV0a1FoSmd5MXptakhzcE9XSE55WU9iTWZTLVI5eGZpN2xHTkNQSGUwYWEwcUpJQU9ESEx1Z3dTZGF0b3NLNjRpb3pZbHhEODB2Q0FjYkhoVHhYbi02dzFzQzNxVmtJUm1R?oc=5",
+   "date": "2026-12-23",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-23T06:07:41Z"
+  },
   {
    "id": "rs:https://masdarak.com/real-estate-indicators/%d9%86%d8%a7%d9%8a%d8%aa-%d9%81%d8%b1%d8%a7%d9%86%d9%83-%d8%aa%d8%ae%d9%81%d8%b6-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa%d9%87%d8%a7-%d9%84%d9%86%d9%85%d9%88-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1/",
    "platform": "RSS",
@@ -3811,21 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-22T14:10:02Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMingVBVV95cUxOSDJjUzV2X1BOZThqWlh0ZHYtcmJiTzAxYUsyVXZrMGU4LWhXaVZHbkdvWVQ3N0c0ajdiOVNjWTFxOUF3WVJvYm5Ga25NR3VRNTMzcEtkbWVKNnlIUHBxMHlGMXZ5M3VxdHhza1JEOGhRZEs1YXh3M3dQem9OZ2x4TzFOTEVkbDlvV29SdmFCT1o0Q2VZTnFSQld3NE1Jb0YwQTZHUy1JN0lXNjVSLTNYTlhFY182MjFXN21PYXRDSnZvUXUtXzFJckdLbGVZNjhPc2tsUDRERmQxbGw3NERmZG5oQUVSeHlEekh6Nk5hc3Vyc3JES19QRTZNekFkUDZMTjN0eG9IdHBsaUF2dDR6WGhKTDVfdG9CNTduakNqYnpuWGJteWZad0hPd3B6THotMWYyZkNjUUo5Q2trX3p4U1Fhd0llRUQzZ2pHbU9KeGtCZVdOajJCY0x0aXlPZGY3cU10eFY4YXBKMjV1YWMtRWtYZ09kNjJ5b2tRNmJMeGhLb2pWcXQwWElfdkdCaF9McVA2ZHV5NUhWZ2RCb2F4UkFLUm9xTU5UUzJaQUZ1bVJjc2pKZlhEcGctZWUwd0dXaXNneFNNUDRHWnRqeWVMZHVZSThCanRtcFlPanljdVpZX0NCUFpMYzJFMTFxMEFoQnY4ZnVMd194RGFremZmZ0JQd3oyYTJmX3ZVNkFvV0pTTFJ4RjNGMVFjeUZsLWlZaHpHbUJxZlJFTkVmX3VtTU1CdmVDa0lOd1YtaWRqemRfQVI4QWdpLVQ0dkZ5eDNLeWRlZVc4RU8wM3JYYkxFd2ZzMWhScVgxVkNLa3U4MDBDR2VELUVyNGQ3ZEdJeENuLVlseElBUjF1eHlIai1OMTZ3NHUwa1hXNnF0N19n?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "الإمارات.. 72% من المشترين المحتملين للعقارات يخططون للتملك الشخصي - صحيفة الخليج",
-   "text": " الإمارات.. 72% من المشترين المحتملين للعقارات يخططون للتملك الشخصي &nbsp;&nbsp; صحيفة الخليج ",
-   "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxOSDJjUzV2X1BOZThqWlh0ZHYtcmJiTzAxYUsyVXZrMGU4LWhXaVZHbkdvWVQ3N0c0ajdiOVNjWTFxOUF3WVJvYm5Ga25NR3VRNTMzcEtkbWVKNnlIUHBxMHlGMXZ5M3VxdHhza1JEOGhRZEs1YXh3M3dQem9OZ2x4TzFOTEVkbDlvV29SdmFCT1o0Q2VZTnFSQld3NE1Jb0YwQTZHUy1JN0lXNjVSLTNYTlhFY182MjFXN21PYXRDSnZvUXUtXzFJckdLbGVZNjhPc2tsUDRERmQxbGw3NERmZG5oQUVSeHlEekh6Nk5hc3Vyc3JES19QRTZNekFkUDZMTjN0eG9IdHBsaUF2dDR6WGhKTDVfdG9CNTduakNqYnpuWGJteWZad0hPd3B6THotMWYyZkNjUUo5Q2trX3p4U1Fhd0llRUQzZ2pHbU9KeGtCZVdOajJCY0x0aXlPZGY3cU10eFY4YXBKMjV1YWMtRWtYZ09kNjJ5b2tRNmJMeGhLb2pWcXQwWElfdkdCaF9McVA2ZHV5NUhWZ2RCb2F4UkFLUm9xTU5UUzJaQUZ1bVJjc2pKZlhEcGctZWUwd0dXaXNneFNNUDRHWnRqeWVMZHVZSThCanRtcFlPanljdVpZX0NCUFpMYzJFMTFxMEFoQnY4ZnVMd194RGFremZmZ0JQd3oyYTJmX3ZVNkFvV0pTTFJ4RjNGMVFjeUZsLWlZaHpHbUJxZlJFTkVmX3VtTU1CdmVDa0lOd1YtaWRqemRfQVI4QWdpLVQ0dkZ5eDNLeWRlZVc4RU8wM3JYYkxFd2ZzMWhScVgxVkNLa3U4MDBDR2VELUVyNGQ3ZEdJeENuLVlseElBUjF1eHlIai1OMTZ3NHUwa1hXNnF0N19n?oc=5",
-   "date": "2026-11-24",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-16T08:38:17Z"
   }
  ]
 }
