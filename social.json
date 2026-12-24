@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T13:59:46Z",
- "newThisRun": 3,
+ "generatedAt": "2026-12-24T22:59:47Z",
+ "newThisRun": 2,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -60,13 +60,13 @@
   {
    "source": "المصدر العقاري",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 29,
+   "items": 28,
    "error": null
   },
   {
@@ -77,6 +77,36 @@
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/proptech/%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a-%d8%a7%d9%84%d8%ac%d8%b2%d8%a6%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "الاستثمار العقاري الجزئي في دبي .. ما عوائده وتكاليفه ومخاطره؟",
+   "text": "يتيح الاستثمار العقاري الجزئي للراغبين في دخول سوق العقارات في دبي بشكل خاص ودولة الإمارات بشكل عام شراء حصص في&#8230;",
+   "url": "https://masdarak.com/proptech/%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a-%d8%a7%d9%84%d8%ac%d8%b2%d8%a6%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
+   "date": "2026-12-24",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-24T22:59:46Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/real-estate-indicators/%d8%a5%d9%84%d9%89-%d8%a3%d9%8a%d9%86-%d9%88%d8%b5%d9%84%d8%aa-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a5%d9%8a%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d9%82%d9%82-%d9%88%d8%a7%d9%84%d9%81%d9%84/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "إلى أين وصلت أسعار إيجارات الشقق والفلل في دبي خلال نوفمبر 2026؟",
+   "text": "سجل سوق الإيجارات السكنية في دبي 49,231 عقد إيجار جديداً ومجدداً خلال نوفمبر 2026، وسط تراجع متوسط الإيجارات السنوية في&#8230;",
+   "url": "https://masdarak.com/real-estate-indicators/%d8%a5%d9%84%d9%89-%d8%a3%d9%8a%d9%86-%d9%88%d8%b5%d9%84%d8%aa-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a5%d9%8a%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d9%82%d9%82-%d9%88%d8%a7%d9%84%d9%81%d9%84/",
+   "date": "2026-12-24",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-24T22:59:46Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXo2UEJpTG5uYl9KUGdINnF4Y1czY0FUdXlMbVBTMktSRFdJUHRzbTY1X2ZkY1hmVlNlZ3hBRnpPZUIzOWc3ci0tS0NCMTBfcUVrcnNEMlA5aWlLaWVGTWp4WE5XX0paVi1abDRDVnNIYVB1YkNzWWJ6ck1KR1VYVUFTWEY?oc=5",
    "platform": "RSS",
@@ -3791,36 +3821,6 @@
    "title": "«موفي».. منصة رقمية جديدة لبيع وشراء العقارات في دبي تنطلق مطلع 2027",
    "text": "تستعد منصة «موفي» العقارية movi لإطلاق خدماتها رسمياً في دبي خلال الربع الأول من عام 2027، بعد دخولها المرحلة التجريبية&#8230;",
    "url": "https://masdarak.com/business-news/%d9%85%d9%88%d9%81%d9%8a-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%a8%d9%8a%d8%b9-%d9%88%d8%b4%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%b9/",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T08:26:42Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d8%a5%d8%b9%d9%85%d8%a7%d8%b1-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-7577-%d9%88%d8%ad%d8%af%d8%a9-%d8%b3%d9%83%d9%86%d9%8a%d8%a9-%d9%84%d9%80-38-%d8%a3%d9%84/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«إعمار» تخطط لتطوير 7,577 وحدة سكنية لـ 38 ألف نسمة في «ذا هايتس كانتري كلوب» بدبي",
-   "text": "تخطط شركة إعمار العقارية لتطوير 7,577 وحدة سكنية ضمن مشروع «ذا هايتس كانتري كلوب آند ويلنس» The Heights Country Club&#8230;",
-   "url": "https://masdarak.com/projects-updates/%d8%a5%d8%b9%d9%85%d8%a7%d8%b1-%d8%aa%d8%ae%d8%b7%d8%b7-%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-7577-%d9%88%d8%ad%d8%af%d8%a9-%d8%b3%d9%83%d9%86%d9%8a%d8%a9-%d9%84%d9%80-38-%d8%a3%d9%84/",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T08:26:42Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d9%88%d9%8a%d9%81%d8%b2-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d8%b7%d9%84%d9%82-%d9%87%d9%88%d9%8a%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%81/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«ويفز» العقارية تطلق هويتها الجديدة في دبي وتتوسع في خدمات الاستشارات",
-   "text": "أطلقت شركة «ويفز» WAVES، المتخصصة في الخدمات والاستشارات العقارية في دبي، هويتها المؤسسية الجديدة وتطوير نموذج أعمالها، مع التركيز على&#8230;",
-   "url": "https://masdarak.com/business-news/%d9%88%d9%8a%d9%81%d8%b2-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d8%b7%d9%84%d9%82-%d9%87%d9%88%d9%8a%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%81/",
    "date": "2026-11-26",
    "dateApprox": false,
    "language": "ar",
