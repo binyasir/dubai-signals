@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T06:13:58Z",
- "newThisRun": 0,
- "sourcesOk": 5,
+ "generatedAt": "2026-12-24T13:59:46Z",
+ "newThisRun": 3,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 33,
@@ -10,16 +10,16 @@
  },
  "sources": [
   {
-   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Allsopp & Allsopp",
+   "ok": true,
+   "items": 9,
+   "error": null
   },
   {
-   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Driven Properties",
+   "ok": true,
+   "items": 2,
+   "error": null
   },
   {
    "source": "YouTube betterhomes",
@@ -58,10 +58,10 @@
    "error": "HTTP 429"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 7,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
@@ -72,11 +72,56 @@
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 18,
+   "items": 17,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXo2UEJpTG5uYl9KUGdINnF4Y1czY0FUdXlMbVBTMktSRFdJUHRzbTY1X2ZkY1hmVlNlZ3hBRnpPZUIzOWc3ci0tS0NCMTBfcUVrcnNEMlA5aWlLaWVGTWp4WE5XX0paVi1abDRDVnNIYVB1YkNzWWJ6ck1KR1VYVUFTWEY?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai property market 2027: Six trends buyers and sellers should watch out for next year - Arabian Business",
+   "text": " Dubai property market 2027: Six trends buyers and sellers should watch out for next year &nbsp;&nbsp; Arabian Business ",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXo2UEJpTG5uYl9KUGdINnF4Y1czY0FUdXlMbVBTMktSRFdJUHRzbTY1X2ZkY1hmVlNlZ3hBRnpPZUIzOWc3ci0tS0NCMTBfcUVrcnNEMlA5aWlLaWVGTWp4WE5XX0paVi1abDRDVnNIYVB1YkNzWWJ6ck1KR1VYVUFTWEY?oc=5",
+   "date": "2026-12-24",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-24T13:59:46Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3JOSkdhcTAzQWpJaUhHRnVxMkVtdldBdXBKNHFiRUdCd05Sb3JVV0YySkZ4VDhLRlhJb1ZzYkd5dDV1SVVvaU9BaTd3SnNPdkc1SE8xVXZxSnY1amc4NTU4c3A5YmhUcXM2QWU4R2lKYWtRazZHeXYxTTJjSFpsRG9mbW9YQ1VPVnV2V0NNVllZVGVqZlUwMmlLb0fSAaQBQVVfeXFMT2cyUm5SRTdreHJWVDZEeWFpQTZyMWNDSGZTZkJFN3k0R2R1M2d3NFRXWVlQbHJVeHIwQjlxZjV4emtlaEoyTC1OM0ZiVXZfR3M4Zkp1WllEb0c4YzY1dzR3VWtKZEVmSUpMcTVUWnk2M2JDelJqZGhWREJxcDYyVXhma1hDSXlRb05ReTZkdXFwZ2NpLXZjNHRPc0RBQUJIeEc4SE4?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai property market: Key trends that will shape real estate in 2027 - Khaleej Times",
+   "text": " Dubai property market: Key trends that will shape real estate in 2027 &nbsp;&nbsp; Khaleej Times ",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3JOSkdhcTAzQWpJaUhHRnVxMkVtdldBdXBKNHFiRUdCd05Sb3JVV0YySkZ4VDhLRlhJb1ZzYkd5dDV1SVVvaU9BaTd3SnNPdkc1SE8xVXZxSnY1amc4NTU4c3A5YmhUcXM2QWU4R2lKYWtRazZHeXYxTTJjSFpsRG9mbW9YQ1VPVnV2V0NNVllZVGVqZlUwMmlLb0fSAaQBQVVfeXFMT2cyUm5SRTdreHJWVDZEeWFpQTZyMWNDSGZTZkJFN3k0R2R1M2d3NFRXWVlQbHJVeHIwQjlxZjV4emtlaEoyTC1OM0ZiVXZfR3M4Zkp1WllEb0c4YzY1dzR3VWtKZEVmSUpMcTVUWnk2M2JDelJqZGhWREJxcDYyVXhma1hDSXlRb05ReTZkdXFwZ2NpLXZjNHRPc0RBQUJIeEc4SE4?oc=5",
+   "date": "2026-12-24",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-24T13:59:46Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%af%d8%a7%d9%85%d8%a7%d9%83-%d8%aa%d8%b1%d8%b3%d9%8a-%d8%b9%d9%82%d9%88%d8%af-%d8%a5%d9%86%d8%b4%d8%a7%d8%a6%d9%8a%d8%a9-%d8%a8%d9%80-4-3-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«داماك» ترسي عقوداً إنشائية بـ 4.3 مليارات دولار وتسلم 8 آلاف وحدة خلال 2026",
+   "text": "أعلنت شركة داماك العقارية إرساء عقود إنشاءات تجاوزت قيمتها 4.3 مليارات دولار (15.8 مليار درهم) خلال عام 2026، بالتزامن مع&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%af%d8%a7%d9%85%d8%a7%d9%83-%d8%aa%d8%b1%d8%b3%d9%8a-%d8%b9%d9%82%d9%88%d8%af-%d8%a5%d9%86%d8%b4%d8%a7%d8%a6%d9%8a%d8%a9-%d8%a8%d9%80-4-3-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/",
+   "date": "2026-12-24",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-24T13:59:45Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMivwFBVV95cUxNVl9ITkxiSFlhT1dZSnE5UVpiX0xsbkExeGl0ZVpoN1cySFpwTFRoRzNjTzlBRFczZ1IxTkgtcUpLYWM0bzVBM3RUbDA4X0dkQlpMeWUzTlJlZkJ2WVh5bERPOW1naS1HQVE1bU1TSTZkbFhlWDVGYlNWbC15SlZQSGdLQTFMM3I3b2o4QUdhaG9nMHl1UUh0VEtsdFE0czVEZzRXcnBQOU94UUNKcFlQOWxkUEFyWjFBdXVyaDhrWQ?oc=5",
    "platform": "RSS",
@@ -3781,51 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-11-26T08:26:42Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMixwJBVV95cUxQeTFFMjg1VWdaRklIRUQwRHdjekZzcWRYa255cUw5MVpwLUVJVkE1Zk83OUcxQ0tfSTlDbzRyRUtsdmpEbjU4ZUhfOWhHMnYyZDF0MFVrNmx2bHRwRGZYWGNUMENDYTYzbDVfcjlaaWxsOHpJMmdDVnNrNEFkamg3Uk81UWM1dHVmQkJ3ZjlLYUV0T1kya09GYTU2WjM0TE56eTRtaWNUNkd2MXBnVmV5anExYWx3bWF4SnRTWkUyTTR3TUVHclc2alFJbDgxMjZoQzBFNjRaVDR4OFR0bVhBYUpDMTFDQWhER0xMQXZFNjhMOHIybklaSFpwbFNjWTdVNTBKQTNmYnlSeWpRVmVfNFFzSDJFUmJuUUhIZk1sWjRaRExITE9EWUx1dFBBWTAwdzc4Vm9NTllseHJLRkhPWnMwR0FZVE0?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property boom: Prices hit 4-year high, but 38,116 new homes could test demand - The Economic Times",
-   "text": " Dubai property boom: Prices hit 4-year high, but 38,116 new homes could test demand &nbsp;&nbsp; The Economic Times ",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQeTFFMjg1VWdaRklIRUQwRHdjekZzcWRYa255cUw5MVpwLUVJVkE1Zk83OUcxQ0tfSTlDbzRyRUtsdmpEbjU4ZUhfOWhHMnYyZDF0MFVrNmx2bHRwRGZYWGNUMENDYTYzbDVfcjlaaWxsOHpJMmdDVnNrNEFkamg3Uk81UWM1dHVmQkJ3ZjlLYUV0T1kya09GYTU2WjM0TE56eTRtaWNUNkd2MXBnVmV5anExYWx3bWF4SnRTWkUyTTR3TUVHclc2alFJbDgxMjZoQzBFNjRaVDR4OFR0bVhBYUpDMTFDQWhER0xMQXZFNjhMOHIybklaSFpwbFNjWTdVNTBKQTNmYnlSeWpRVmVfNFFzSDJFUmJuUUhIZk1sWjRaRExITE9EWUx1dFBBWTAwdzc4Vm9NTllseHJLRkhPWnMwR0FZVE0?oc=5",
-   "date": "2026-11-25",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-06T20:36:44Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRV95bFNRUk80cmtpZTJOdktsVzVXTGdtQ1F2X3o5R241OTJTdjRESG1zQ1BlekRQcGFmeUJ6eDByYTBfY0V1bjVnMmdydXRZelNBdXBqeFZmOGVmNUdOZkhuOUw4X1Y5eS1wT0w0V3oteGwwRmRBYU1tWl9QN0NxTnFUVzg5eFcyX3lCUUs5alc5cWRQWkFzbDVocDdIN010U2lzbl9uMk1jQzQ5NlFONXhLRTNlTEZWOEgyRTVDSDN2VHhJVkE4T3E0MmhVeUd4QThwSkZWWHZiYWpHbnlOdWNuRFJYRWhTLXl2WWJqaV9JUQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property boom: Prices hit 4-year high, but 38,116 new homes could test demand - The Economic Times",
-   "text": " Dubai property boom: Prices hit 4-year high, but 38,116 new homes could test demand &nbsp;&nbsp; The Economic Times ",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRV95bFNRUk80cmtpZTJOdktsVzVXTGdtQ1F2X3o5R241OTJTdjRESG1zQ1BlekRQcGFmeUJ6eDByYTBfY0V1bjVnMmdydXRZelNBdXBqeFZmOGVmNUdOZkhuOUw4X1Y5eS1wT0w0V3oteGwwRmRBYU1tWl9QN0NxTnFUVzg5eFcyX3lCUUs5alc5cWRQWkFzbDVocDdIN010U2lzbl9uMk1jQzQ5NlFONXhLRTNlTEZWOEgyRTVDSDN2VHhJVkE4T3E0MmhVeUd4QThwSkZWWHZiYWpHbnlOdWNuRFJYRWhTLXl2WWJqaV9JUQ?oc=5",
-   "date": "2026-11-25",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T08:26:43Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMidkFVX3lxTE1JUEoybDJZQzlZYW9JZ25YM2tMNlRzZkprUGdSZXhaZFF3eWJYQmJvcVVZNWdTMlFMQ3NyUEtNZ2tWZlQ0OG15N1ZNUVlQTGFra2V0elV5ZTl4NVFIZWhFLUxENTJIOWd6UnBMMnVJWGFvVGhHS3c?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property market could face price correction as buyer mix shifts, panel hears - Arabian Business",
-   "text": " Dubai property market could face price correction as buyer mix shifts, panel hears &nbsp;&nbsp; Arabian Business ",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JUEoybDJZQzlZYW9JZ25YM2tMNlRzZkprUGdSZXhaZFF3eWJYQmJvcVVZNWdTMlFMQ3NyUEtNZ2tWZlQ0OG15N1ZNUVlQTGFra2V0elV5ZTl4NVFIZWhFLUxENTJIOWd6UnBMMnVJWGFvVGhHS3c?oc=5",
-   "date": "2026-11-25",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-25T21:45:04Z"
   }
  ]
 }
