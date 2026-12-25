@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-25T06:11:45Z",
- "newThisRun": 0,
- "sourcesOk": 4,
+ "generatedAt": "2026-12-25T13:55:49Z",
+ "newThisRun": 2,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 33,
@@ -10,22 +10,22 @@
  },
  "sources": [
   {
-   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Allsopp & Allsopp",
+   "ok": true,
+   "items": 9,
+   "error": null
   },
   {
-   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Driven Properties",
+   "ok": true,
+   "items": 2,
+   "error": null
   },
   {
-   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes",
+   "ok": true,
+   "items": 7,
+   "error": null
   },
   {
    "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
@@ -72,11 +72,26 @@
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 17,
+   "items": 16,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanB5TXp1bjNla000T1dpc25xTmt3NXlfS3l0MkE5clR0dUdNemFvSFhLV2swemp6X0VCeEFmSmpiY04xaXhYSUNHMXRmNTZyRlJCRW81Sm5JWjFRMXc1TlpsU1Bjck5RekpYZllQWDZjUUJJdlo0V190b0luaHJYdG1UMl9wMkI2UGpmTlY5SF9TblMxMldxbmV3R1RKNl9fVTlORTBTcVIyTUE?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "6 trends that will shape Dubai real estate in 2027 - Construction Week Online",
+   "text": " 6 trends that will shape Dubai real estate in 2027 &nbsp;&nbsp; Construction Week Online ",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanB5TXp1bjNla000T1dpc25xTmt3NXlfS3l0MkE5clR0dUdNemFvSFhLV2swemp6X0VCeEFmSmpiY04xaXhYSUNHMXRmNTZyRlJCRW81Sm5JWjFRMXc1TlpsU1Bjck5RekpYZllQWDZjUUJJdlo0V190b0luaHJYdG1UMl9wMkI2UGpmTlY5SF9TblMxMldxbmV3R1RKNl9fVTlORTBTcVIyTUE?oc=5",
+   "date": "2026-12-25",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-25T13:55:49Z"
+  },
   {
    "id": "rs:https://masdarak.com/proptech/%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a-%d8%a7%d9%84%d8%ac%d8%b2%d8%a6%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
    "platform": "RSS",
@@ -1051,6 +1066,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-17T05:59:03Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSUFBQUUwSUZ0U2dCMWlNMDBtcDg4Mk1wbFY3OFAzVHBOMVB5a2NES3U0NXE5cEEwbWx6b2xRMjFCZmQyUWVXSlJWMVg3dEZsZVEySFAzUmt3T2J6QUpIaklmd0lHTDc1WFJIWWthMXNrMGZ5VnFuSjhqV2xCYVd5U3ZuWFdUUVRxYU5SWkZXOU9ud0R3QTdYSXFWa1VvMms0UjNpYU9TLUxseDdDWTBrenBaQ0Z5SllVLWl5d01Td2lra2g1MEw4RjhwSlI5b0djeXM5RUMtNTBzRGpwVjdBY1FGenQwU1R00gHuAUFVX3lxTE5WMldfX0lrMVpGNVljZ29PMGg4WmVpZEpHSGhFb3NsRWs2Wk16NVJkRHR0TlBNbjhTV1RaSWxEbHNyVUN6NzV2ZVRLZjNuZm1EVmdMZFp5cFlodjJnX2J3UWFaUW5PMnNRd3RKWkRUZzhOVUJsTTJVa2RZbXYwdjZGVEg4YlAwejVtTHlaX0VrRG9CblN2dTFLdG1OUjBxVGxwbDNVSVR3NDQ1SnZVNGhTVTY3d2N2X052b051T1haT2diR3pUTUFKa3V0OUYyNzY2UXk0S185Z3RNZWZWbW1zNUZ2RjFRSTcycHdHOUE?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 - The Manila Times",
+   "text": " Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 &nbsp;&nbsp; The Manila Times ",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSUFBQUUwSUZ0U2dCMWlNMDBtcDg4Mk1wbFY3OFAzVHBOMVB5a2NES3U0NXE5cEEwbWx6b2xRMjFCZmQyUWVXSlJWMVg3dEZsZVEySFAzUmt3T2J6QUpIaklmd0lHTDc1WFJIWWthMXNrMGZ5VnFuSjhqV2xCYVd5U3ZuWFdUUVRxYU5SWkZXOU9ud0R3QTdYSXFWa1VvMms0UjNpYU9TLUxseDdDWTBrenBaQ0Z5SllVLWl5d01Td2lra2g1MEw4RjhwSlI5b0djeXM5RUMtNTBzRGpwVjdBY1FGenQwU1R00gHuAUFVX3lxTE5WMldfX0lrMVpGNVljZ29PMGg4WmVpZEpHSGhFb3NsRWs2Wk16NVJkRHR0TlBNbjhTV1RaSWxEbHNyVUN6NzV2ZVRLZjNuZm1EVmdMZFp5cFlodjJnX2J3UWFaUW5PMnNRd3RKWkRUZzhOVUJsTTJVa2RZbXYwdjZGVEg4YlAwejVtTHlaX0VrRG9CblN2dTFLdG1OUjBxVGxwbDNVSVR3NDQ1SnZVNGhTVTY3d2N2X052b051T1haT2diR3pUTUFKa3V0OUYyNzY2UXk0S185Z3RNZWZWbW1zNUZ2RjFRSTcycHdHOUE?oc=5",
+   "date": "2026-12-16",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-25T13:55:49Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMickFVX3lxTE5hanFYMWt5ejVNckxsRndBU0wxZDBCY0E5bVVGUXhyR3J6SDRydmI0WXUzdUZrZkJmdUZBZk1rOGF5WHRlTTZ3UW9jVk11OWw4Q3E1X21iREVNVG9oaEFsRUkwR3I1N0dFel8tZVEzNjR2UQ?oc=5",
@@ -3791,36 +3821,6 @@
    "title": "«أميس» تستحوذ على قطعة أرض سابعة في دبي لتطوير مشروع سكني بـ 272 مليون دولار",
    "text": "أعلنت شركة أميس للتطوير العقاري AMIS Development استحواذها على قطعة أرض جديدة في منطقة «ديستريكت 11» District 11 بدبي، تمهيداً&#8230;",
    "url": "https://masdarak.com/business-news/%d8%a3%d9%85%d9%8a%d8%b3-%d8%aa%d8%b3%d8%aa%d8%ad%d9%88%d8%b0-%d8%b9%d9%84%d9%89-%d9%82%d8%b7%d8%b9%d8%a9-%d8%a3%d8%b1%d8%b6-%d8%b3%d8%a7%d8%a8%d8%b9%d8%a9-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a/",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T08:26:42Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/new-projects/%d8%a5%d9%8a%d9%85%d8%a7%d9%86-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9%d9%87%d8%a7-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a-%d8%a7%d9%84%d9%8019-%d9%81%d9%8a-%d8%af%d8%a8/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«إيمان» تطلق مشروعها العقاري الـ19 في دبي والأول في مجمع دبي للعلوم",
-   "text": "أطلقت شركة إيمان للتطوير العقاري Iman Developers مشروعها العقاري الـ19 في دبي، والأول لها في مجمع دبي للعلوم، تحت اسم&#8230;",
-   "url": "https://masdarak.com/new-projects/%d8%a5%d9%8a%d9%85%d8%a7%d9%86-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9%d9%87%d8%a7-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a-%d8%a7%d9%84%d9%8019-%d9%81%d9%8a-%d8%af%d8%a8/",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T08:26:42Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d9%85%d9%88%d9%81%d9%8a-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%a8%d9%8a%d8%b9-%d9%88%d8%b4%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%b9/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«موفي».. منصة رقمية جديدة لبيع وشراء العقارات في دبي تنطلق مطلع 2027",
-   "text": "تستعد منصة «موفي» العقارية movi لإطلاق خدماتها رسمياً في دبي خلال الربع الأول من عام 2027، بعد دخولها المرحلة التجريبية&#8230;",
-   "url": "https://masdarak.com/business-news/%d9%85%d9%88%d9%81%d9%8a-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%a8%d9%8a%d8%b9-%d9%88%d8%b4%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%b9/",
    "date": "2026-11-26",
    "dateApprox": false,
    "language": "ar",
