@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25T13:55:49Z",
- "newThisRun": 2,
+ "generatedAt": "2026-12-25T22:59:40Z",
+ "newThisRun": 1,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -58,15 +58,15 @@
    "error": "HTTP 429"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 6,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 28,
+   "items": 27,
    "error": null
   },
   {
@@ -77,6 +77,21 @@
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a5%d9%8a%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%a5%d8%ae%d8%b7/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "تعديلات على قانون الإيجارات في دبي.. إخطار المستأجر بالإخلاء قبل 3 أشهر",
+   "text": "أصدر صاحب السمو الشيخ محمد بن راشد آل مكتوم، نائب رئيس الدولة رئيس مجلس الوزراء، بصفته حاكماً لإمارة دبي، قانونين&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a5%d9%8a%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%a5%d8%ae%d8%b7/",
+   "date": "2026-12-25",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-25T22:59:39Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanB5TXp1bjNla000T1dpc25xTmt3NXlfS3l0MkE5clR0dUdNemFvSFhLV2swemp6X0VCeEFmSmpiY04xaXhYSUNHMXRmNTZyRlJCRW81Sm5JWjFRMXc1TlpsU1Bjck5RekpYZllQWDZjUUJJdlo0V190b0luaHJYdG1UMl9wMkI2UGpmTlY5SF9TblMxMldxbmV3R1RKNl9fVTlORTBTcVIyTUE?oc=5",
    "platform": "RSS",
@@ -3811,21 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-11-26T21:38:18Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d8%a3%d9%85%d9%8a%d8%b3-%d8%aa%d8%b3%d8%aa%d8%ad%d9%88%d8%b0-%d8%b9%d9%84%d9%89-%d9%82%d8%b7%d8%b9%d8%a9-%d8%a3%d8%b1%d8%b6-%d8%b3%d8%a7%d8%a8%d8%b9%d8%a9-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«أميس» تستحوذ على قطعة أرض سابعة في دبي لتطوير مشروع سكني بـ 272 مليون دولار",
-   "text": "أعلنت شركة أميس للتطوير العقاري AMIS Development استحواذها على قطعة أرض جديدة في منطقة «ديستريكت 11» District 11 بدبي، تمهيداً&#8230;",
-   "url": "https://masdarak.com/business-news/%d8%a3%d9%85%d9%8a%d8%b3-%d8%aa%d8%b3%d8%aa%d8%ad%d9%88%d8%b0-%d8%b9%d9%84%d9%89-%d9%82%d8%b7%d8%b9%d8%a9-%d8%a3%d8%b1%d8%b6-%d8%b3%d8%a7%d8%a8%d8%b9%d8%a9-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a/",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T08:26:42Z"
   }
  ]
 }
