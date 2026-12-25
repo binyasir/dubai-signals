@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T22:59:47Z",
- "newThisRun": 2,
- "sourcesOk": 7,
+ "generatedAt": "2026-12-25T06:11:45Z",
+ "newThisRun": 0,
+ "sourcesOk": 4,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 33,
@@ -10,22 +10,22 @@
  },
  "sources": [
   {
-   "source": "YouTube Allsopp & Allsopp",
-   "ok": true,
-   "items": 9,
-   "error": null
+   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube Driven Properties",
-   "ok": true,
-   "items": 2,
-   "error": null
+   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube betterhomes",
-   "ok": true,
-   "items": 7,
-   "error": null
+   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
@@ -58,10 +58,10 @@
    "error": "HTTP 429"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 6,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
