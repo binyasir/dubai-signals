@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T06:00:36Z",
+ "generatedAt": "2026-12-26T13:14:49Z",
  "newThisRun": 1,
- "sourcesOk": 4,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 33,
@@ -10,10 +10,10 @@
  },
  "sources": [
   {
-   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Allsopp & Allsopp",
+   "ok": true,
+   "items": 9,
+   "error": null
   },
   {
    "source": "YouTube Driven Properties",
@@ -22,16 +22,16 @@
    "error": null
   },
   {
-   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes",
+   "ok": true,
+   "items": 7,
+   "error": null
   },
   {
-   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
+   "ok": true,
+   "items": 13,
+   "error": null
   },
   {
    "source": "r/dubai",
@@ -72,11 +72,26 @@
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 16,
+   "items": 17,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi0wJBVV95cUxOay1tNmlpNG9PZlRCS2RFQlY1WnAwZXUzQkJsX00yVGxXQ2xqOGtoRTR5MVdqcmNGMG5IeXM5cUhFSDVfRDNzbXB4X3BxSVhJa3gxel9LT1pMWVpEZTd0c0thU0xuQ1Y1dmVqLVNiRHMwSHBSRUxLUHZJMlJsQW85MHlRQ3FiU3JSZHpXNGh4VmU0U0JDRXVvSUtGQ244aEdEOXBQNUxUSlFhUjAzVGtRT2ExZzl6OXQ5NXBMQjBFc0V2ZFdxWEpwV2k3T21FaGR0ZXZkTGsxUEt4WmlDX0JKOG95Nm5kaDNWdElLV0J6UElORUNZWVh3MlMxMU4zcGdUbFFaR184LVBXUjJsMEJSSXZMa0hFXzMyQUJyS2xnWTBVNFJ6aG9odXBNYXEycWRIb204Q0NoTDFfX3ljMjdlZ0ZYd29rX2t3ZUxzWlAzcnVwemc?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "قوانين الإيجار الجديدة في دبي: إنذار إخلاء مدته 3 أشهر - lovin.co",
+   "text": " قوانين الإيجار الجديدة في دبي: إنذار إخلاء مدته 3 أشهر &nbsp;&nbsp; lovin.co ",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOay1tNmlpNG9PZlRCS2RFQlY1WnAwZXUzQkJsX00yVGxXQ2xqOGtoRTR5MVdqcmNGMG5IeXM5cUhFSDVfRDNzbXB4X3BxSVhJa3gxel9LT1pMWVpEZTd0c0thU0xuQ1Y1dmVqLVNiRHMwSHBSRUxLUHZJMlJsQW85MHlRQ3FiU3JSZHpXNGh4VmU0U0JDRXVvSUtGQ244aEdEOXBQNUxUSlFhUjAzVGtRT2ExZzl6OXQ5NXBMQjBFc0V2ZFdxWEpwV2k3T21FaGR0ZXZkTGsxUEt4WmlDX0JKOG95Nm5kaDNWdElLV0J6UElORUNZWVh3MlMxMU4zcGdUbFFaR184LVBXUjJsMEJSSXZMa0hFXzMyQUJyS2xnWTBVNFJ6aG9odXBNYXEycWRIb204Q0NoTDFfX3ljMjdlZ0ZYd29rX2t3ZUxzWlAzcnVwemc?oc=5",
+   "date": "2026-12-26",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-26T13:14:49Z"
+  },
   {
    "id": "rs:https://masdarak.com/business-news/%d8%aa%d8%b9%d8%af%d9%8a%d9%84%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a5%d9%8a%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%a5%d8%ae%d8%b7/",
    "platform": "RSS",
@@ -3809,21 +3824,6 @@
    "date": "2026-11-26",
    "dateApprox": false,
    "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T21:38:18Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNU9obUUxMUtRM2d6T21uRmhTNFFmSEhFWEVpYVcyZGNQaGhIWFMzYzBqa3dJcm1tejUzSTJSdjh0VmJqSHlOaW9HQlZGczg5TVhOUUl2bGdhZExCVFZ6QXhQTlpfbnZHSjJ5am1hcmlPVDdOaERpOVRzQXlPREN2bC0wa1NLVTE5cTNyaG1tYXNPSFVQNFg2QXNqRWpMUnpQS0lvR0NxdHcxNEdZNUY2eHJ2MElGTFcxTENSeS12TVVWWm1ONDNZaVdtRk1LSkZm?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property buyers shift towards ready homes as under-construction sales decline - Prop News Time",
-   "text": " Dubai property buyers shift towards ready homes as under-construction sales decline &nbsp;&nbsp; Prop News Time ",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNU9obUUxMUtRM2d6T21uRmhTNFFmSEhFWEVpYVcyZGNQaGhIWFMzYzBqa3dJcm1tejUzSTJSdjh0VmJqSHlOaW9HQlZGczg5TVhOUUl2bGdhZExCVFZ6QXhQTlpfbnZHSjJ5am1hcmlPVDdOaERpOVRzQXlPREN2bC0wa1NLVTE5cTNyaG1tYXNPSFVQNFg2QXNqRWpMUnpQS0lvR0NxdHcxNEdZNUY2eHJ2MElGTFcxTENSeS12TVVWWm1ONDNZaVdtRk1LSkZm?oc=5",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-26T21:38:18Z"
   }
