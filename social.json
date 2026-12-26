@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-25T22:59:40Z",
+ "generatedAt": "2026-12-26T06:00:36Z",
  "newThisRun": 1,
- "sourcesOk": 7,
+ "sourcesOk": 4,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 33,
@@ -10,10 +10,10 @@
  },
  "sources": [
   {
-   "source": "YouTube Allsopp & Allsopp",
-   "ok": true,
-   "items": 9,
-   "error": null
+   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "YouTube Driven Properties",
@@ -22,16 +22,16 @@
    "error": null
   },
   {
-   "source": "YouTube betterhomes",
-   "ok": true,
-   "items": 7,
-   "error": null
+   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
-   "ok": true,
-   "items": 13,
-   "error": null
+   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "r/dubai",
@@ -58,15 +58,15 @@
    "error": "HTTP 429"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 6,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 27,
+   "items": 36,
    "error": null
   },
   {
@@ -1081,6 +1081,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-17T05:59:03Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUVaUXhFVUVDRzNUQThqMllXYmxVdjNTY3BaazJaNnNXSnJyTXhncEJqMzVScEg2a3FOVGpvajM5Y3dqV2ZqRWJudXlfcjB5NTJmVmdGOFNhTEpUQ1YyRnBsV2lBdTF0RVRzZ1pRRVZHTHQ1LWMxaUdjRjEtWHlGRVdNc1hDNGlINVNsLVUtci0yVEU0TDdmbEZSQ213MVhrLWNyU0lxTHl1a3ZjOXc?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 - Macau Business",
+   "text": " Exclusive Links reflects on 2026 and shares its outlook for Dubai property in 2027 &nbsp;&nbsp; Macau Business ",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUVaUXhFVUVDRzNUQThqMllXYmxVdjNTY3BaazJaNnNXSnJyTXhncEJqMzVScEg2a3FOVGpvajM5Y3dqV2ZqRWJudXlfcjB5NTJmVmdGOFNhTEpUQ1YyRnBsV2lBdTF0RVRzZ1pRRVZHTHQ1LWMxaUdjRjEtWHlGRVdNc1hDNGlINVNsLVUtci0yVEU0TDdmbEZSQ213MVhrLWNyU0lxTHl1a3ZjOXc?oc=5",
+   "date": "2026-12-16",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-26T06:00:36Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSUFBQUUwSUZ0U2dCMWlNMDBtcDg4Mk1wbFY3OFAzVHBOMVB5a2NES3U0NXE5cEEwbWx6b2xRMjFCZmQyUWVXSlJWMVg3dEZsZVEySFAzUmt3T2J6QUpIaklmd0lHTDc1WFJIWWthMXNrMGZ5VnFuSjhqV2xCYVd5U3ZuWFdUUVRxYU5SWkZXOU9ud0R3QTdYSXFWa1VvMms0UjNpYU9TLUxseDdDWTBrenBaQ0Z5SllVLWl5d01Td2lra2g1MEw4RjhwSlI5b0djeXM5RUMtNTBzRGpwVjdBY1FGenQwU1R00gHuAUFVX3lxTE5WMldfX0lrMVpGNVljZ29PMGg4WmVpZEpHSGhFb3NsRWs2Wk16NVJkRHR0TlBNbjhTV1RaSWxEbHNyVUN6NzV2ZVRLZjNuZm1EVmdMZFp5cFlodjJnX2J3UWFaUW5PMnNRd3RKWkRUZzhOVUJsTTJVa2RZbXYwdjZGVEg4YlAwejVtTHlaX0VrRG9CblN2dTFLdG1OUjBxVGxwbDNVSVR3NDQ1SnZVNGhTVTY3d2N2X052b051T1haT2diR3pUTUFKa3V0OUYyNzY2UXk0S185Z3RNZWZWbW1zNUZ2RjFRSTcycHdHOUE?oc=5",
@@ -3809,21 +3824,6 @@
    "date": "2026-11-26",
    "dateApprox": false,
    "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T21:38:18Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qQ3I3aE1uMjh1Z2xmbWRxY3dXTEItd0p4VDk3c2ppV3VwNG4tLUpOaFRsMmM5Y09TeUpNRDNwOUdXVk1rM0lmNDU2QWNjT0hWVUdR?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "UAE stock market and Dubai real estate index: Strong buy signals confirm the 2026 correction is ending | FXStreet - شبكة تواصل الإخبارية",
-   "text": " UAE stock market and Dubai real estate index: Strong buy signals confirm the 2026 correction is ending | FXStreet &nbsp;&nbsp; شبكة تواصل الإخبارية ",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qQ3I3aE1uMjh1Z2xmbWRxY3dXTEItd0p4VDk3c2ppV3VwNG4tLUpOaFRsMmM5Y09TeUpNRDNwOUdXVk1rM0lmNDU2QWNjT0hWVUdR?oc=5",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-11-26T21:38:18Z"
   }
