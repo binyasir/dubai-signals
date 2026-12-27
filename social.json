@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-27T05:52:49Z",
- "newThisRun": 0,
- "sourcesOk": 3,
+ "generatedAt": "2026-12-27T13:26:46Z",
+ "newThisRun": 2,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 33,
@@ -10,28 +10,28 @@
  },
  "sources": [
   {
-   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Allsopp & Allsopp",
+   "ok": true,
+   "items": 9,
+   "error": null
   },
   {
-   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Driven Properties",
+   "ok": true,
+   "items": 2,
+   "error": null
   },
   {
-   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes",
+   "ok": true,
+   "items": 6,
+   "error": null
   },
   {
-   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
+   "ok": true,
+   "items": 13,
+   "error": null
   },
   {
    "source": "r/dubai",
@@ -58,10 +58,10 @@
    "error": "HTTP 429"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 6,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
@@ -72,11 +72,41 @@
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 14,
+   "items": 16,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%b9%d8%b2%d9%8a%d8%b2%d9%8a-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d9%81%d9%86%d8%af%d9%82-%d9%85%d9%86-%d9%81%d8%a6%d8%a9-5-%d9%86%d8%ac%d9%88%d9%85/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«عزيزي» تعتزم افتتاح فندق من فئة 5 نجوم في «ريفييرا» بدبي منتصف 2028",
+   "text": "تعتزم شركة عزيزي للتطوير العقاري افتتاح فندق من فئة 5 نجوم ضمن مشروعها السكني «عزيزي ريفييرا» Azizi Riviera في منطقة&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%b9%d8%b2%d9%8a%d8%b2%d9%8a-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d9%81%d9%86%d8%af%d9%82-%d9%85%d9%86-%d9%81%d8%a6%d8%a9-5-%d9%86%d8%ac%d9%88%d9%85/",
+   "date": "2026-12-27",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-27T13:26:45Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMisgFBVV95cUxONnBkaHdNTTh1OFVaZG9YenRVRDBRVkdxUGZyVlA4ZnZDMzcxemEweERyUlZSM1RRZEt4WnhYZGk1enY0bXhFRHJvUFBQQjN1QlVpcVNQdU9IQkJoOEtiTnl5OXdaOVVoOW1zV0pES3Z4aUNodk0wdFNPc25lUnZzSHdCWGZUaVM1UXFsM0lJc3daeGlYM2hmc052YWl2M2dOdUh3N1F1MkxfYUppNGJRRTVR?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "W Capital Says New Tenancy Laws Strengthen Confidence In Dubai's Real Estate Market - Mena FN",
+   "text": " W Capital Says New Tenancy Laws Strengthen Confidence In Dubai's Real Estate Market &nbsp;&nbsp; Mena FN ",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnBkaHdNTTh1OFVaZG9YenRVRDBRVkdxUGZyVlA4ZnZDMzcxemEweERyUlZSM1RRZEt4WnhYZGk1enY0bXhFRHJvUFBQQjN1QlVpcVNQdU9IQkJoOEtiTnl5OXdaOVVoOW1zV0pES3Z4aUNodk0wdFNPc25lUnZzSHdCWGZUaVM1UXFsM0lJc3daeGlYM2hmc052YWl2M2dOdUh3N1F1MkxfYUppNGJRRTVR?oc=5",
+   "date": "2026-12-27",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-27T13:26:45Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi0wJBVV95cUxOay1tNmlpNG9PZlRCS2RFQlY1WnAwZXUzQkJsX00yVGxXQ2xqOGtoRTR5MVdqcmNGMG5IeXM5cUhFSDVfRDNzbXB4X3BxSVhJa3gxel9LT1pMWVpEZTd0c0thU0xuQ1Y1dmVqLVNiRHMwSHBSRUxLUHZJMlJsQW85MHlRQ3FiU3JSZHpXNGh4VmU0U0JDRXVvSUtGQ244aEdEOXBQNUxUSlFhUjAzVGtRT2ExZzl6OXQ5NXBMQjBFc0V2ZFdxWEpwV2k3T21FaGR0ZXZkTGsxUEt4WmlDX0JKOG95Nm5kaDNWdElLV0J6UElORUNZWVh3MlMxMU4zcGdUbFFaR184LVBXUjJsMEJSSXZMa0hFXzMyQUJyS2xnWTBVNFJ6aG9odXBNYXEycWRIb204Q0NoTDFfX3ljMjdlZ0ZYd29rX2t3ZUxzWlAzcnVwemc?oc=5",
    "platform": "RSS",
@@ -3791,36 +3821,6 @@
    "title": "إطلاق مشروع يحمل علامة «ميسوني» في جزر دبي بشقق تبدأ أسعارها من 749 ألف دولار",
    "text": "أعلنت شركة «تومورو وورلد بروبرتيز» Tomorrow World Properties المتخصصة بالتطوير العقاري، الإطلاق الرسمي لمشروع ذا باي إنتيريورز باي ميسوني The Bay&#8230;",
    "url": "https://masdarak.com/new-projects/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%8a%d8%ad%d9%85%d9%84-%d8%b9%d9%84%d8%a7%d9%85%d8%a9-%d9%85%d9%8a%d8%b3%d9%88%d9%86%d9%8a-%d9%81%d9%8a-%d8%ac%d8%b2%d8%b1/",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T21:38:18Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d9%86%d8%ae%d9%8a%d9%84-%d8%aa%d8%b1%d8%b3%d9%8a-%d8%b9%d9%82%d8%af-%d9%85%d9%82%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d8%a8%d9%80-381-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«نخيل» ترسي عقد مقاولات بـ 381 مليون دولار لبناء 176 فيلا في نخلة جبل علي بدبي",
-   "text": "أرست شركة نخيل، التابعة لدبي القابضة للعقارات، عقد مقاولات رئيسي بقيمة تتجاوز 381 مليون دولار (1.4 مليار درهم) على شركة&#8230;",
-   "url": "https://masdarak.com/projects-updates/%d9%86%d8%ae%d9%8a%d9%84-%d8%aa%d8%b1%d8%b3%d9%8a-%d8%b9%d9%82%d8%af-%d9%85%d9%82%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d8%a8%d9%80-381-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7/",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T21:38:18Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/new-projects/%d8%b1%d9%8a%d9%81-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9%d8%a7%d9%8b-%d8%b3%d9%83%d9%86%d9%8a%d8%a7%d9%8b-%d9%8a%d8%b6%d9%85-334-%d8%b4%d9%82-%d8%b3%d9%83%d9%86%d9%8a/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«ريف» تطلق مشروعاً سكنياً يضم 334 شقة سكنية بشرفات مبرّدة في منطقة «دبي لاند»",
-   "text": "أطلقت شركة ريف للتطوير العقاري الفاخر REEF Luxury Developments مشروعها السكني الجديد «ريف 995» REEF 995 في مجمع دبي لاند&#8230;",
-   "url": "https://masdarak.com/new-projects/%d8%b1%d9%8a%d9%81-%d8%aa%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9%d8%a7%d9%8b-%d8%b3%d9%83%d9%86%d9%8a%d8%a7%d9%8b-%d9%8a%d8%b6%d9%85-334-%d8%b4%d9%82-%d8%b3%d9%83%d9%86%d9%8a/",
    "date": "2026-11-26",
    "dateApprox": false,
    "language": "ar",
