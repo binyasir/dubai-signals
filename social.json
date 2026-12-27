@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T13:26:46Z",
- "newThisRun": 2,
+ "generatedAt": "2026-12-27T22:21:28Z",
+ "newThisRun": 1,
  "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "r/UAE",
@@ -58,15 +58,15 @@
    "error": "HTTP 429"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 6,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 35,
+   "items": 25,
    "error": null
   },
   {
@@ -77,6 +77,21 @@
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWtvYWF3T1g1bVBQa19jYlQ1M2VCLUZsckxKUHRlNGh0UUl3d1ZzUUxsX3JHcEZhblRHemlnYmVtS2IwRWkxMTlERWxncXVQZUpmOGFQNFNhbTBRSTNrLVZ4N2taTGFZNzZUV1dqNVJwbFptOFBBZGU2Q0lVNmkxWWkxTWxDdVA4TVl3Qk1nQzl2YU5tTFNzZ1F1RGtHYU05RE5xTjc2MVc5M2dDSFlfaVExYUZOUzdLQXpuNEpGV0NSMGhHRGFVQVkxb3hiM2lObUFUbkRkRlVsSWwt?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "W Capital says new tenancy laws strengthen confidence in Dubai’s real estate market - Zawya",
+   "text": " W Capital says new tenancy laws strengthen confidence in Dubai’s real estate market &nbsp;&nbsp; Zawya ",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWtvYWF3T1g1bVBQa19jYlQ1M2VCLUZsckxKUHRlNGh0UUl3d1ZzUUxsX3JHcEZhblRHemlnYmVtS2IwRWkxMTlERWxncXVQZUpmOGFQNFNhbTBRSTNrLVZ4N2taTGFZNzZUV1dqNVJwbFptOFBBZGU2Q0lVNmkxWWkxTWxDdVA4TVl3Qk1nQzl2YU5tTFNzZ1F1RGtHYU05RE5xTjc2MVc5M2dDSFlfaVExYUZOUzdLQXpuNEpGV0NSMGhHRGFVQVkxb3hiM2lObUFUbkRkRlVsSWwt?oc=5",
+   "date": "2026-12-27",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-27T22:21:28Z"
+  },
   {
    "id": "rs:https://masdarak.com/business-news/%d8%b9%d8%b2%d9%8a%d8%b2%d9%8a-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d9%81%d9%86%d8%af%d9%82-%d9%85%d9%86-%d9%81%d8%a6%d8%a9-5-%d9%86%d8%ac%d9%88%d9%85/",
    "platform": "RSS",
@@ -3806,21 +3821,6 @@
    "title": "«الغرير للتطوير» تجمع عملاءها مع المصممين المعماريين لمشاريعها العقارية في دبي",
    "text": "اعتمدت شركة الغرير للتطوير Al Ghurair Development نهجاً جديداً في بيع الوحدات السكنية، يقوم على إتاحة التواصل المباشر بين العملاء&#8230;",
    "url": "https://masdarak.com/business-news/%d8%a7%d9%84%d8%ba%d8%b1%d9%8a%d8%b1-%d9%84%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%aa%d8%ac%d9%85%d8%b9-%d8%b9%d9%85%d9%84%d8%a7%d8%a1%d9%87%d8%a7-%d9%85%d8%b9-%d8%a7%d9%84%d9%85%d8%b5/",
-   "date": "2026-11-26",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-26T21:38:18Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/new-projects/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%8a%d8%ad%d9%85%d9%84-%d8%b9%d9%84%d8%a7%d9%85%d8%a9-%d9%85%d9%8a%d8%b3%d9%88%d9%86%d9%8a-%d9%81%d9%8a-%d8%ac%d8%b2%d8%b1/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "إطلاق مشروع يحمل علامة «ميسوني» في جزر دبي بشقق تبدأ أسعارها من 749 ألف دولار",
-   "text": "أعلنت شركة «تومورو وورلد بروبرتيز» Tomorrow World Properties المتخصصة بالتطوير العقاري، الإطلاق الرسمي لمشروع ذا باي إنتيريورز باي ميسوني The Bay&#8230;",
-   "url": "https://masdarak.com/new-projects/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%8a%d8%ad%d9%85%d9%84-%d8%b9%d9%84%d8%a7%d9%85%d8%a9-%d9%85%d9%8a%d8%b3%d9%88%d9%86%d9%8a-%d9%81%d9%8a-%d8%ac%d8%b2%d8%b1/",
    "date": "2026-11-26",
    "dateApprox": false,
    "language": "ar",
