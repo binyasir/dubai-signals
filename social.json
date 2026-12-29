@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-28T22:33:17Z",
- "newThisRun": 13,
- "sourcesOk": 7,
+ "generatedAt": "2026-12-29T07:17:36Z",
+ "newThisRun": 2,
+ "sourcesOk": 3,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 31,
@@ -10,22 +10,22 @@
  },
  "sources": [
   {
-   "source": "YouTube Allsopp & Allsopp",
-   "ok": true,
-   "items": 9,
-   "error": null
+   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube Driven Properties",
-   "ok": true,
-   "items": 1,
-   "error": null
+   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube betterhomes",
-   "ok": true,
-   "items": 7,
-   "error": null
+   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
@@ -49,7 +49,7 @@
    "source": "r/UAE",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/expats",
@@ -58,25 +58,55 @@
    "error": "HTTP 429"
   },
   {
-   "source": "المصدر العقاري",
-   "ok": true,
-   "items": 8,
-   "error": null
+   "source": "https://masdarak.com/feed/",
+   "ok": false,
+   "items": 0,
+   "error": "URLError"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 24,
+   "items": 25,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 22,
+   "items": 16,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiugFBVV95cUxPdVdxZU1TOS1QX1pMcGxWY0VyVnh3VXhiZmoxaWY3ZE1odENja2NIRjc5RzVHSFlNT1R6V2hMbUJldXJZSXVhemtKV1dDNG1TdTZtNDVmSDdNX1JXTk9SYW44dmljZGFSUW96T29QRzhvS25lbnFWNFhpem1Wc1VnTDREZG1raDNhRG9zTnZrRGtlakt5WldndTkxT2Jmc284QjlkMmlPdlVJenhmZnBWZGJ5cDh2NEMteUE?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai real estate crackdown: 106 offices suspended, 1,228 warnings issued - Gulf Business",
+   "text": " Dubai real estate crackdown: 106 offices suspended, 1,228 warnings issued &nbsp;&nbsp; Gulf Business ",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdVdxZU1TOS1QX1pMcGxWY0VyVnh3VXhiZmoxaWY3ZE1odENja2NIRjc5RzVHSFlNT1R6V2hMbUJldXJZSXVhemtKV1dDNG1TdTZtNDVmSDdNX1JXTk9SYW44dmljZGFSUW96T29QRzhvS25lbnFWNFhpem1Wc1VnTDREZG1raDNhRG9zTnZrRGtlakt5WldndTkxT2Jmc284QjlkMmlPdlVJenhmZnBWZGJ5cDh2NEMteUE?oc=5",
+   "date": "2026-12-29",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-29T07:17:35Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTBzZ0w2bjR0aGdKMGxrbjFBZkVGOGxOSEhER2tZYUtyakM0UFE5b1Z3S2xwRkFZRVRKSGNLWW1DVm92QWR2YldGS21zU1FqbmxPRWxhRG9nVmR2UURPMEFxNGNQblhOa3U2SlEwT09OZGEzMW9tMnkxUkplb2JpVU9PZ2J5QVE?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "RAMRE opens new window on Dubai property - TradeArabia",
+   "text": " RAMRE opens new window on Dubai property &nbsp;&nbsp; TradeArabia ",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTBzZ0w2bjR0aGdKMGxrbjFBZkVGOGxOSEhER2tZYUtyakM0UFE5b1Z3S2xwRkFZRVRKSGNLWW1DVm92QWR2YldGS21zU1FqbmxPRWxhRG9nVmR2UURPMEFxNGNQblhOa3U2SlEwT09OZGEzMW9tMnkxUkplb2JpVU9PZ2J5QVE?oc=5",
+   "date": "2026-12-28",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-29T07:17:35Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTUVZQlVrQ1JLYkVFdHpiMDk0TndyNS1OVEJjQ0VwdlgxQXRlSzhkd3BwS2VSWTd0SU9vblhJWlNRMzZRdUFKU0toLWwzM25JR3JqYktHLUd1OElpR05IbWhnRVVtbGM0YmswWEh4TXJiVHJNSXI2czBfNjZmbmdhbEVGTjIta2UwdDNTY1dBRldJV0hhemVKdUFjM3NLYmRUcl9nM25Fa2RRWVdCM1QyV2VzYnFyMW1VWndGYjlERlVEdGU1NTA4Tjg2M3Y4UjZVVWtJQjJYRmJYOVc2?oc=5",
    "platform": "RSS",
@@ -3794,36 +3824,6 @@
    "date": "2026-11-28",
    "dateApprox": false,
    "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-11-28T20:10:25Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUI5VnBWWHV5RWh3dlFLcUFiYzltZ3ozbFJ0dzZNU1Y3WlcxemJKeC1WSHV3T29WSTc5QnFNSXRwa19EXzc5SFhoNkpFcnJtc0ZWdkhGQmZVMDZVcmRUZlJFSzYtRXpfbWk2VGJKLWRzWHpKMDE1bnRmUXVXeGJ2R2FWdHBRQ09WTHpCZVpvYUc2NmZSUnFDRm9kaEczcGp3YUJQdnpsdktWU0J0YzMxdFZpemhhbDFiSHNrR1NZODZJSkxCOUxyVE5yZ2IyZw?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai real estate sector recorded $3.6bn of transactions last week, including $21m apartment - Arabian Business",
-   "text": " Dubai real estate sector recorded $3.6bn of transactions last week, including $21m apartment &nbsp;&nbsp; Arabian Business ",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUI5VnBWWHV5RWh3dlFLcUFiYzltZ3ozbFJ0dzZNU1Y3WlcxemJKeC1WSHV3T29WSTc5QnFNSXRwa19EXzc5SFhoNkpFcnJtc0ZWdkhGQmZVMDZVcmRUZlJFSzYtRXpfbWk2VGJKLWRzWHpKMDE1bnRmUXVXeGJ2R2FWdHBRQ09WTHpCZVpvYUc2NmZSUnFDRm9kaEczcGp3YUJQdnpsdktWU0J0YzMxdFZpemhhbDFiSHNrR1NZODZJSkxCOUxyVE5yZ2IyZw?oc=5",
-   "date": "2026-11-28",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-11-28T20:10:25Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGJ0OS1RSkIwX2lxYlZYTlcwXzNWX2lOcnpQMF8tNXhoQnA5ZlZ1YnVSVjNSVTNOREZwZGRxTWozWXdPQ0NrNW83aGUwRHNEY3VPcFJNdFl6X3dPckJkOHpLWG1ubklxTUJLLXlHejFsWDZYWUc0VkZudzhWNE5HZTFCNnlHRmJ5X2c1N1ktTmF0ODBXc2NkNmVVUTk3SmNxTWtEQklURTBFWUhMWEY0Z3lZUUx5UzBoQ0IxdWhQTDUwRWlOamtoN2JvVDM0NUF5V3BOckZ2ZlI?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "ACICO Industries sells Dubai property for AED 170 million, expects AED 45.1 million profit - PropNewsTime",
-   "text": " ACICO Industries sells Dubai property for AED 170 million, expects AED 45.1 million profit &nbsp;&nbsp; PropNewsTime ",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGJ0OS1RSkIwX2lxYlZYTlcwXzNWX2lOcnpQMF8tNXhoQnA5ZlZ1YnVSVjNSVTNOREZwZGRxTWozWXdPQ0NrNW83aGUwRHNEY3VPcFJNdFl6X3dPckJkOHpLWG1ubklxTUJLLXlHejFsWDZYWUc0VkZudzhWNE5HZTFCNnlHRmJ5X2c1N1ktTmF0ODBXc2NkNmVVUTk3SmNxTWtEQklURTBFWUhMWEY0Z3lZUUx5UzBoQ0IxdWhQTDUwRWlOamtoN2JvVDM0NUF5V3BOckZ2ZlI?oc=5",
-   "date": "2026-11-28",
-   "dateApprox": false,
-   "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-11-28T20:10:25Z"
   }
