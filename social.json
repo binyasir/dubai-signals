@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-30T06:38:27Z",
- "newThisRun": 2,
- "sourcesOk": 3,
+ "generatedAt": "2026-12-30T23:40:07Z",
+ "newThisRun": 4,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 31,
+  "youtube": 32,
   "reddit": 0,
-  "rss": 219
+  "rss": 218
  },
  "sources": [
   {
-   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Allsopp & Allsopp",
+   "ok": true,
+   "items": 9,
+   "error": null
   },
   {
-   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Driven Properties",
+   "ok": true,
+   "items": 1,
+   "error": null
   },
   {
-   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes",
+   "ok": true,
+   "items": 7,
+   "error": null
   },
   {
-   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
+   "ok": true,
+   "items": 13,
+   "error": null
   },
   {
    "source": "r/dubai",
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "source": "r/UAE",
@@ -55,28 +55,73 @@
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 7,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 25,
+   "items": 26,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 21,
+   "items": 20,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWHEzRmFLaTlaZGFiX2x0UnhJT0FUbHFiT0NyV1VUdF9NUUxWSEpkQWxpbWduRzhwVHNDU3BiSW9xcFpHR2RtSzJXME04NmZSWlUzRFpPX3NjWjhOUFB4djA2Qy00cDBuYm5SNGJibFFkVEZ5QUR6c3g3bGZQTG16a3MtTFhfT3k2SnZsaVg2bWRJRl92NXhmcmtreGRzWkM3WEcxdjRBNHV2R3R6RmhQWU1ucTNNZXV4cmlhM3ZfNmFVcjdGSFd2TXY4VDR4RTk3NlRCQdIB2gFBVV95cUxPM1V4WkU1QVdBVHFWeGNEZ3pONjR4VWNzbDNNTTRKeXBDRzVvXzZaTXM4bGVKcTRBRlRIdlhnd3BpUl8wWHhiWVJhQnYyeDRobDREN0V6MHlsU1dYNENVUGJfUmNwWmZnNmxDVHcxbl93S0dpWEQ3WkpCbWdoLXpuU0FoRzM2QVF5Ny1wd0xyRFg2UTNRYlp6Qk82eTV1VEgtR0twS3RQVFRVOVdvdklFa25mZ1VyRUl0eEZib0g5SF9tTlhHa25BZlFpMVhjMmYzSVhUV1JsTFR5Zw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "What Is The New Digital Service That Gives Dubai Property Investors Residency In Just 5 Mins? - Curly Tales",
+   "text": " What Is The New Digital Service That Gives Dubai Property Investors Residency In Just 5 Mins? &nbsp;&nbsp; Curly Tales ",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWHEzRmFLaTlaZGFiX2x0UnhJT0FUbHFiT0NyV1VUdF9NUUxWSEpkQWxpbWduRzhwVHNDU3BiSW9xcFpHR2RtSzJXME04NmZSWlUzRFpPX3NjWjhOUFB4djA2Qy00cDBuYm5SNGJibFFkVEZ5QUR6c3g3bGZQTG16a3MtTFhfT3k2SnZsaVg2bWRJRl92NXhmcmtreGRzWkM3WEcxdjRBNHV2R3R6RmhQWU1ucTNNZXV4cmlhM3ZfNmFVcjdGSFd2TXY4VDR4RTk3NlRCQdIB2gFBVV95cUxPM1V4WkU1QVdBVHFWeGNEZ3pONjR4VWNzbDNNTTRKeXBDRzVvXzZaTXM4bGVKcTRBRlRIdlhnd3BpUl8wWHhiWVJhQnYyeDRobDREN0V6MHlsU1dYNENVUGJfUmNwWmZnNmxDVHcxbl93S0dpWEQ3WkpCbWdoLXpuU0FoRzM2QVF5Ny1wd0xyRFg2UTNRYlp6Qk82eTV1VEgtR0twS3RQVFRVOVdvdklFa25mZ1VyRUl0eEZib0g5SF9tTlhHa25BZlFpMVhjMmYzSVhUV1JsTFR5Zw?oc=5",
+   "date": "2026-12-30",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-30T23:40:06Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUlY0ZXFNYklJeUdKR3dhajFQMmh2YlllSnp3UmxHOWlOYkc3U0xfVzF4Rk96bTdJS1kzVWlSWEExMlhfVmdJaU1TWWcwTjJPM00zMWlTdW1WcVFNRHRtR0Rnem5WYlVhRlBMSElCLVNoT3pXd21qUjEtMEFBQl9mVUxfR1lGRlhUTTBYOFJrWTVCRHJGTjg3RG85LUp1dUlISUFrSjViR29EdUk?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "New Initiative To Train 100 Emiratis For Careers In Dubai's Real Estate Sector - MenaFN",
+   "text": " New Initiative To Train 100 Emiratis For Careers In Dubai's Real Estate Sector &nbsp;&nbsp; MenaFN ",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUlY0ZXFNYklJeUdKR3dhajFQMmh2YlllSnp3UmxHOWlOYkc3U0xfVzF4Rk96bTdJS1kzVWlSWEExMlhfVmdJaU1TWWcwTjJPM00zMWlTdW1WcVFNRHRtR0Rnem5WYlVhRlBMSElCLVNoT3pXd21qUjEtMEFBQl9mVUxfR1lGRlhUTTBYOFJrWTVCRHJGTjg3RG85LUp1dUlISUFrSjViR29EdUk?oc=5",
+   "date": "2026-12-30",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-30T23:40:06Z"
+  },
+  {
+   "id": "yt:vJ2g9Gozu5o",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "betterhomes Abu Dhabi | Real Estate Agency",
+   "title": "2026 in Abu Dhabi Real Estate: A Year in Review with Nada Osman | betterhomes",
+   "text": "2026 was unpredictable. It was also a good year.\n\nNada Osman, Director of betterhomes Abu Dhabi, looks back on what changed in the property market, the questions buyers keep asking, and the team behind the year.\n\nShe also shares what 30 years in Abu Dhabi means to her, and what she is looking forward to in 2027.\n\nTo our clients, thank you for choosing us. Happy New Year from all of us at betterhomes Abu Dhabi.\n\nChapters\n0:00 Introduction\n0:26 2026 in one word\n0:41 What changed most in Abu Dhabi's property market\n1:09 What buyers are asking right now\n1:32 A moment to remember\n1:59 What makes Na",
+   "url": "https://www.youtube.com/watch?v=vJ2g9Gozu5o",
+   "date": "2026-12-30",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "44 views",
+   "firstSeenAt": "2026-12-30T23:39:33Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWDhITFlaZHdET3VZQnhHWDBBeW0xTGo4MW1FVWE1cEdGa1AwM3FES05qWWdwdkxuVVhLWDNPUnpLVkJRUlRXWEEyVGlfWWNiX0ZaSzdrX3oxQkR3NGJPWUM3QzhBa3pzVTVlNVdzbjlkQkdWamNvNkpXR1VyMlBPcEVudUI2a0xQbFVpSjhUM09SUDF2Q2VrVEU5aUVNOHpvQW9KY0pYZnRYWFk?oc=5",
    "platform": "RSS",
@@ -91,6 +136,21 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-12-30T06:38:27Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMizAVBVV95cUxQdkEzWEw1T2FOVm1NZUlkOFBCOU56VFZYb19EYkhDNWlFTXM3QkZJeDhXMU1vSnozN19kb0wxUFpMQmRmNnV4VjlTVmN4c1hKYWduZC1hX2tuVlJYTkFXaDg4a3UwSEd3Rm9TQ1NFM2FmcjA0XzBZWTV4a0NmSndDNEVHMlcyTnlRaF8yRF9PUFhyTE8tSWYzRTExYW8tNXpuaF9ZTWZnYzF6enNoZFpZWnpJd2Nxa0R6d1pVSTViTlZGbzVJcHVZbV8tNkhjNWhaOWVxVmlvOElaYnRKXzNRZmtVWVFQbUltZ2I4eUEtZ3ZYeGdsaEF3UFJ1WThkZmtmY0JaUkZlOHQ2RHBVcGF3RUNCenBEdElpWmVrakJya0JzUFhJYzJ3TjV5TjhfNTZhSzlsY2NuSnI5WmdVSnJzTHF6dG01TjQ1Rkl6YWc5c2NXTGpLQmM5WllCWm5rTW91Z2xaV1QwMHNQOFFkZk1VQktKaFh5Tmdtd0h6NU9leVJzODg1b3ktV3RqdjF0SmszSDlvZzBjT19pRG5HSVVqRlpXWjNzYWhtSmRyMWpPNGhtTEtyMWJobHVTMmNhTmF0ZDJTOXNlb0lSVkFOYzRZYWMtVE0zb0VhRGZ1dVZvQmxMS2tCQ3Q0ODVPcV95QTVHVkExTTRLU2hCZWhkbTNLbGZWZndzSXJUb0ROYnl0dS01aTVZbjNkUDBBNGVQZnJvamE0M3hzbk9ka2ZxM2UyOWdoS0RhRDR1NnF5OG95VGVsMU5RWkxiTzhrb2Y0WktEZ05hT0M5YjRqRFdLV2xqUGdqOGgySHhseHozR2htQzBUZWp1OTk0MFBYeTJKdEQ1TFI4c1VydGdhUDQ0Z0Z2ZW9BWnNEVlNOQWlZekV1TDE5Mld2ZjZzVGNEdnU1eUNNb2F4NV9MaGZhWDdQYkRXb29ZSjl5c3lielBuSg?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "اعتباراً من يناير.. أبوظبي تربط زيادات الإيجارات بمؤشر العقارات المماثلة - صحيفة الخليج",
+   "text": " اعتباراً من يناير.. أبوظبي تربط زيادات الإيجارات بمؤشر العقارات المماثلة &nbsp;&nbsp; صحيفة الخليج ",
+   "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxQdkEzWEw1T2FOVm1NZUlkOFBCOU56VFZYb19EYkhDNWlFTXM3QkZJeDhXMU1vSnozN19kb0wxUFpMQmRmNnV4VjlTVmN4c1hKYWduZC1hX2tuVlJYTkFXaDg4a3UwSEd3Rm9TQ1NFM2FmcjA0XzBZWTV4a0NmSndDNEVHMlcyTnlRaF8yRF9PUFhyTE8tSWYzRTExYW8tNXpuaF9ZTWZnYzF6enNoZFpZWnpJd2Nxa0R6d1pVSTViTlZGbzVJcHVZbV8tNkhjNWhaOWVxVmlvOElaYnRKXzNRZmtVWVFQbUltZ2I4eUEtZ3ZYeGdsaEF3UFJ1WThkZmtmY0JaUkZlOHQ2RHBVcGF3RUNCenBEdElpWmVrakJya0JzUFhJYzJ3TjV5TjhfNTZhSzlsY2NuSnI5WmdVSnJzTHF6dG01TjQ1Rkl6YWc5c2NXTGpLQmM5WllCWm5rTW91Z2xaV1QwMHNQOFFkZk1VQktKaFh5Tmdtd0h6NU9leVJzODg1b3ktV3RqdjF0SmszSDlvZzBjT19pRG5HSVVqRlpXWjNzYWhtSmRyMWpPNGhtTEtyMWJobHVTMmNhTmF0ZDJTOXNlb0lSVkFOYzRZYWMtVE0zb0VhRGZ1dVZvQmxMS2tCQ3Q0ODVPcV95QTVHVkExTTRLU2hCZWhkbTNLbGZWZndzSXJUb0ROYnl0dS01aTVZbjNkUDBBNGVQZnJvamE0M3hzbk9ka2ZxM2UyOWdoS0RhRDR1NnF5OG95VGVsMU5RWkxiTzhrb2Y0WktEZ05hT0M5YjRqRFdLV2xqUGdqOGgySHhseHozR2htQzBUZWp1OTk0MFBYeTJKdEQ1TFI4c1VydGdhUDQ0Z0Z2ZW9BWnNEVlNOQWlZekV1TDE5Mld2ZjZzVGNEdnU1eUNNb2F4NV9MaGZhWDdQYkRXb29ZSjl5c3lielBuSg?oc=5",
+   "date": "2026-12-29",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-30T23:40:07Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMirgFBVV95cUxNdC1Ed3JFaDNDNmE5SG9DQzZmcjBZWC1XcEVMTDBuVGg1Zk5BTnpsM2ctajJBODBJaTVySzYwUjJndlhraHdmekdhaGREWEtoMTFtOXZmUGRNUlJSLWxUTVQxWkNTajlVbnl6S0VFM0RxYTdfRUU4WkRIWVg4NzF2ZUVlRktnazcxTjlrczFfcUlCVjZCN01odE56Rjc2YzN1YjJROFYwNXdXX1ZiY2fSAcABQVVfeXFMTW9MZFhXZ1h3WGoyMEhrTGZ6djkxa0x4VlBESUUtNXVzMVE2YkFxZlh3WmgzaWdnSUV1Z0dWWXdSb0VST09SMjNSVi1GXzc4c01LVElUd2NYeUJfQlktMklmaXpaN19KV2dsdnRQSGQzQ3pkVnZaMmFvdnZfRVYxa0xxazJGOWd2ZXVpUGVyRk5kb2xCMWlQa25YcU13UFdYTDNuTTE4VWhjTmhwNUZaMnVBUDVTREhieVRUQTdvTmkw?oc=5",
@@ -3766,66 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-02T02:44:12Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiywFBVV95cUxPTjdiSjdFdjBmSHFSN21haEIzMl90SHF2SXNKTHdmOW40QnpjUzVBVFlUMnhWY2x3SG1CWUx6RnVBZ1hQOU0tNEhoWEktbGc5N2t1ZHA4Zm1SVFhET0I2N08wdTVfOFNzdkZveG0zaVZBV1BCR05OcmR4OFZPT3N5Wk5vLVZHd3B6by02X2liSFVLVGpvRmhyTV9UblBYNVl1eTRpVjVfMmVRZmY4alRoRXFiV0tQSWdDQkxENzFPVkxkYmV0c1VNakN1TQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Beyond the Sale: World Realty Congress 2026 to Explore the Future of Dubai's Real Estate Sector - Biz Today",
-   "text": " Beyond the Sale: World Realty Congress 2026 to Explore the Future of Dubai's Real Estate Sector &nbsp;&nbsp; Biz Today ",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTjdiSjdFdjBmSHFSN21haEIzMl90SHF2SXNKTHdmOW40QnpjUzVBVFlUMnhWY2x3SG1CWUx6RnVBZ1hQOU0tNEhoWEktbGc5N2t1ZHA4Zm1SVFhET0I2N08wdTVfOFNzdkZveG0zaVZBV1BCR05OcmR4OFZPT3N5Wk5vLVZHd3B6by02X2liSFVLVGpvRmhyTV9UblBYNVl1eTRpVjVfMmVRZmY4alRoRXFiV0tQSWdDQkxENzFPVkxkYmV0c1VNakN1TQ?oc=5",
-   "date": "2026-11-30",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-01T02:17:07Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzY4akVPOVhZVThENmp1bTEtVDlSWlB6U3pTc2p0R1d4V21TcHZIbG1BaW5WbVdWMG1JZzRLOFk5dlBBRHVOZnVjLUhXMk95RzVUNEhkZXNxbnhUSnVBZDNnSDhkUURwLUJWa0c1RDRRNTNVODdKY3ZDV0s0QndNcHlDZHRBNDR0Y1o2cUZWbTJPZm9BX1JTWWZ2cllxalZQQVpKT0pFMlZULTR0SDYtVzVUWQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Scintilla Network Launches $1 Billion Tokenized Real Estate Revenue Project in Dubai - FF News",
-   "text": " Scintilla Network Launches $1 Billion Tokenized Real Estate Revenue Project in Dubai &nbsp;&nbsp; FF News ",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzY4akVPOVhZVThENmp1bTEtVDlSWlB6U3pTc2p0R1d4V21TcHZIbG1BaW5WbVdWMG1JZzRLOFk5dlBBRHVOZnVjLUhXMk95RzVUNEhkZXNxbnhUSnVBZDNnSDhkUURwLUJWa0c1RDRRNTNVODdKY3ZDV0s0QndNcHlDZHRBNDR0Y1o2cUZWbTJPZm9BX1JTWWZ2cllxalZQQVpKT0pFMlZULTR0SDYtVzVUWQ?oc=5",
-   "date": "2026-11-30",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-01T02:17:07Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUEdqc2syR0NPTUxJZ3F3dmJPaF95VTZqQ3JkYWIzc0VHYnZINVIzdGl4endHR2RvUndqU2h0V1E1TDFhTW1CbzloRDc3blVYWXpZOHhPZW8tMFVKbEItMzFYSHBmRXQ1a25ZMGFoVTRadjNQRE5FTUVXOWRPTkxYWGJNSXo2MTBtaGZnTEJ4cnRoYlhldHlTY1MySVRnX2xUSG5VQmgteS1xRlFIMnYybXhFcmV0MmYwZF9hWGl2am1wMUtBTDlpVw?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property prices and rents fall as 34,000 more homes set for delivery by year-end - Arabian Business",
-   "text": " Dubai property prices and rents fall as 34,000 more homes set for delivery by year-end &nbsp;&nbsp; Arabian Business ",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUEdqc2syR0NPTUxJZ3F3dmJPaF95VTZqQ3JkYWIzc0VHYnZINVIzdGl4endHR2RvUndqU2h0V1E1TDFhTW1CbzloRDc3blVYWXpZOHhPZW8tMFVKbEItMzFYSHBmRXQ1a25ZMGFoVTRadjNQRE5FTUVXOWRPTkxYWGJNSXo2MTBtaGZnTEJ4cnRoYlhldHlTY1MySVRnX2xUSG5VQmgteS1xRlFIMnYybXhFcmV0MmYwZF9hWGl2am1wMUtBTDlpVw?oc=5",
-   "date": "2026-11-30",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-01T02:17:07Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMigwVBVV95cUxQU2w4R1hjQUgzSHRlZVljWlBJa2xQVzZuRG5NcDFCb1VkZWE3ck5xcEZBRXVRMHN5MDB4MEl6dlFkNmtCeHdYYVdIM05RY1g2eHJNWWk1ZkZoWmZVRUNHbG1SVXZBQjFkLTJaMG5PYmxMemc1SGhEb2kwWlI2dFhUMU1BU3BxT3JqUG8xQ2VkX25acjBxcFR2dFhsY2hvLXdQdVBOem53SmkwQlhubThORWkzdG5Fdkt4TkZlZEphR0M4ZGI4QzhXUWdtV2lOcEtqa0VNN29nWE1yLVdoa0drZFlBOHVoTFdoZEcta3BCNWk2X2pVSzhxMk9CMWdZRmFVYU1STEhMd2lkb2dVT0ViR01wOTJRa3Boc2JuczhPTmZSQllEdHBUdFR5WGNBdGdZWVVtSVI4M1ZVSk90SGNqTzFRTFNYWktmRjcyalFPeEs3T0Naa1c2ZURrbzNtVGdsVVBQdDd6aV9sNGhBMnAzZWZaSC0wMEZBa2ptb3IydS1lVENVWGhNVmVCeXhqLVVuWnZHN3UzbEFfRVJ4Y1pUMmNRYzVrQVh4X1pjMzBJSHRWaFNXcHBVMDNQQVMtR2lpZmtJZ0swX1owUl94WWlsblNEcGJGeGRXRGwtSDM4MmlvYzRnM3RSbURmVFNMV21UcV90M1ZjVWl2OXNPc2RJODFldGh2T0lzYkl2TnFfSDdzWjFXZjFlQ2FpMEJZMWNRWEszSHE5SVBUS2F1TjAzQ2tTZllXWmxMSHVzWXpnajhUWDF1VXc3UnZSRWNldFR1aC1BcWhIbFh5S3NrYXhhOHk2NHpYQUt4SWlqM20yUlNOOXZ2bGV5cTR2eWRpcXEzNElz?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "دبي تطلق «الإيجار بالسداد الشهري» لتعزيز مرونة السوق العقاري - صحيفة الخليج",
-   "text": " دبي تطلق «الإيجار بالسداد الشهري» لتعزيز مرونة السوق العقاري &nbsp;&nbsp; صحيفة الخليج ",
-   "url": "https://news.google.com/rss/articles/CBMigwVBVV95cUxQU2w4R1hjQUgzSHRlZVljWlBJa2xQVzZuRG5NcDFCb1VkZWE3ck5xcEZBRXVRMHN5MDB4MEl6dlFkNmtCeHdYYVdIM05RY1g2eHJNWWk1ZkZoWmZVRUNHbG1SVXZBQjFkLTJaMG5PYmxMemc1SGhEb2kwWlI2dFhUMU1BU3BxT3JqUG8xQ2VkX25acjBxcFR2dFhsY2hvLXdQdVBOem53SmkwQlhubThORWkzdG5Fdkt4TkZlZEphR0M4ZGI4QzhXUWdtV2lOcEtqa0VNN29nWE1yLVdoa0drZFlBOHVoTFdoZEcta3BCNWk2X2pVSzhxMk9CMWdZRmFVYU1STEhMd2lkb2dVT0ViR01wOTJRa3Boc2JuczhPTmZSQllEdHBUdFR5WGNBdGdZWVVtSVI4M1ZVSk90SGNqTzFRTFNYWktmRjcyalFPeEs3T0Naa1c2ZURrbzNtVGdsVVBQdDd6aV9sNGhBMnAzZWZaSC0wMEZBa2ptb3IydS1lVENVWGhNVmVCeXhqLVVuWnZHN3UzbEFfRVJ4Y1pUMmNRYzVrQVh4X1pjMzBJSHRWaFNXcHBVMDNQQVMtR2lpZmtJZ0swX1owUl94WWlsblNEcGJGeGRXRGwtSDM4MmlvYzRnM3RSbURmVFNMV21UcV90M1ZjVWl2OXNPc2RJODFldGh2T0lzYkl2TnFfSDdzWjFXZjFlQ2FpMEJZMWNRWEszSHE5SVBUS2F1TjAzQ2tTZllXWmxMSHVzWXpnajhUWDF1VXc3UnZSRWNldFR1aC1BcWhIbFh5S3NrYXhhOHk2NHpYQUt4SWlqM20yUlNOOXZ2bGV5cTR2eWRpcXEzNElz?oc=5",
-   "date": "2026-11-30",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-01T02:17:07Z"
   }
  ]
 }
