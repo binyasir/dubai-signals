@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T20:01:57Z",
- "newThisRun": 10,
- "sourcesOk": 7,
+ "generatedAt": "2026-12-30T06:38:27Z",
+ "newThisRun": 2,
+ "sourcesOk": 3,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 31,
@@ -10,28 +10,28 @@
  },
  "sources": [
   {
-   "source": "YouTube Allsopp & Allsopp",
-   "ok": true,
-   "items": 9,
-   "error": null
+   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube Driven Properties",
-   "ok": true,
-   "items": 1,
-   "error": null
+   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube betterhomes",
-   "ok": true,
-   "items": 7,
-   "error": null
+   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
-   "ok": true,
-   "items": 13,
-   "error": null
+   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "r/dubai",
@@ -43,7 +43,7 @@
    "source": "r/DubaiRealEstate",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "r/UAE",
@@ -60,7 +60,7 @@
   {
    "source": "المصدر العقاري",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "error": null
   },
   {
@@ -77,6 +77,21 @@
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWDhITFlaZHdET3VZQnhHWDBBeW0xTGo4MW1FVWE1cEdGa1AwM3FES05qWWdwdkxuVVhLWDNPUnpLVkJRUlRXWEEyVGlfWWNiX0ZaSzdrX3oxQkR3NGJPWUM3QzhBa3pzVTVlNVdzbjlkQkdWamNvNkpXR1VyMlBPcEVudUI2a0xQbFVpSjhUM09SUDF2Q2VrVEU5aUVNOHpvQW9KY0pYZnRYWFk?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "Dubai Property Prices in 2027: Inside the Market Where 86 Homes Sold Above $10 Million in 1 Quarter - stupidDOPE",
+   "text": " Dubai Property Prices in 2027: Inside the Market Where 86 Homes Sold Above $10 Million in 1 Quarter &nbsp;&nbsp; stupidDOPE ",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWDhITFlaZHdET3VZQnhHWDBBeW0xTGo4MW1FVWE1cEdGa1AwM3FES05qWWdwdkxuVVhLWDNPUnpLVkJRUlRXWEEyVGlfWWNiX0ZaSzdrX3oxQkR3NGJPWUM3QzhBa3pzVTVlNVdzbjlkQkdWamNvNkpXR1VyMlBPcEVudUI2a0xQbFVpSjhUM09SUDF2Q2VrVEU5aUVNOHpvQW9KY0pYZnRYWFk?oc=5",
+   "date": "2026-12-30",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2026-12-30T06:38:27Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMirgFBVV95cUxNdC1Ed3JFaDNDNmE5SG9DQzZmcjBZWC1XcEVMTDBuVGg1Zk5BTnpsM2ctajJBODBJaTVySzYwUjJndlhraHdmekdhaGREWEtoMTFtOXZmUGRNUlJSLWxUTVQxWkNTajlVbnl6S0VFM0RxYTdfRUU4WkRIWVg4NzF2ZUVlRktnazcxTjlrczFfcUlCVjZCN01odE56Rjc2YzN1YjJROFYwNXdXX1ZiY2fSAcABQVVfeXFMTW9MZFhXZ1h3WGoyMEhrTGZ6djkxa0x4VlBESUUtNXVzMVE2YkFxZlh3WmgzaWdnSUV1Z0dWWXdSb0VST09SMjNSVi1GXzc4c01LVElUd2NYeUJfQlktMklmaXpaN19KV2dsdnRQSGQzQ3pkVnZaMmFvdnZfRVYxa0xxazJGOWd2ZXVpUGVyRk5kb2xCMWlQa25YcU13UFdYTDNuTTE4VWhjTmhwNUZaMnVBUDVTREhieVRUQTdvTmkw?oc=5",
    "platform": "RSS",
@@ -241,6 +256,21 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-12-29T07:17:35Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiygVBVV95cUxOUy1WUGZ2RkgwVXBURlNjR1g1RW56N3pQR01CSzZFd3J5blFMNFFQSW11cWx2QkZxb1E3bGhmLVZpay1zYWhYRjJNMHNENkZiaUVHNWMwNjBDbzV0SnFzUDB0dDdsSTJGRkZWM1FoSG1vWkw5ZV9GaHFNUGwyNC1RakFOMnRXTEZTNkFqLWl2aE5CeVRuVFhsZUZIMXdiempKRkpMNnNPX0xSNU10UHYycGc5bE9USjBORTA1NnlsNEFVNlhlVUdySWxZREpLcndKS0JJRDB1UDFmX0RyeTNtWnhBY3B5UDBHbzZSR1dDVFlCTkg4YUpZbmU3emR5eDZaYkRyd0YwcWx5RlFZY3FBSnlyTWZaSGNQQmpZcTRsMF9uUjBlM2ZzN0hfLXVoc1hKZTRpc0U0WlhCR1JxNFhjU1UwSzJYRTFwanFFN0NQdEJvX0hkSGk0X3NUY3c0THJsN1BjTlZmYkdGa1p0WEEwV1A4VElhYnozc3NfRFM1bmNKWTFGSzRrdmFfaHJDSEtxLTdiVHgxUldzRXpXT3otT3NmYXBmX2hfY210MkF4UExiTTU4VEc2SXF2V0tvMVRka3hyVkhtS19DWHBHbExrWmpvb3ZPYUVnRGMxaHlJUjlJb09uV2JZX1dEOS1XSFh2WjVEZzBCLUFGbm9iZlNtbEkxVUctNk85SjZwOUI2aTF6cU9JUHZhV2hSVGduSHgwM0ZfUTFLTWduYy0xWGpkVlpsOGFaTGJ5eEdmLW9HdExaMXhOODFQWFNiN0hLTTZ3S1lEV3V2ejRZMnMwQmV2Ym11NWVqZTBkTGdYV2pkMnZ1YUFDVkRudFdHbWtYSGxDdFZfcnhBd25MSTR4SUpLTnZKNS1qS1IzSE1uZzk5YkxkaklaTzhBSkE5Yk5VM3RZS2Y4VXU4ZXVsQ1hjREpBUUV3eWFZRHVySWc?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "دبي تدخل مرحلة جديدة في الاستثمار العقاري.. أولى صفقات ترميز العقارات تتيح التملك الجزئي رقمياً - Al Wahda News",
+   "text": " دبي تدخل مرحلة جديدة في الاستثمار العقاري.. أولى صفقات ترميز العقارات تتيح التملك الجزئي رقمياً &nbsp;&nbsp; Al Wahda News ",
+   "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxOUy1WUGZ2RkgwVXBURlNjR1g1RW56N3pQR01CSzZFd3J5blFMNFFQSW11cWx2QkZxb1E3bGhmLVZpay1zYWhYRjJNMHNENkZiaUVHNWMwNjBDbzV0SnFzUDB0dDdsSTJGRkZWM1FoSG1vWkw5ZV9GaHFNUGwyNC1RakFOMnRXTEZTNkFqLWl2aE5CeVRuVFhsZUZIMXdiempKRkpMNnNPX0xSNU10UHYycGc5bE9USjBORTA1NnlsNEFVNlhlVUdySWxZREpLcndKS0JJRDB1UDFmX0RyeTNtWnhBY3B5UDBHbzZSR1dDVFlCTkg4YUpZbmU3emR5eDZaYkRyd0YwcWx5RlFZY3FBSnlyTWZaSGNQQmpZcTRsMF9uUjBlM2ZzN0hfLXVoc1hKZTRpc0U0WlhCR1JxNFhjU1UwSzJYRTFwanFFN0NQdEJvX0hkSGk0X3NUY3c0THJsN1BjTlZmYkdGa1p0WEEwV1A4VElhYnozc3NfRFM1bmNKWTFGSzRrdmFfaHJDSEtxLTdiVHgxUldzRXpXT3otT3NmYXBmX2hfY210MkF4UExiTTU4VEc2SXF2V0tvMVRka3hyVkhtS19DWHBHbExrWmpvb3ZPYUVnRGMxaHlJUjlJb09uV2JZX1dEOS1XSFh2WjVEZzBCLUFGbm9iZlNtbEkxVUctNk85SjZwOUI2aTF6cU9JUHZhV2hSVGduSHgwM0ZfUTFLTWduYy0xWGpkVlpsOGFaTGJ5eEdmLW9HdExaMXhOODFQWFNiN0hLTTZ3S1lEV3V2ejRZMnMwQmV2Ym11NWVqZTBkTGdYV2pkMnZ1YUFDVkRudFdHbWtYSGxDdFZfcnhBd25MSTR4SUpLTnZKNS1qS1IzSE1uZzk5YkxkaklaTzhBSkE5Yk5VM3RZS2Y4VXU4ZXVsQ1hjREpBUUV3eWFZRHVySWc?oc=5",
+   "date": "2026-12-28",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-30T06:38:27Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTBzZ0w2bjR0aGdKMGxrbjFBZkVGOGxOSEhER2tZYUtyakM0UFE5b1Z3S2xwRkFZRVRKSGNLWW1DVm92QWR2YldGS21zU1FqbmxPRWxhRG9nVmR2UURPMEFxNGNQblhOa3U2SlEwT09OZGEzMW9tMnkxUkplb2JpVU9PZ2J5QVE?oc=5",
@@ -3796,36 +3826,6 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2026-12-01T02:17:07Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d8%aa%d9%82%d8%b3%d9%8a%d8%b7-%d8%a7%d9%84%d8%a5%d9%8a%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%b9%d9%84%d9%89-6-%d8%a3%d9%88-12-%d8%b4%d9%87%d8%b1%d8%a7%d9%8b-%d9%83%d9%85/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "تقسيط الإيجارات في دبي على 6 أو 12 شهراً.. كم تبلغ التكلفة والرسوم؟",
-   "text": "تبلغ رسوم المعاملة ضمن مبادرة الإيجار بالسداد الشهري في دبي 1.95% من قيمة الإيجار المشمولة بالخدمة، التي تتيح للمستأجرين المؤهلين&#8230;",
-   "url": "https://masdarak.com/business-news/%d8%aa%d9%82%d8%b3%d9%8a%d8%b7-%d8%a7%d9%84%d8%a5%d9%8a%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%b9%d9%84%d9%89-6-%d8%a3%d9%88-12-%d8%b4%d9%87%d8%b1%d8%a7%d9%8b-%d9%83%d9%85/",
-   "date": "2026-11-30",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-01T02:17:06Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d8%a3%d9%88%d8%a8%d8%ac%d9%83%d8%aa-%d9%88%d9%86-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d8%aa%d9%88%d8%b3%d8%b9-%d9%81%d9%8a-%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%aa/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«أوبجكت ون» العقارية تتوسع في قطاع التعليم بتطوير مدرستين في دبي وأبوظبي",
-   "text": "بدأت شركة التطوير العقاري  أوبجكت ون  Object 1، التي تتخذ من دبي مقراً رئيسياً لها، أعمال إنشاء مدرستين في دبي&#8230;",
-   "url": "https://masdarak.com/business-news/%d8%a3%d9%88%d8%a8%d8%ac%d9%83%d8%aa-%d9%88%d9%86-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d8%aa%d9%88%d8%b3%d8%b9-%d9%81%d9%8a-%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%aa/",
-   "date": "2026-11-30",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-01T02:17:06Z"
   }
  ]
 }
