@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-31T06:33:07Z",
- "newThisRun": 0,
- "sourcesOk": 3,
+ "generatedAt": "2026-12-31T19:55:06Z",
+ "newThisRun": 7,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 32,
+  "youtube": 34,
   "reddit": 0,
-  "rss": 218
+  "rss": 216
  },
  "sources": [
   {
-   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Allsopp & Allsopp",
+   "ok": true,
+   "items": 9,
+   "error": null
   },
   {
-   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Driven Properties",
+   "ok": true,
+   "items": 1,
+   "error": null
   },
   {
-   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes",
+   "ok": true,
+   "items": 8,
+   "error": null
   },
   {
-   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
+   "ok": true,
+   "items": 14,
+   "error": null
   },
   {
    "source": "r/dubai",
@@ -58,25 +58,100 @@
    "error": "HTTP 404"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 8,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 25,
+   "items": 26,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 20,
+   "items": 25,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiqARBVV95cUxOWGZieXNCcEViblJHcmdxYnBzc0VYZXZLdWh4RVFtSndZckh4aGVHZTBFRzJCYTYyUzNxWTZlcWlqYmpxYU5qd2FIdEE5N3pqTHEwVVJDZDZHaFczWjRLdTducVhlZ0VacUhqR0FQemJ0U0xRdVdxcmxOc2xjVzN3bUt5MnRLZVExX1J6TkJxUHAwQm5XVGRDaTRRLUhvOHdjSjFzVzNJbzZTX25uakpUVW54bEQ1YXZOYXdPT0laR2wtY0ZZdzluanhqbGVubERpOFdyaWNLY0o3bzh3RXRIYXFaRnBSanJ1eGVfaUU2R0pRVWFPclo5SzFTbzZDX3NMVVdqZllsOWFTVmZtMTJKcVcyV0ZDQ3J3UUVFdDJqcTV3VnJjZFJSLWZRcVliaGVKRmVtTVVpdHByM1RUY3lreGxqOXZsTWwtRy05WjRsUHdTT3BiSXFoVFIzbHItT0FPMXRJdWZJWjNuSzR1NmlKX2lSbkJ4MzRaYUR3REg0VVdubmNqbURNak81V0hKV2VBWEdaTy04VWVIZU5zTnpkZHJLRjZCenFweGNRSlBMRkZzczdxbnNITTJoUm9ia3NWUy1EWHVOOVF1czB5TWhyRGVuRnN1cFB3bFJxbkM0QjZJWkdsUTdSZzlYbEQxNmxYNGlxbFJSeFg2MHBKblJBeEhITmdUNS1GbWtzRm1oNDZxZXRHUFZyTXd1VUFsQWsyeXpQYTFJSkU?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "عقارات أبوظبي تحقق أداءً قوياً وطلباً متواصلاً في 2026 - صحيفة الخليج",
+   "text": " عقارات أبوظبي تحقق أداءً قوياً وطلباً متواصلاً في 2026 &nbsp;&nbsp; صحيفة الخليج ",
+   "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOWGZieXNCcEViblJHcmdxYnBzc0VYZXZLdWh4RVFtSndZckh4aGVHZTBFRzJCYTYyUzNxWTZlcWlqYmpxYU5qd2FIdEE5N3pqTHEwVVJDZDZHaFczWjRLdTducVhlZ0VacUhqR0FQemJ0U0xRdVdxcmxOc2xjVzN3bUt5MnRLZVExX1J6TkJxUHAwQm5XVGRDaTRRLUhvOHdjSjFzVzNJbzZTX25uakpUVW54bEQ1YXZOYXdPT0laR2wtY0ZZdzluanhqbGVubERpOFdyaWNLY0o3bzh3RXRIYXFaRnBSanJ1eGVfaUU2R0pRVWFPclo5SzFTbzZDX3NMVVdqZllsOWFTVmZtMTJKcVcyV0ZDQ3J3UUVFdDJqcTV3VnJjZFJSLWZRcVliaGVKRmVtTVVpdHByM1RUY3lreGxqOXZsTWwtRy05WjRsUHdTT3BiSXFoVFIzbHItT0FPMXRJdWZJWjNuSzR1NmlKX2lSbkJ4MzRaYUR3REg0VVdubmNqbURNak81V0hKV2VBWEdaTy04VWVIZU5zTnpkZHJLRjZCenFweGNRSlBMRkZzczdxbnNITTJoUm9ia3NWUy1EWHVOOVF1czB5TWhyRGVuRnN1cFB3bFJxbkM0QjZJWkdsUTdSZzlYbEQxNmxYNGlxbFJSeFg2MHBKblJBeEhITmdUNS1GbWtzRm1oNDZxZXRHUFZyTXd1VUFsQWsyeXpQYTFJSkU?oc=5",
+   "date": "2026-12-31",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-31T19:55:06Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi-wJBVV95cUxOdXp1RGJRUzFjWFlxeVlVLVhhYTQyOEd3V1BDdFhOajNnTWpFWDFaaWcwRVlxcHF0bmNpYXlrcTE1S0J6bVN6R1FnVmpDR1N2alVHOUxCcGw0c0U4TFVfOW9XOTRscXYtaG9nWjNUaXRYbHZwSlpTZzlHQWY2T1ZvX1FhUWZsN2V1bWxJWDZDR0Zza0padjNoX1FIYmdWYkZNLWZjVTlMb2p6c3pnUFRKU004SGhuc3otNTllbDJPV3F1NGpTaUpKbUMxbDlKTFM5cXl2d1A1YkduWG8yc3lCMkZRSlZMSXFvUEZjZWxtNFR6eExKY2U3ci02emNmTEV0X1lJdFpDaWFiS3pzOG5mUVFkd3pMVHNWYVNSTFk4cHJ5MHI1dmdNa0lIOV8yeE5kcjBLeGd3Q1FUWXRhWVlFdG0xY3JKSTFIRjZkM0plam5sUjF0MFdlQ0MtY1JncE1qcm4xWWFJbGQ0aTBkcFFqLUl0eUFyMER1QlAw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "عقارات دبي في 2027.. أين تكمن فرص الاستثمار بعد إعادة تسعير السوق؟ - أريبيان بزنس",
+   "text": " عقارات دبي في 2027.. أين تكمن فرص الاستثمار بعد إعادة تسعير السوق؟ &nbsp;&nbsp; أريبيان بزنس ",
+   "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOdXp1RGJRUzFjWFlxeVlVLVhhYTQyOEd3V1BDdFhOajNnTWpFWDFaaWcwRVlxcHF0bmNpYXlrcTE1S0J6bVN6R1FnVmpDR1N2alVHOUxCcGw0c0U4TFVfOW9XOTRscXYtaG9nWjNUaXRYbHZwSlpTZzlHQWY2T1ZvX1FhUWZsN2V1bWxJWDZDR0Zza0padjNoX1FIYmdWYkZNLWZjVTlMb2p6c3pnUFRKU004SGhuc3otNTllbDJPV3F1NGpTaUpKbUMxbDlKTFM5cXl2d1A1YkduWG8yc3lCMkZRSlZMSXFvUEZjZWxtNFR6eExKY2U3ci02emNmTEV0X1lJdFpDaWFiS3pzOG5mUVFkd3pMVHNWYVNSTFk4cHJ5MHI1dmdNa0lIOV8yeE5kcjBLeGd3Q1FUWXRhWVlFdG0xY3JKSTFIRjZkM0plam5sUjF0MFdlQ0MtY1JncE1qcm4xWWFJbGQ0aTBkcFFqLUl0eUFyMER1QlAw?oc=5",
+   "date": "2026-12-31",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-31T19:55:06Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/new-projects/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%ae%d9%84%d8%a7%d9%84-2026-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-129-%d9%85/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "مبيعات العقارات في دبي خلال 2026 تتجاوز 129 مليار دولار عبر 159 ألف صفقة",
+   "text": "بلغت مبيعات العقارات في دبي خلال العام 2026 نحو 129.6 مليار دولار (476.1 مليار درهم)، موزعة على 159,396 صفقة بيع،&#8230;",
+   "url": "https://masdarak.com/new-projects/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%ae%d9%84%d8%a7%d9%84-2026-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-129-%d9%85/",
+   "date": "2026-12-31",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-31T19:55:05Z"
+  },
+  {
+   "id": "yt:BrEfe3zLQZE",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "betterhomes",
+   "title": "Could 2027 be remembered as a good year to buy a home in Dubai?",
+   "text": "As 2026 draws to a close, Richard Waind reflects on the maturity and resilience of Dubai's real estate market, and why higher interest rates could lead more buyers to off-plan property in Dubai.\n\nContinuing his annual tradition, Rick shares three predictions for the year ahead, exploring what could influence affordability, opportunity and the future of the industry.\n\n2026 marked 40 years of betterhomes, and we look forward to helping more people call Dubai home in 2027.\n\n#DubaiRealEstate #DubaiProperty #betterhomes",
+   "url": "https://www.youtube.com/shorts/BrEfe3zLQZE",
+   "date": "2026-12-31",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "20 views",
+   "firstSeenAt": "2026-12-31T19:54:30Z"
+  },
+  {
+   "id": "yt:Hi3910Lba7s",
+   "platform": "YouTube",
+   "channel": "YouTube",
+   "stream": "social",
+   "account": "betterhomes Abu Dhabi | Real Estate Agency",
+   "title": "The people behind our year | betterhomes Abu Dhabi Real Estate 2026",
+   "text": "This was our 2026 in Abu Dhabi.\n\nWe visited new communities. We recorded podcasts. We went to a few awards nights, and we celebrated each other in the office.\n\nThank you to our clients for trusting us this year. And thank you to our team for all their hard work.\n\nHappy New Year from all of us at betterhomes Abu Dhabi.\n\nLooking for a home in 2027? Talk to us.\nCall: 600 522233\nWebsite: https://www.bhomes.com\n\n#betterhomes #ExperienceMatters #AbuDhabiRealEstate",
+   "url": "https://www.youtube.com/watch?v=Hi3910Lba7s",
+   "date": "2026-12-31",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "1 views",
+   "firstSeenAt": "2026-12-31T19:54:30Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWHEzRmFLaTlaZGFiX2x0UnhJT0FUbHFiT0NyV1VUdF9NUUxWSEpkQWxpbWduRzhwVHNDU3BiSW9xcFpHR2RtSzJXME04NmZSWlUzRFpPX3NjWjhOUFB4djA2Qy00cDBuYm5SNGJibFFkVEZ5QUR6c3g3bGZQTG16a3MtTFhfT3k2SnZsaVg2bWRJRl92NXhmcmtreGRzWkM3WEcxdjRBNHV2R3R6RmhQWU1ucTNNZXV4cmlhM3ZfNmFVcjdGSFd2TXY4VDR4RTk3NlRCQdIB2gFBVV95cUxPM1V4WkU1QVdBVHFWeGNEZ3pONjR4VWNzbDNNTTRKeXBDRzVvXzZaTXM4bGVKcTRBRlRIdlhnd3BpUl8wWHhiWVJhQnYyeDRobDREN0V6MHlsU1dYNENVUGJfUmNwWmZnNmxDVHcxbl93S0dpWEQ3WkpCbWdoLXpuU0FoRzM2QVF5Ny1wd0xyRFg2UTNRYlp6Qk82eTV1VEgtR0twS3RQVFRVOVdvdklFa25mZ1VyRUl0eEZib0g5SF9tTlhHa25BZlFpMVhjMmYzSVhUV1JsTFR5Zw?oc=5",
    "platform": "RSS",
@@ -1983,6 +2058,21 @@
    "firstSeenAt": "2026-12-15T14:00:01Z"
   },
   {
+   "id": "rs:https://news.google.com/rss/articles/CBMie0FVX3lxTE8xaERScXQ0M3dhUExoUGIxbVc4M2JEeWdaZDlXcFF3M3lkSm5BbDBTVm9YRElnaVJhVmNvQlo1UFF0cGkyQ3cyNk0yX1JWR0E1b2VFMlVsbGFldHlzbHhxV0h0OW9KMVFvUlg0TXhrVUtzMGRXN3lYeGFyYw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "المشترون من الهند يتصدرون البحث الإلكتروني عن عقارات دبي - الإمارات اليوم",
+   "text": " المشترون من الهند يتصدرون البحث الإلكتروني عن عقارات دبي &nbsp;&nbsp; الإمارات اليوم ",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xaERScXQ0M3dhUExoUGIxbVc4M2JEeWdaZDlXcFF3M3lkSm5BbDBTVm9YRElnaVJhVmNvQlo1UFF0cGkyQ3cyNk0yX1JWR0E1b2VFMlVsbGFldHlzbHhxV0h0OW9KMVFvUlg0TXhrVUtzMGRXN3lYeGFyYw?oc=5",
+   "date": "2026-12-14",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2026-12-31T19:55:06Z"
+  },
+  {
    "id": "rs:https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd1l6WXR2enpqbEplcDAyVTdSLS1STGo2akJSVUw4emx0UHFOMkx5RmFqWG40Zk1sOVp4ZGxEX0NTcG9qazRNdzNRVVBSN0JxQUFuMGhOcHB5cGRRQk0zTkdZcGNQVmRrOHhoakVnblN2TFNXeXo4UnRQcE9nVkpFLTNQakFoU3p5RktRb2lqVEVGSE16Wk8zVG5vN0l5YmowX2wyNGM0TzFYb0RSTFUweHN3aWJWU19rajg3VkhvSFRZa0o4Z1VUZlJNVi1zTVpP?oc=5",
    "platform": "RSS",
    "channel": "News",
@@ -3736,96 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-12-02T02:44:13Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMi9ANBVV95cUxOT2JDZnBaZWR2TVF2dmxxMkR4TjlraXhMR3EzWEd1RUdkdDhXc0dVUVpOWkFjZXB1QndsYTZXaFh0RG82dWItNzUyQmJaaEl1QXQyM0lNajdvMnV3WURXRE9DZWVxOGhpRldNU1p5V29FSm5MeFd6Rm5yRFhSSGx2YS1GT2xQT0lNb0FLbVlTWVBGV1lOUHBrQVlKbmZzbUFhRkpXV3oxUGQyRHZ2V1lneElTWlNwbVl4ZTZvMGxONjF4bzNmT05QeFF4dmU2aUNYd1VoamVsTm9hZnZnMG5yYV96LU5RRDM5LWpBSTJhSk05eFA1eWpUdjVhMW51SkVWSnNJdjB0ZUFHTU1ldE5nb2pqMWcxR0VTT1ptSFFNaDNzQTc4bWM2X2plOXprdERxd1JONDd6REN6ZlNMQUg5d05wS0ZEdmdqRXUtaXNZWXdTdnNMMHB0endvV2JqbndrNWFsMGs1S3NCc1dtOG5WaFRZUFlMRG1Yb0xHMzVaRjRVLXNDSnNjQ2tsd0lOY2lpVm50YVBWcDVtbkhDbWpzVk5NYkpJZk9hRnp1RFNOVU44c1ptb2VWZ29sNDhBcEQ1TTZEV3FRSEMwVW5ydk44Xy03V0hHV2dmWmZlYUNuXzBLX0ZHQlpnbmk2TERVVFNqUG5JUQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "شركات التطوير العقاري في دبي تتسابق للاستفادة من طفرة المكاتب - الشرق بلومبرغ",
-   "text": " شركات التطوير العقاري في دبي تتسابق للاستفادة من طفرة المكاتب &nbsp;&nbsp; الشرق بلومبرغ ",
-   "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxOT2JDZnBaZWR2TVF2dmxxMkR4TjlraXhMR3EzWEd1RUdkdDhXc0dVUVpOWkFjZXB1QndsYTZXaFh0RG82dWItNzUyQmJaaEl1QXQyM0lNajdvMnV3WURXRE9DZWVxOGhpRldNU1p5V29FSm5MeFd6Rm5yRFhSSGx2YS1GT2xQT0lNb0FLbVlTWVBGV1lOUHBrQVlKbmZzbUFhRkpXV3oxUGQyRHZ2V1lneElTWlNwbVl4ZTZvMGxONjF4bzNmT05QeFF4dmU2aUNYd1VoamVsTm9hZnZnMG5yYV96LU5RRDM5LWpBSTJhSk05eFA1eWpUdjVhMW51SkVWSnNJdjB0ZUFHTU1ldE5nb2pqMWcxR0VTT1ptSFFNaDNzQTc4bWM2X2plOXprdERxd1JONDd6REN6ZlNMQUg5d05wS0ZEdmdqRXUtaXNZWXdTdnNMMHB0endvV2JqbndrNWFsMGs1S3NCc1dtOG5WaFRZUFlMRG1Yb0xHMzVaRjRVLXNDSnNjQ2tsd0lOY2lpVm50YVBWcDVtbkhDbWpzVk5NYkpJZk9hRnp1RFNOVU44c1ptb2VWZ29sNDhBcEQ1TTZEV3FRSEMwVW5ydk44Xy03V0hHV2dmWmZlYUNuXzBLX0ZHQlpnbmk2TERVVFNqUG5JUQ?oc=5",
-   "date": "2026-12-01",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-02T02:44:13Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%af%d8%a8%d9%8a-%d8%aa%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6-%d8%ad%d9%84%d9%88%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«أراضي دبي» تستعرض حلول الذكاء الاصطناعي لتسريع المعاملات العقارية في «جيتكس 2026»",
-   "text": "تستعرض دائرة الأراضي والأملاك في دبي جهودها في توظيف الذكاء الاصطناعي والتقنيات المتقدمة والأتمتة لتبسيط الإجراءات وتسريع إنجاز المعاملات العقارية&#8230;",
-   "url": "https://masdarak.com/business-news/%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%af%d8%a8%d9%8a-%d8%aa%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6-%d8%ad%d9%84%d9%88%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86/",
-   "date": "2026-12-01",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-02T02:44:12Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/real-estate-indicators/%d8%ac%d9%8a%d9%87-%d8%a5%d9%84-%d8%a5%d9%84-%d8%aa%d8%b1%d8%b5%d8%af-%d8%b1%d8%b3%d9%88%d9%85-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«جيه إل إل» ترصد رسوم الخدمات العقارية في الإمارات وأثرها على الاستثمار",
-   "text": "رصد تقرير حديث صادر عن شركة جيه إل إل JLL مستويات رسوم الخدمات العقارية في الإمارات بمختلف فئاتها السكنية والتجارية،&#8230;",
-   "url": "https://masdarak.com/real-estate-indicators/%d8%ac%d9%8a%d9%87-%d8%a5%d9%84-%d8%a5%d9%84-%d8%aa%d8%b1%d8%b5%d8%af-%d8%b1%d8%b3%d9%88%d9%85-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9/",
-   "date": "2026-12-01",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-02T02:44:12Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/real-estate-indicators/3-4-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d8%b1%d9%87%d9%85-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "3.4 مليار دولار مبيعات العقارات في أبوظبي خلال نوفمبر 2026",
-   "text": "سجلت مبيعات العقارات في أبوظبي خلال نوفمبر 2026 نحو 3.4 مليار دولار (12.5 مليار درهم)، عبر أكثر من 3 آلاف&#8230;",
-   "url": "https://masdarak.com/real-estate-indicators/3-4-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d8%b1%d9%87%d9%85-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a/",
-   "date": "2026-12-01",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-02T02:44:12Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/business-news/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%aa%d8%b3%d9%84%d9%91%d9%85-%d9%85%d9%86%d8%b4%d8%a3%d8%a9-%d9%84%d9%88%d8%ac%d8%b3%d8%aa%d9%8a%d8%a9-%d9%85%d8%a8%d8%b1%d8%af%d8%a9-%d8%a8%d9%85%d8%b3/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«الدار» تسلّم منشأة لوجستية مبردة بمساحة 20 ألف متر مربع في دبي الجنوب",
-   "text": "أعلنت مجموعة الدار العقارية تسليم منشأة لوجستية متخصصة في التخزين المبرد وتوزيع المنتجات الغذائية إلى شركة «إمارات سناك فودز» في&#8230;",
-   "url": "https://masdarak.com/business-news/%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%aa%d8%b3%d9%84%d9%91%d9%85-%d9%85%d9%86%d8%b4%d8%a3%d8%a9-%d9%84%d9%88%d8%ac%d8%b3%d8%aa%d9%8a%d8%a9-%d9%85%d8%a8%d8%b1%d8%af%d8%a9-%d8%a8%d9%85%d8%b3/",
-   "date": "2026-12-01",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-02T02:44:12Z"
-  },
-  {
-   "id": "rs:https://masdarak.com/projects-updates/%d8%b3%d8%a7%d9%85%d8%a7%d9%86%d8%a7-%d8%aa%d8%b9%d9%8a%d9%91%d9%86-%d9%83%d9%8a%d9%84%d8%b1-%d9%84%d8%aa%d9%86%d9%81%d9%8a%d8%b0-%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%aa%d8%ad/",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "المصدر العقاري",
-   "title": "«سامانا» تعيّن «كيلر» لتنفيذ أعمال تحسين التربة في مشروع «جزيرة مازيراتي» بدبي",
-   "text": "أعلنت «سامانا كوليكتا» Samana Collecta، العلامة التجارية المتخصصة في العقارات الفاخرة التابعة لشركة سامانا للتطوير العقاري Samana Developers، تعيين شركة&#8230;",
-   "url": "https://masdarak.com/projects-updates/%d8%b3%d8%a7%d9%85%d8%a7%d9%86%d8%a7-%d8%aa%d8%b9%d9%8a%d9%91%d9%86-%d9%83%d9%8a%d9%84%d8%b1-%d9%84%d8%aa%d9%86%d9%81%d9%8a%d8%b0-%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%aa%d8%ad/",
-   "date": "2026-12-01",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-02T02:44:12Z"
   }
  ]
 }
