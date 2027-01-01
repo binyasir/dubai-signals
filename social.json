@@ -1,37 +1,37 @@
 {
- "generatedAt": "2027-01-01T07:02:05Z",
- "newThisRun": 3,
- "sourcesOk": 3,
+ "generatedAt": "2027-01-01T19:55:51Z",
+ "newThisRun": 7,
+ "sourcesOk": 7,
  "sourcesTotal": 11,
  "counts": {
-  "youtube": 34,
+  "youtube": 32,
   "reddit": 0,
-  "rss": 216
+  "rss": 218
  },
  "sources": [
   {
-   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Allsopp & Allsopp",
+   "ok": true,
+   "items": 9,
+   "error": null
   },
   {
-   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube Driven Properties",
+   "ok": true,
+   "items": 1,
+   "error": null
   },
   {
-   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes",
+   "ok": true,
+   "items": 8,
+   "error": null
   },
   {
-   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 503"
+   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
+   "ok": true,
+   "items": 14,
+   "error": null
   },
   {
    "source": "r/dubai",
@@ -55,28 +55,103 @@
    "source": "r/expats",
    "ok": false,
    "items": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
-   "source": "https://masdarak.com/feed/",
+   "source": "المصدر العقاري",
    "ok": true,
-   "items": 0,
-   "error": "unchanged"
+   "items": 8,
+   "error": null
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 25,
+   "items": 23,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 22,
+   "items": 29,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0J4TE1vbWNDZjVmVUIxeXItYjlaZ0J2aVZfT2otRXlQNzhaZUFMNlU2WUExLTRlWmZsa3ZKa1J0bm9YZlQ1czlvV1hBN0NMdmpmWnBpc3h3NW0tNnhXZ19INjNMbWlSSndBUHQ5LU43SnlHMnFyTXd4TnpIZ3JucjhzcXp0ZktLbVJ5VmNHV2JoeVk2V1oyOFVtWmM2c0tUa0dNMWVqVlBrMURSYkNqQngzUVlzS2tQMkwtQkpPTFF6TGxxamN2c1hmeU8yN2ZpSGdVb0xoaGhRUGxMbXpEbmNyR1NxQWVPaGRReGhCa25ENWs?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
+   "title": "W Capital: Dubai Real Estate records third-highest annual sales in its history at AED 475bln in 2026 - Zawya",
+   "text": " W Capital: Dubai Real Estate records third-highest annual sales in its history at AED 475bln in 2026 &nbsp;&nbsp; Zawya ",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0J4TE1vbWNDZjVmVUIxeXItYjlaZ0J2aVZfT2otRXlQNzhaZUFMNlU2WUExLTRlWmZsa3ZKa1J0bm9YZlQ1czlvV1hBN0NMdmpmWnBpc3h3NW0tNnhXZ19INjNMbWlSSndBUHQ5LU43SnlHMnFyTXd4TnpIZ3JucjhzcXp0ZktLbVJ5VmNHV2JoeVk2V1oyOFVtWmM2c0tUa0dNMWVqVlBrMURSYkNqQngzUVlzS2tQMkwtQkpPTFF6TGxxamN2c1hmeU8yN2ZpSGdVb0xoaGhRUGxMbXpEbmNyR1NxQWVPaGRReGhCa25ENWs?oc=5",
+   "date": "2027-01-01",
+   "dateApprox": false,
+   "language": "en",
+   "engagement": "",
+   "firstSeenAt": "2027-01-01T19:55:51Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zQ19LSWJ0R3BJOHVQcUtxNnE1eWpuRTJNRFdROTFlOEw3VGxObjBSLUNaQjBIbWk3RU1ReGtyVUJnbndNR1VTNTNrdFVPN0lYV09r?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "سوق عقارات دبي يغلق 2026 بتداولات تتخطى 736 مليار درهم - https://emirates24.net/",
+   "text": " سوق عقارات دبي يغلق 2026 بتداولات تتخطى 736 مليار درهم &nbsp;&nbsp; https://emirates24.net/ ",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zQ19LSWJ0R3BJOHVQcUtxNnE1eWpuRTJNRFdROTFlOEw3VGxObjBSLUNaQjBIbWk3RU1ReGtyVUJnbndNR1VTNTNrdFVPN0lYV09r?oc=5",
+   "date": "2027-01-01",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2027-01-01T19:55:51Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMihAFBVV95cUxQUG5ZQjVQMjZSTzFvTXVrb3kwZEd4RjBvMGJCbHlHRTgwenFxMEUzT21QMVd1c0ZISjdyeUNiTlFCMm5VeFhzZ2x5bkhMWjFIY2Fwa1lvenVKQUNPRTRia0xrUkg4TV8tVU1xbUVwLXRpV1o2Nm5IQk9mYV81bGhpUTVlb0o?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "سوق دبي العقارية يسجل 475 مليار درهم مبيعات في 2026 ثالث أعلى مستوى بتاريخه - سي نيوز",
+   "text": " سوق دبي العقارية يسجل 475 مليار درهم مبيعات في 2026 ثالث أعلى مستوى بتاريخه &nbsp;&nbsp; سي نيوز ",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUG5ZQjVQMjZSTzFvTXVrb3kwZEd4RjBvMGJCbHlHRTgwenFxMEUzT21QMVd1c0ZISjdyeUNiTlFCMm5VeFhzZ2x5bkhMWjFIY2Fwa1lvenVKQUNPRTRia0xrUkg4TV8tVU1xbUVwLXRpV1o2Nm5IQk9mYV81bGhpUTVlb0o?oc=5",
+   "date": "2027-01-01",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2027-01-01T19:55:51Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/business-news/%d8%a8%d9%86-%d8%ba%d8%a7%d8%b7%d9%8a-%d8%aa%d8%aa%d8%b5%d8%af%d8%b1-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "«بن غاطي» تتصدر شركات التطوير العقاري في دبي في عدد الوحدات المباعة خلال 2026",
+   "text": "تصدرت شركة  بن غاطي  قائمة شركات التطوير العقاري في دبي من حيث عدد الوحدات المباعة خلال عام 2026، بإجمالي 15,514&#8230;",
+   "url": "https://masdarak.com/business-news/%d8%a8%d9%86-%d8%ba%d8%a7%d8%b7%d9%8a-%d8%aa%d8%aa%d8%b5%d8%af%d8%b1-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a/",
+   "date": "2027-01-01",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2027-01-01T19:55:50Z"
+  },
+  {
+   "id": "rs:https://masdarak.com/real-estate-indicators/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%ae%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-2026/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "مبيعات عقارات أبوظبي تسجل أعلى قيمة في تاريخها بـ42.6 مليار دولار خلال 2026",
+   "text": "بلغت مبيعات العقارات في أبوظبي خلال عام 2026 أكثر من 42.6 مليار دولار (156.5 مليار درهم) عبر نحو 32 ألف&#8230;",
+   "url": "https://masdarak.com/real-estate-indicators/%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%ae%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-2026/",
+   "date": "2027-01-01",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2027-01-01T19:55:50Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMie0FVX3lxTE90TlVJVFh5Mm5STlFRMFFoU0VWSW9keTVyemJ2WmU0RWdfclNBZDJMRnlGTjdKTTBFaFU4cUhIbWZPcVpXOV9jUGFjMDZaX0tLblE1WTJsRlJNVFJqeUhWS2phdWdaNGl4WmtzTWl6NTZYN0hZV1dEd0JRYw?oc=5",
    "platform": "RSS",
@@ -91,6 +166,21 @@
    "language": "ar",
    "engagement": "",
    "firstSeenAt": "2027-01-01T07:02:05Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TdHNkR1ZGMUY2VHNNcFBWMDItWmVyczFES3ZucjN4aFI0RVI1d3VNT3BfRG5MZFhTUFVLVkdWWnUzZmdHY3kxUlhWSzdyYjYyR2RZ?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "تصرفات عقارات دبي تتجاوز 736 مليار درهم في 2026 - emirates24.net",
+   "text": " تصرفات عقارات دبي تتجاوز 736 مليار درهم في 2026 &nbsp;&nbsp; emirates24.net ",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TdHNkR1ZGMUY2VHNNcFBWMDItWmVyczFES3ZucjN4aFI0RVI1d3VNT3BfRG5MZFhTUFVLVkdWWnUzZmdHY3kxUlhWSzdyYjYyR2RZ?oc=5",
+   "date": "2026-12-31",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2027-01-01T19:55:51Z"
   },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiugNBVV95cUxObUtpZDRrQ0RoNktFWnJ3eXY2S2pZWkpvOHpkcXNuVHFTRVkyZUN1M0pkUGFRS2stWXVWLVRHNG04NC1QQnVKcllDdGpsX1VZd29KSkVITG1rYUZqM00xb19ITXZVNDI2aUU5eUxtQnZxbU1CRWJlclo2ZWYyUktvQmdpU1E5eWZvdEx6OUFZQkFMRElTejFBd01KdlZleUpUaUI1bnlpaW9IWENTYUtGdURHZFJDekMwblN1RWI4Mzl1bFBsRjVnaWE5bmdnSUZiNG02T2ExemtBSEpUT1JRNDVLSzNiRkZYejBUY21Sc2pUZUc0T3lHcF9JLW9Pa1hhS0s4dWJuWHlLZl9ZQ3BsR0dBN2tJYmwtemRlMWxPS0FFSUxTaW0xT3E0YkhCU1R4blFWR2NibWoxa1ZkNTlGaVRHNWVWaC1jWGhpZEMtSkNscTdoZmdpaVV4dFdHWGJqYnhHVVZTMklYOVhhZUVSMnZ2VnlMLVdhTy14b1RJZUNTMUJrd0o4NlRCSmJpbW1DTS1VY051Ni1TU2pvNjZQNHJ4U0hXWm5ZMVZXMm9UMnJncVF3S2ZqMzBR?oc=5",
@@ -3736,96 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-12-04T20:54:55Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEdBNndXaVMxbEhEQ3FBeUJIc21WVGEweVBtWkltU0hqR05vT25jVjlHMTZad3JwdTZxN01hUmtPUVZZNjVTRnB0YzZqVU44RzlaY0ZjYzMwQzd6YVRVQjVIT2JIUmFidkxZNDZYU1U5YzJZQS1Dekx3Q1d3ZnRlZGpkZjRpbGZuWWh2QWhOQ0hrdFdHcTRoWjhB?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai Property Market Shifts Focus From Sales To Long-Term Value - menafn",
-   "text": " Dubai Property Market Shifts Focus From Sales To Long-Term Value &nbsp;&nbsp; menafn ",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEdBNndXaVMxbEhEQ3FBeUJIc21WVGEweVBtWkltU0hqR05vT25jVjlHMTZad3JwdTZxN01hUmtPUVZZNjVTRnB0YzZqVU44RzlaY0ZjYzMwQzd6YVRVQjVIT2JIUmFidkxZNDZYU1U5YzJZQS1Dekx3Q1d3ZnRlZGpkZjRpbGZuWWh2QWhOQ0hrdFdHcTRoWjhB?oc=5",
-   "date": "2026-12-02",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-04T07:59:02Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT01EcnRHSG9wa1Q0ZmlzV1BlcmtuR3hFVVZZOWh2emNJWTBnLVlxZXg4a29RZnRFOU15eGp3NVE2cU5veXN2NUZqN2pPS1RhVlJRRUZGaGZrOUpPZ0lhNU02VlR2NVlCbDRkZGx0Wmt5ZkRNTGtZZ3hyMDY4WUEzaWlKZVVtZmY1cmNDQTBJUDJrd3JIdDlGT2lfWnlaVUxoRE1vVV84MnpLUlFETUdYXzcyUVBua1VTM2dsT2FyNkJrN3NLNWdQMUNmbU5YTDlRMkM3VHlFMkVsNWkxUjVGMGJHZDlISENQRjV2R0pmTTlKMGFMSkFxeTBXRWxLTGpUeXFiZG9MQ0dCTjJ4eEd3Rkw1WnNUSjhzM1p3cUdvWGtiVFNEOU5hMHJtX2QyYjVrczlIM1A2bURFTmdVbEtWNQ?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"سوق العقارات في دبي\" - أخبار Google",
-   "title": "عقارات دبي في 2027.. أين تكمن الفرص؟ - أريبيان بزنس",
-   "text": " عقارات دبي في 2027.. أين تكمن الفرص؟ &nbsp;&nbsp; أريبيان بزنس ",
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT01EcnRHSG9wa1Q0ZmlzV1BlcmtuR3hFVVZZOWh2emNJWTBnLVlxZXg4a29RZnRFOU15eGp3NVE2cU5veXN2NUZqN2pPS1RhVlJRRUZGaGZrOUpPZ0lhNU02VlR2NVlCbDRkZGx0Wmt5ZkRNTGtZZ3hyMDY4WUEzaWlKZVVtZmY1cmNDQTBJUDJrd3JIdDlGT2lfWnlaVUxoRE1vVV84MnpLUlFETUdYXzcyUVBua1VTM2dsT2FyNkJrN3NLNWdQMUNmbU5YTDlRMkM3VHlFMkVsNWkxUjVGMGJHZDlISENQRjV2R0pmTTlKMGFMSkFxeTBXRWxLTGpUeXFiZG9MQ0dCTjJ4eEd3Rkw1WnNUSjhzM1p3cUdvWGtiVFNEOU5hMHJtX2QyYjVrczlIM1A2bURFTmdVbEtWNQ?oc=5",
-   "date": "2026-12-02",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "",
-   "firstSeenAt": "2026-12-03T07:32:40Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1NGRXpxLUxTZXlwd2NyZ2dRc2hWTDZRdWRsUFg5TjBZTk90c2tJQk9Ga3hWclJsWnJfSXlZTloyWkZ3a2lmSVZDSGxVWWdHLWNYSDJDdkVSd29EX1F2Rk1GWllUdHg5MEJyNXI1aS1LT0V3TkhnYUJtSDlkMzYxSDhUNXJVY3gtRXVxZ0tYWHV5SllRRmdYX2tmdi0tQnc3d2xNVDhFc3JDUy160gGsAUFVX3lxTE9fU0ZFenEtTFNleXB3Y3JnZ1FzaFZMNlF1ZGxQWDlOMFlOT3Rza0lCT0ZreFZyUmxacl9JeVlOWjJaRndraWZJVkNIbFVZZ0ctY1hIMkN2RVJ3b0RfUXZGTUZaWVR0eDkwQnI1cjVpLUtPRXdOSGdhQm1IOWQzNjFIOFQ1clVjeC1FdXFnS1hYdXlKWVFGZ1hfa2Z2LS1Cdzd3bE1UOEVzckNTLXo?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property market shifts focus from sales to long-term value - Khaleej Times",
-   "text": " Dubai property market shifts focus from sales to long-term value &nbsp;&nbsp; Khaleej Times ",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1NGRXpxLUxTZXlwd2NyZ2dRc2hWTDZRdWRsUFg5TjBZTk90c2tJQk9Ga3hWclJsWnJfSXlZTloyWkZ3a2lmSVZDSGxVWWdHLWNYSDJDdkVSd29EX1F2Rk1GWllUdHg5MEJyNXI1aS1LT0V3TkhnYUJtSDlkMzYxSDhUNXJVY3gtRXVxZ0tYWHV5SllRRmdYX2tmdi0tQnc3d2xNVDhFc3JDUy160gGsAUFVX3lxTE9fU0ZFenEtTFNleXB3Y3JnZ1FzaFZMNlF1ZGxQWDlOMFlOT3Rza0lCT0ZreFZyUmxacl9JeVlOWjJaRndraWZJVkNIbFVZZ0ctY1hIMkN2RVJ3b0RfUXZGTUZaWVR0eDkwQnI1cjVpLUtPRXdOSGdhQm1IOWQzNjFIOFQ1clVjeC1FdXFnS1hYdXlKWVFGZ1hfa2Z2LS1Cdzd3bE1UOEVzckNTLXo?oc=5",
-   "date": "2026-12-02",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-03T07:32:39Z"
-  },
-  {
-   "id": "yt:lzPD7k_C8Rc",
-   "platform": "YouTube",
-   "channel": "YouTube",
-   "stream": "social",
-   "account": "betterhomes Abu Dhabi | Real Estate Agency",
-   "title": "Happy 55th Eid Al Etihad | betterhomes",
-   "text": "Every story we tell begins with a country that opened its doors.\n\nIn 1971, the UAE’s Founding Fathers laid the foundations for a united nation, built on a shared vision for the future. Since then, people from across the world have come here to build a life of their own.\n\nIn 1986, Linda Mahoney opened the doors to betterhomes.\n\nWe come from different countries, different cultures and different walks of life, yet we all call the UAE home.\n\nFor 40 years, we’ve watched strangers become neighbours, neighbours become friends, and houses become homes.\n\nToday, as the UAE celebrates 55 years of unity, ",
-   "url": "https://www.youtube.com/watch?v=lzPD7k_C8Rc",
-   "date": "2026-12-02",
-   "dateApprox": false,
-   "language": "ar",
-   "engagement": "3 views",
-   "firstSeenAt": "2026-12-03T07:32:06Z"
-  },
-  {
-   "id": "yt:MRiKMJz1F3Y",
-   "platform": "YouTube",
-   "channel": "YouTube",
-   "stream": "social",
-   "account": "Allsopp & Allsopp",
-   "title": "How to Become a Millionaire Real Estate Agent in Dubai (2027)",
-   "text": "Want to build a career in Dubai real estate? Join our recruitment webinar on Wednesday 9 December at 4:30pm UAE / 12:30pm UK: \n\nhttps://www.allsoppandallsopp.com/dubai/uk-agent-webinar?utm_source=facebook&utm_medium=paid_social&utm_campaign=dec_09_webinar&utm_content=digital\n\nCarl Allsopp sits down with Naomi Slakmon, our Head of Talent Acquisition, to talk about what it really takes to make it as a real estate agent in Dubai, and why some of the most successful agents never worked in sales before.\nIn this episode:\n\nHow 30 to 50 genuine multimillionaires have come through Allsopp & Allsopp\nThe",
-   "url": "https://www.youtube.com/watch?v=MRiKMJz1F3Y",
-   "date": "2026-12-02",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "659 views",
-   "firstSeenAt": "2026-12-03T07:32:05Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1VJSTZpeUJHRW42S3cxU2xzblBnUm5aa0tyUFFOU0FvNWpOLXpUd09HYXYtSVh0RWxzb1J4dlFwYlZTUmFKY0tGYms4SHA0WURjejNlRjZmbDZIcFNPdmgzWU5XQXJQWGIzRkNxNzJLQ1hRSmRYZ1dPNGJnc25hS0dyeHA2c0NxYUs0dG1PSTdNaDI1QUdXcU55NnducGlJd3BN0gG2AUFVX3lxTE1BXzFZUmpLQnVJZ0N0Y1BnVUFYOF9sOHBVZnF4WmJqRkk2YXpuWTZvUVBWdUNmNGRUVTktb1hTX1pobXhiN3RYcFZVQjVPOEdqam5DVElLSS1yMUhWcTV6RGhxS0Joci1jVHNmWmhReHpGN3VBalhjM3I4N0hhaW8zR0lHblpXd3hIcHJZdC1RMHFZelQwaUxkOEh3aEVPeG9SZTc1bFJKV3BpRHNYR1FlUVlGUHdB?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "What will Dubai’s property market look like in 2027? - Gulf News",
-   "text": " What will Dubai’s property market look like in 2027? &nbsp;&nbsp; Gulf News ",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1VJSTZpeUJHRW42S3cxU2xzblBnUm5aa0tyUFFOU0FvNWpOLXpUd09HYXYtSVh0RWxzb1J4dlFwYlZTUmFKY0tGYms4SHA0WURjejNlRjZmbDZIcFNPdmgzWU5XQXJQWGIzRkNxNzJLQ1hRSmRYZ1dPNGJnc25hS0dyeHA2c0NxYUs0dG1PSTdNaDI1QUdXcU55NnducGlJd3BN0gG2AUFVX3lxTE1BXzFZUmpLQnVJZ0N0Y1BnVUFYOF9sOHBVZnF4WmJqRkk2YXpuWTZvUVBWdUNmNGRUVTktb1hTX1pobXhiN3RYcFZVQjVPOEdqam5DVElLSS1yMUhWcTV6RGhxS0Joci1jVHNmWmhReHpGN3VBalhjM3I4N0hhaW8zR0lHblpXd3hIcHJZdC1RMHFZelQwaUxkOEh3aEVPeG9SZTc1bFJKV3BpRHNYR1FlUVlGUHdB?oc=5",
-   "date": "2026-12-01",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-02T02:44:13Z"
   }
  ]
 }
