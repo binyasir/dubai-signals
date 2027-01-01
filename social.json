@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T19:55:06Z",
- "newThisRun": 7,
- "sourcesOk": 7,
+ "generatedAt": "2027-01-01T07:02:05Z",
+ "newThisRun": 3,
+ "sourcesOk": 3,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 34,
@@ -10,28 +10,28 @@
  },
  "sources": [
   {
-   "source": "YouTube Allsopp & Allsopp",
-   "ok": true,
-   "items": 9,
-   "error": null
+   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube Driven Properties",
-   "ok": true,
-   "items": 1,
-   "error": null
+   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube betterhomes",
-   "ok": true,
-   "items": 8,
-   "error": null
+   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
-   "ok": true,
-   "items": 14,
-   "error": null
+   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "r/dubai",
@@ -58,25 +58,55 @@
    "error": "HTTP 404"
   },
   {
-   "source": "المصدر العقاري",
+   "source": "https://masdarak.com/feed/",
    "ok": true,
-   "items": 8,
-   "error": null
+   "items": 0,
+   "error": "unchanged"
   },
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 26,
+   "items": 25,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 25,
+   "items": 22,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMie0FVX3lxTE90TlVJVFh5Mm5STlFRMFFoU0VWSW9keTVyemJ2WmU0RWdfclNBZDJMRnlGTjdKTTBFaFU4cUhIbWZPcVpXOV9jUGFjMDZaX0tLblE1WTJsRlJNVFJqeUhWS2phdWdaNGl4WmtzTWl6NTZYN0hZV1dEd0JRYw?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "عقارات دبي تختتم 2026 بتصرفات تتجاوز 736 مليار درهم - الإمارات اليوم",
+   "text": " عقارات دبي تختتم 2026 بتصرفات تتجاوز 736 مليار درهم &nbsp;&nbsp; الإمارات اليوم ",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90TlVJVFh5Mm5STlFRMFFoU0VWSW9keTVyemJ2WmU0RWdfclNBZDJMRnlGTjdKTTBFaFU4cUhIbWZPcVpXOV9jUGFjMDZaX0tLblE1WTJsRlJNVFJqeUhWS2phdWdaNGl4WmtzTWl6NTZYN0hZV1dEd0JRYw?oc=5",
+   "date": "2027-01-01",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2027-01-01T07:02:05Z"
+  },
+  {
+   "id": "rs:https://news.google.com/rss/articles/CBMiugNBVV95cUxObUtpZDRrQ0RoNktFWnJ3eXY2S2pZWkpvOHpkcXNuVHFTRVkyZUN1M0pkUGFRS2stWXVWLVRHNG04NC1QQnVKcllDdGpsX1VZd29KSkVITG1rYUZqM00xb19ITXZVNDI2aUU5eUxtQnZxbU1CRWJlclo2ZWYyUktvQmdpU1E5eWZvdEx6OUFZQkFMRElTejFBd01KdlZleUpUaUI1bnlpaW9IWENTYUtGdURHZFJDekMwblN1RWI4Mzl1bFBsRjVnaWE5bmdnSUZiNG02T2ExemtBSEpUT1JRNDVLSzNiRkZYejBUY21Sc2pUZUc0T3lHcF9JLW9Pa1hhS0s4dWJuWHlLZl9ZQ3BsR0dBN2tJYmwtemRlMWxPS0FFSUxTaW0xT3E0YkhCU1R4blFWR2NibWoxa1ZkNTlGaVRHNWVWaC1jWGhpZEMtSkNscTdoZmdpaVV4dFdHWGJqYnhHVVZTMklYOVhhZUVSMnZ2VnlMLVdhTy14b1RJZUNTMUJrd0o4NlRCSmJpbW1DTS1VY051Ni1TU2pvNjZQNHJ4U0hXWm5ZMVZXMm9UMnJncVF3S2ZqMzBR?oc=5",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "\"سوق العقارات في دبي\" - أخبار Google",
+   "title": "736 مليار درهم تصرفات عقارات دبي 2026 - صحيفة الخليج",
+   "text": " 736 مليار درهم تصرفات عقارات دبي 2026 &nbsp;&nbsp; صحيفة الخليج ",
+   "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxObUtpZDRrQ0RoNktFWnJ3eXY2S2pZWkpvOHpkcXNuVHFTRVkyZUN1M0pkUGFRS2stWXVWLVRHNG04NC1QQnVKcllDdGpsX1VZd29KSkVITG1rYUZqM00xb19ITXZVNDI2aUU5eUxtQnZxbU1CRWJlclo2ZWYyUktvQmdpU1E5eWZvdEx6OUFZQkFMRElTejFBd01KdlZleUpUaUI1bnlpaW9IWENTYUtGdURHZFJDekMwblN1RWI4Mzl1bFBsRjVnaWE5bmdnSUZiNG02T2ExemtBSEpUT1JRNDVLSzNiRkZYejBUY21Sc2pUZUc0T3lHcF9JLW9Pa1hhS0s4dWJuWHlLZl9ZQ3BsR0dBN2tJYmwtemRlMWxPS0FFSUxTaW0xT3E0YkhCU1R4blFWR2NibWoxa1ZkNTlGaVRHNWVWaC1jWGhpZEMtSkNscTdoZmdpaVV4dFdHWGJqYnhHVVZTMklYOVhhZUVSMnZ2VnlMLVdhTy14b1RJZUNTMUJrd0o4NlRCSmJpbW1DTS1VY051Ni1TU2pvNjZQNHJ4U0hXWm5ZMVZXMm9UMnJncVF3S2ZqMzBR?oc=5",
+   "date": "2026-12-31",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2027-01-01T07:02:05Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMiqARBVV95cUxOWGZieXNCcEViblJHcmdxYnBzc0VYZXZLdWh4RVFtSndZckh4aGVHZTBFRzJCYTYyUzNxWTZlcWlqYmpxYU5qd2FIdEE5N3pqTHEwVVJDZDZHaFczWjRLdTducVhlZ0VacUhqR0FQemJ0U0xRdVdxcmxOc2xjVzN3bUt5MnRLZVExX1J6TkJxUHAwQm5XVGRDaTRRLUhvOHdjSjFzVzNJbzZTX25uakpUVW54bEQ1YXZOYXdPT0laR2wtY0ZZdzluanhqbGVubERpOFdyaWNLY0o3bzh3RXRIYXFaRnBSanJ1eGVfaUU2R0pRVWFPclo5SzFTbzZDX3NMVVdqZllsOWFTVmZtMTJKcVcyV0ZDQ3J3UUVFdDJqcTV3VnJjZFJSLWZRcVliaGVKRmVtTVVpdHByM1RUY3lreGxqOXZsTWwtRy05WjRsUHdTT3BiSXFoVFIzbHItT0FPMXRJdWZJWjNuSzR1NmlKX2lSbkJ4MzRaYUR3REg0VVdubmNqbURNak81V0hKV2VBWEdaTy04VWVIZU5zTnpkZHJLRjZCenFweGNRSlBMRkZzczdxbnNITTJoUm9ia3NWUy1EWHVOOVF1czB5TWhyRGVuRnN1cFB3bFJxbkM0QjZJWkdsUTdSZzlYbEQxNmxYNGlxbFJSeFg2MHBKblJBeEhITmdUNS1GbWtzRm1oNDZxZXRHUFZyTXd1VUFsQWsyeXpQYTFJSkU?oc=5",
    "platform": "RSS",
@@ -3791,36 +3821,6 @@
    "title": "What will Dubai’s property market look like in 2027? - Gulf News",
    "text": " What will Dubai’s property market look like in 2027? &nbsp;&nbsp; Gulf News ",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1VJSTZpeUJHRW42S3cxU2xzblBnUm5aa0tyUFFOU0FvNWpOLXpUd09HYXYtSVh0RWxzb1J4dlFwYlZTUmFKY0tGYms4SHA0WURjejNlRjZmbDZIcFNPdmgzWU5XQXJQWGIzRkNxNzJLQ1hRSmRYZ1dPNGJnc25hS0dyeHA2c0NxYUs0dG1PSTdNaDI1QUdXcU55NnducGlJd3BN0gG2AUFVX3lxTE1BXzFZUmpLQnVJZ0N0Y1BnVUFYOF9sOHBVZnF4WmJqRkk2YXpuWTZvUVBWdUNmNGRUVTktb1hTX1pobXhiN3RYcFZVQjVPOEdqam5DVElLSS1yMUhWcTV6RGhxS0Joci1jVHNmWmhReHpGN3VBalhjM3I4N0hhaW8zR0lHblpXd3hIcHJZdC1RMHFZelQwaUxkOEh3aEVPeG9SZTc1bFJKV3BpRHNYR1FlUVlGUHdB?oc=5",
-   "date": "2026-12-01",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-02T02:44:13Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMivAFBVV95cUxORkhZdmRjbmc5WkROWDJJNGFjeUxMZ3pTTF9nallra0dGTVdYSE5VdmllOVJ1d1JndFlEaUVoSHRpUkJqVHVZbm1senRfYzBwaEJwZkV3Wl96RGNMSjJlWmNrZm5NVUZiU2o1b25sMkRBODl5VVlHc0wzTmI5UExFY3BPTWtJYURnb0dKeU1Db2NUZURGVDRfUVRNLWQtWi1yQmZRVkctNkprbXpUQndlQmhUMjNGTXR0ZElCUdIBxAFBVV95cUxQMG5sYUZLMHFoSVFKZ2lXRHI4OWZ5TUQzVTUxaVVHSHpNWEN2QnRzLXUtV0NMZmNtNGRWTDR5a2YyUUE3QjVHaDFWSEw2Zk9qN3lnUUlURmU4Qk1fazYtdzRkV2R4WURrbndZUjYwTjNPYVVGX0ZWb2gtTUlJUmRVaGxlZTdnNmlZZng4eGVydDAtSm9ISW9zZFlZY29lUWgyMkZZQ1VuNXUtR3NES0ZVM0F2ekRFVEhLNTZKWU0waHpDcXBG?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai real estate: The great property handover despite challenges - Khaleej Times",
-   "text": " Dubai real estate: The great property handover despite challenges &nbsp;&nbsp; Khaleej Times ",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORkhZdmRjbmc5WkROWDJJNGFjeUxMZ3pTTF9nallra0dGTVdYSE5VdmllOVJ1d1JndFlEaUVoSHRpUkJqVHVZbm1senRfYzBwaEJwZkV3Wl96RGNMSjJlWmNrZm5NVUZiU2o1b25sMkRBODl5VVlHc0wzTmI5UExFY3BPTWtJYURnb0dKeU1Db2NUZURGVDRfUVRNLWQtWi1yQmZRVkctNkprbXpUQndlQmhUMjNGTXR0ZElCUdIBxAFBVV95cUxQMG5sYUZLMHFoSVFKZ2lXRHI4OWZ5TUQzVTUxaVVHSHpNWEN2QnRzLXUtV0NMZmNtNGRWTDR5a2YyUUE3QjVHaDFWSEw2Zk9qN3lnUUlURmU4Qk1fazYtdzRkV2R4WURrbndZUjYwTjNPYVVGX0ZWb2gtTUlJUmRVaGxlZTdnNmlZZng4eGVydDAtSm9ISW9zZFlZY29lUWgyMkZZQ1VuNXUtR3NES0ZVM0F2ekRFVEhLNTZKWU0waHpDcXBG?oc=5",
-   "date": "2026-12-01",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-02T02:44:13Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVR1em4zRFhwbFAzWThBVGNKMERXMmg3d2ItQnU1R0Ntd25uNzF4R2ZfMDR5TjFTMjRVbE93SmJoVGlHeEgxbzZYMEs4bUhNODBES1FkNkp4TVpQZlV0ZXpEbmM4TUJaZ2djR25MZXpUYk13SF9yempoV2NTMmpEN0hqaU9KSXZFbHEwalVCbmhaSHBEdUtpVGQ0YllWZDBsdzlOV2taYkRzem80S0HSAbYBQVVfeXFMT051cTNUYm8xVTRYR0VyTmQ5SzRldlgxVXBVV1V6bG1GUnFSdTJhYjhGNHE3OHIzMl96dWs1YlI5b0M1aTRPXzlUUkp0cjBiN0lTeHdtanUwR3pJMUtHUjA0Y1dDX0JYRjZVVlg1a3JzR2hrTFkxZlMycUo5c0IwY18zRC1XTFJZWFRpOFNBbXNYUlE1QjlmSlB6SGZ2NkdrdzBqM0VfcVRMNzhOQWlqeHlvU2RyckE?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "UAE residents lead Dubai property buyers after conflict, say developers - Khaleej Times",
-   "text": " UAE residents lead Dubai property buyers after conflict, say developers &nbsp;&nbsp; Khaleej Times ",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVR1em4zRFhwbFAzWThBVGNKMERXMmg3d2ItQnU1R0Ntd25uNzF4R2ZfMDR5TjFTMjRVbE93SmJoVGlHeEgxbzZYMEs4bUhNODBES1FkNkp4TVpQZlV0ZXpEbmM4TUJaZ2djR25MZXpUYk13SF9yempoV2NTMmpEN0hqaU9KSXZFbHEwalVCbmhaSHBEdUtpVGQ0YllWZDBsdzlOV2taYkRzem80S0HSAbYBQVVfeXFMT051cTNUYm8xVTRYR0VyTmQ5SzRldlgxVXBVV1V6bG1GUnFSdTJhYjhGNHE3OHIzMl96dWs1YlI5b0M1aTRPXzlUUkp0cjBiN0lTeHdtanUwR3pJMUtHUjA0Y1dDX0JYRjZVVlg1a3JzR2hrTFkxZlMycUo5c0IwY18zRC1XTFJZWFRpOFNBbXNYUlE1QjlmSlB6SGZ2NkdrdzBqM0VfcVRMNzhOQWlqeHlvU2RyckE?oc=5",
    "date": "2026-12-01",
    "dateApprox": false,
    "language": "en",
