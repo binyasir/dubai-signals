@@ -1,7 +1,7 @@
 {
- "generatedAt": "2027-01-01T19:55:51Z",
- "newThisRun": 7,
- "sourcesOk": 7,
+ "generatedAt": "2027-01-02T06:32:18Z",
+ "newThisRun": 2,
+ "sourcesOk": 3,
  "sourcesTotal": 11,
  "counts": {
   "youtube": 32,
@@ -10,28 +10,28 @@
  },
  "sources": [
   {
-   "source": "YouTube Allsopp & Allsopp",
-   "ok": true,
-   "items": 9,
-   "error": null
+   "source": "YouTube UC7zb6wyNrnf0k5LQ8TTd8Wg",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube Driven Properties",
-   "ok": true,
-   "items": 1,
-   "error": null
+   "source": "YouTube UC9SHhB8dKTIzeX2-vX-2ykQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube betterhomes",
-   "ok": true,
-   "items": 8,
-   "error": null
+   "source": "YouTube UCVijFVJmnxkXc5BTMNbN7BQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
-   "source": "YouTube betterhomes Abu Dhabi | Real Estate Agency",
-   "ok": true,
-   "items": 14,
-   "error": null
+   "source": "YouTube UCnhGapWdzUfGYZS5iO0y7xQ",
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 503"
   },
   {
    "source": "r/dubai",
@@ -49,7 +49,7 @@
    "source": "r/UAE",
    "ok": false,
    "items": 0,
-   "error": "HTTP 429"
+   "error": "HTTP 404"
   },
   {
    "source": "r/expats",
@@ -66,17 +66,32 @@
   {
    "source": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
    "ok": true,
-   "items": 23,
+   "items": 24,
    "error": null
   },
   {
    "source": "\"سوق العقارات في دبي\" - أخبار Google",
    "ok": true,
-   "items": 29,
+   "items": 21,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "rs:https://masdarak.com/real-estate-indicators/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%aa%d8%b1%d8%aa%d9%81%d8%b9-3-8-%d9%81%d9%8a-%d8%b3%d9%88%d9%82-%d8%a5%d8%b9%d8%a7/",
+   "platform": "RSS",
+   "channel": "News",
+   "stream": "news",
+   "account": "المصدر العقاري",
+   "title": "أسعار العقارات في دبي ترتفع 3.8% في سوق إعادة البيع خلال 2026",
+   "text": "ارتفعت أسعار العقارات في دبي ضمن السوق الثانوية، والتي تشمل عمليات إعادة بيع العقارات من قبل الملاك، بنسبة 3.8% خلال&#8230;",
+   "url": "https://masdarak.com/real-estate-indicators/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d8%af%d8%a8%d9%8a-%d8%aa%d8%b1%d8%aa%d9%81%d8%b9-3-8-%d9%81%d9%8a-%d8%b3%d9%88%d9%82-%d8%a5%d8%b9%d8%a7/",
+   "date": "2027-01-02",
+   "dateApprox": false,
+   "language": "ar",
+   "engagement": "",
+   "firstSeenAt": "2027-01-02T06:32:17Z"
+  },
   {
    "id": "rs:https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT0J4TE1vbWNDZjVmVUIxeXItYjlaZ0J2aVZfT2otRXlQNzhaZUFMNlU2WUExLTRlWmZsa3ZKa1J0bm9YZlQ1czlvV1hBN0NMdmpmWnBpc3h3NW0tNnhXZ19INjNMbWlSSndBUHQ5LU43SnlHMnFyTXd4TnpIZ3JucjhzcXp0ZktLbVJ5VmNHV2JoeVk2V1oyOFVtWmM2c0tUa0dNMWVqVlBrMURSYkNqQngzUVlzS2tQMkwtQkpPTFF6TGxxamN2c1hmeU8yN2ZpSGdVb0xoaGhRUGxMbXpEbmNyR1NxQWVPaGRReGhCa25ENWs?oc=5",
    "platform": "RSS",
@@ -3811,21 +3826,6 @@
    "language": "en",
    "engagement": "",
    "firstSeenAt": "2026-12-08T02:07:55Z"
-  },
-  {
-   "id": "rs:https://news.google.com/rss/articles/CBMipAFBVV95cUxOaER2NUc5Ti1vY2JlSEJrSmJGSlQzMTNodlFibG9rTkhWNWpUUEQtSzM2dlpRbzk5aTZDR0NWQjJpX3VYRWpwMUJoU0xCamF5eTl6bFJ6Y1c2RnpCVk1vZnpmcTRvNkx0NU5PRGVwT0p3dHBCTDJvUk1MR0gxRE1hNzVqSWMxSVhHNjBrUDFENnFyWTBoc0t2RW1mZDc2cl9OWjdNS9IBrAFBVV95cUxPX1NGRXpxLUxTZXlwd2NyZ2dRc2hWTDZRdWRsUFg5TjBZTk90c2tJQk9Ga3hWclJsWnJfSXlZTloyWkZ3a2lmSVZDSGxVWWdHLWNYSDJDdkVSd29EX1F2Rk1GWllUdHg5MEJyNXI1aS1LT0V3TkhnYUJtSDlkMzYxSDhUNXJVY3gtRXVxZ0tYWHV5SllRRmdYX2tmdi0tQnc3d2xNVDhFc3JDUy16?oc=5",
-   "platform": "RSS",
-   "channel": "News",
-   "stream": "news",
-   "account": "\"\"Dubai real estate\" OR \"Dubai property\"\" - Google News",
-   "title": "Dubai property market shifts focus from sales to long-term value - Khaleej Times",
-   "text": " Dubai property market shifts focus from sales to long-term value &nbsp;&nbsp; Khaleej Times ",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaER2NUc5Ti1vY2JlSEJrSmJGSlQzMTNodlFibG9rTkhWNWpUUEQtSzM2dlpRbzk5aTZDR0NWQjJpX3VYRWpwMUJoU0xCamF5eTl6bFJ6Y1c2RnpCVk1vZnpmcTRvNkx0NU5PRGVwT0p3dHBCTDJvUk1MR0gxRE1hNzVqSWMxSVhHNjBrUDFENnFyWTBoc0t2RW1mZDc2cl9OWjdNS9IBrAFBVV95cUxPX1NGRXpxLUxTZXlwd2NyZ2dRc2hWTDZRdWRsUFg5TjBZTk90c2tJQk9Ga3hWclJsWnJfSXlZTloyWkZ3a2lmSVZDSGxVWWdHLWNYSDJDdkVSd29EX1F2Rk1GWllUdHg5MEJyNXI1aS1LT0V3TkhnYUJtSDlkMzYxSDhUNXJVY3gtRXVxZ0tYWHV5SllRRmdYX2tmdi0tQnc3d2xNVDhFc3JDUy16?oc=5",
-   "date": "2026-12-02",
-   "dateApprox": false,
-   "language": "en",
-   "engagement": "",
-   "firstSeenAt": "2026-12-04T20:54:55Z"
   }
  ]
 }
